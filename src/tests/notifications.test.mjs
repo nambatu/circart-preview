@@ -85,6 +85,26 @@ await setClock("2026-11-28T07:05:00+01:00");
 await q(`select public.queue_daily_reminders()`);
 ok((await outbox("ana", "daily")).length === 1, "switching the reminder off stops it");
 
+console.log("2b. story days (037)");
+await call("ana", "set_push_settings", true, true, 7, "de");
+await q(`insert into daily_themes (day, slug, title, title_de, intro, intro_de, push_text)
+         values ('2026-11-29', 'angel', 'An angel calls', 'Ein Engel klopft an',
+                 'An angel walks in. Eight times.', 'Ein Engel tritt ein. Achtmal.', 'Eight angels, one message.')`);
+await setClock("2026-11-29T07:05:00+01:00");
+await q(`select public.queue_daily_reminders()`);
+const sa = (await outbox("ana", "daily")).find(o => o.turn === 20261129);
+ok(sa && sa.title === "Die Geschichte des Tages: Ein Engel klopft an 🎨" && sa.body === "Ein Engel tritt ein.",
+   "story day: German push names the story, body falls back to the first sentence of the German intro");
+await setClock("2026-11-29T13:05:00+01:00");
+await q(`select public.queue_daily_reminders()`);
+const sc = (await outbox("cy", "daily")).find(o => o.turn === 20261129);
+ok(sc && sc.title === "Today's story: An angel calls 🎨" && sc.body === "Eight angels, one message.",
+   "story day: English push uses the story's own teaser");
+await setClock("2026-11-30T13:05:00+01:00");
+await q(`select public.queue_daily_reminders()`);
+const sn = (await outbox("cy", "daily")).find(o => o.turn === 20261130);
+ok(sn && sn.title.startsWith("Today's daily"), "a day without a story keeps the normal reminder");
+
 console.log("3. export");
 const ex = await call("ana", "export_my_data");
 ok(Array.isArray(ex.game_reactions) && Array.isArray(ex.game_calls) && ex.profile && "push_daily_hour" in ex.profile,

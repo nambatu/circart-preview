@@ -142,7 +142,12 @@ def main():
                 if j != i and str(o.get("year")) in t:
                     (errors if j > i else warns).append(
                         f"card {i} {k} mentions {o['year']} (the year of card {j}): {t[:110]}")
-    for k in ("intro", "intro_de"):
+    if look and not (th.get("push") and th.get("push_de")):
+        warns.append('theme has no "push" / "push_de" teaser: the daily reminder will use the first sentence of the intro')
+    for k in ("push", "push_de"):
+        if len(th.get(k) or "") > 140:
+            warns.append(f"theme.{k} is longer than 140 characters; phones cut it off")
+    for k in ("intro", "intro_de", "push", "push_de"):
         m = LEAK.search(th.get(k) or "")
         if m: warns.append(f"theme.{k} compares dates ('{m.group(0)}') — check it gives nothing away")
         for j, o in enumerate(cards):

@@ -2,13 +2,14 @@
   "site": "https://nambatu.github.io/circart-preview",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Thu 26 Nov, 19:00",
+  "label": "Sun 29 Nov, 10:40",
   "changes": [
-    "Games with friends over several days start right away. You tap 'Start now' and play turn 1 without waiting. Friends join with the code, the link or an invite while turn 1 is open, and they play the same cards. If nobody joins within a day, the game ends and you get a notification."
+    "On a story day the daily reminder now names the story and gives a short teaser, e.g. \"Today's story: Painting power 🎨\". Normal days keep the old reminder.",
+    "The start screen of a story daily now shows the picture of your start card above its story. Tap it to zoom."
   ],
   "test": [
-    "Start a game over several days alone, play turn 1, then let a friend join with the code.",
-    "Invite a friend from the friends list: the game starts for you at once, and your friend joins when accepting."
+    "Open today's story daily: the start card's picture is on the start screen.",
+    "Keep the daily reminder on: tomorrow's push should say \"Today's story: Painting power\" (or the German version)."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

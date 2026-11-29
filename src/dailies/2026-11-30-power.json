@@ -8,7 +8,9 @@
   "intro_de": "Das Porträt eines Herrschers ist nie nur ein Gesicht. Es ist eine Botschaft, genau geplant, und jemand will, dass du sie glaubst. Acht Herrscher und Anführer warten heute auf dich. Schau, wie sie dastehen und was sie in der Hand halten, finde die Spuren und bring sie in die richtige Reihenfolge.",
   "outro": "That's how power has dressed itself over the centuries. First the crowns and swords, then a plain suit and a book of laws, and finally a face printed a million times. The rulers change, but the trick stays the same: someone decides what you should see.",
   "outro_de": "So hat sich Macht über die Jahrhunderte inszeniert. Erst mit Kronen und Schwertern, dann mit schlichtem Anzug und Gesetzbuch und zuletzt mit einem Gesicht, das millionenfach gedruckt wird. Die Herrscher wechseln, der Trick bleibt: Jemand entscheidet, was du sehen sollst.",
-  "look_back": true
+  "look_back": true,
+  "push": "Eight rulers want you to believe them. Find the clues and put them in order.",
+  "push_de": "Acht Herrscher wollen, dass du ihnen glaubst. Finde die Spuren und bring sie in die richtige Reihenfolge."
  },
  "cards": [
   {

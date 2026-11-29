@@ -8,7 +8,9 @@
   "intro_de": "Der Advent beginnt, die Zeit des Wartens, und das Warten beginnt mit einem Besuch. Ein Engel kommt zu einer jungen Frau in Nazareth und sagt ihr, dass sie ein Kind bekommen wird. Maler haben diesen Moment immer wieder erzählt, jeder auf seine Weise. Schau genau hin, folge den Spuren und bring acht dieser Besuche in die richtige Reihenfolge.",
   "outro": "Eight painters, one short conversation. Over the centuries the angel speaks in golden letters and then shrinks to a column of light, and Mary moves from a gold throne room into a plain bedroom. What stays the same is the moment itself: someone knocks, and the waiting begins.",
   "outro_de": "Acht Maler, ein kurzes Gespräch. Über die Jahrhunderte spricht der Engel erst in goldenen Buchstaben und wird zuletzt zu einer Lichtsäule, und Maria zieht aus dem goldenen Raum in ein schlichtes Schlafzimmer. Gleich bleibt nur der Moment selbst: Jemand klopft an, und das Warten beginnt.",
-  "look_back": true
+  "look_back": true,
+  "push": "One angel, eight visits. Can you put the Annunciation through time in order?",
+  "push_de": "Ein Engel, acht Besuche. Bringst du die Verkündigung durch die Zeit in die richtige Reihenfolge?"
  },
  "cards": [
   {

@@ -1016,8 +1016,10 @@
     function startChapter() {
         if (!lookBack() || !chapterText(0) || G.st.me.answered > 0) return '';
         const c = (G.st.timeline || []).find(x => x.position === 0);
+        const img = c && c.image_url
+            ? `<div class="go-art go-start-art"><img class="zoomable-img" src="${esc(c.image_url)}" alt="${esc(c.title)}"></div>` : '';
         return `<div class="go-chapter go-start-chapter"><span class="eyebrow">${esc(t('story.startCard'))}${c ? ' · ' + esc(c.title) : ''}</span>
-          <p>${esc(chapterText(0))}</p></div>`;
+          ${img}<p>${esc(chapterText(0))}</p>${creditFor(0)}</div>`;
     }
     function storyRecap() {
         const tl = G.st.timeline || [];          // oldest first
