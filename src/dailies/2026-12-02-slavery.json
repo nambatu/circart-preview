@@ -220,8 +220,8 @@
       "commons_page": "https://commons.wikimedia.org/wiki/File:Pareja-vocacion_mateo.jpg"
     },
     {
-      "id": "1938-jacob-lawrence-the-life-of-toussaint-l-ouverture-no-22-settling-down-at-st-",
-      "title": "The Life of Toussaint L'Ouverture, No. 22: Settling down at St. Marc, he took possession of two important posts",
+      "id": "1938-jacob-lawrence-the-life-of-toussaint-l-ouverture-no-21-general-toussaint-l-",
+      "title": "The Life of Toussaint L'Ouverture, No. 21: General Toussaint L'Ouverture attacked the English at Artibonite and there captured two towns",
       "artist": "Jacob Lawrence",
       "year": 1938,
       "artist_died": 2000,
@@ -230,7 +230,7 @@
       "image_local": null,
       "wikidata_qid": null,
       "source": "daily",
-      "date_note": "panel dated 1938; the 41-panel series was painted 1936–38 (Cleveland Museum of Art; Amistad Research Center)",
+      "date_note": "1938 (Chipstone / Amistad Research Center; Tulane University); some sources date the series 1936–38 (Cleveland Museum of Art)",
       "movement": null,
       "medium": "tempera on paper",
       "location": "Amistad Research Center, Tulane University, New Orleans",
@@ -242,17 +242,17 @@
       "license": "© The Jacob and Gwendolyn Knight Lawrence Foundation",
       "wiki": "https://en.wikipedia.org/wiki/Jacob_Lawrence",
       "sources": [
-        "https://clevelandart.org/exhibitions/jacob-lawrence-toussaint-louverture-series",
-        "https://amistadresearchcenter.org/artist/jacob-lawrence",
-        "https://news.tulane.edu/print/pdf/node/1614631"
+        "https://chipstone.org/html/publications/CIA/2002/Prown/bigwindow/25b.html",
+        "https://news.tulane.edu/print/pdf/node/1614631",
+        "https://www.amistadresearchcenter.org/exhibition/to-preserve-their-freedom-jacob-lawrences-toussaint-louverture-serigraph-series"
       ],
-      "credit": "© The Jacob and Gwendolyn Knight Lawrence Foundation. Amistad Research Center, Tulane University, New Orleans, Aaron Douglas Collection; image via the Cleveland Museum of Art",
-      "image_source": "https://web-drupal-cms-prod.clevelandart.org/sites/default/files/banners/Lawrence_22_B6.jpg",
-      "image_source_original": "https://web-drupal-cms-prod.clevelandart.org/sites/default/files/banners/Lawrence_22_B6.jpg",
-      "image_source_fallback": "https://web-drupal-cms-prod.clevelandart.org/sites/default/files/banners/Lawrence_22_B6.jpg",
-      "commons_page": "https://clevelandart.org/exhibitions/jacob-lawrence-toussaint-louverture-series",
-      "chapter": "Bold flat colours and simple shapes, almost like a poster. Remember that look. Jacob Lawrence is barely twenty when he paints 41 panels about Toussaint Louverture, a man born into slavery who leads the uprising in Saint-Domingue. That revolt ends with a free country, Haiti, founded by people who had been enslaved.",
-      "chapter_de": "Kräftige, flache Farben und einfache Formen, fast wie ein Plakat. Merk dir diesen Stil. Jacob Lawrence ist kaum zwanzig, als er 41 Tafeln über Toussaint Louverture malt, einen Mann, der in die Sklaverei geboren wurde und den Aufstand in Saint-Domingue anführt. Am Ende dieses Aufstands steht ein freies Land, Haiti, gegründet von Menschen, die versklavt gewesen waren."
+      "credit": "© The Jacob and Gwendolyn Knight Lawrence Foundation. Amistad Research Center, Tulane University, New Orleans, Aaron Douglas Collection; image via Chipstone Foundation",
+      "image_source": "https://chipstone.org/html/publications/CIA/2002/Prown/480jpg/25b.jpg",
+      "image_source_original": "https://chipstone.org/html/publications/CIA/2002/Prown/480jpg/25b.jpg",
+      "image_source_fallback": "https://chipstone.org/html/publications/CIA/2002/Prown/480jpg/25b.jpg",
+      "commons_page": "https://chipstone.org/html/publications/CIA/2002/Prown/bigwindow/25b.html",
+      "chapter": "Bold flat colours and simple shapes, almost like a poster. Remember that look. Jacob Lawrence is just 21 when he paints 41 panels about Toussaint Louverture, a man born into slavery who leads the uprising in Saint-Domingue. That revolt ends with a free country, Haiti, founded by people who had been enslaved.",
+      "chapter_de": "Kräftige, flache Farben und einfache Formen, fast wie ein Plakat. Merk dir diesen Stil. Jacob Lawrence ist gerade 21, als er 41 Tafeln über Toussaint Louverture malt, einen Mann, der in die Sklaverei geboren wurde und den Aufstand in Saint-Domingue anführt. Am Ende dieses Aufstands steht ein freies Land, Haiti, gegründet von Menschen, die versklavt gewesen waren."
     },
     {
       "id": "1787-josiah-wedgwood-model-probably-by-william-hackwood-anti-slavery-medallion-am-i-not-a-",
