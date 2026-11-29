@@ -1683,5 +1683,88 @@
             }
         ],
         "story": "black-friday"
+    },
+    {
+        "date": "2026-11-28",
+        "cards": [
+            {
+                "id": "3asce258u5",
+                "year": 1612,
+                "title": "Judith Slaying Holofernes",
+                "artist": "Artemisia Gentileschi",
+                "position": 0
+            },
+            {
+                "id": "mpehacxb5t",
+                "year": 1668,
+                "title": "The Merry Family",
+                "artist": "Jan Steen",
+                "position": 1
+            },
+            {
+                "id": "ujpjjgg8b7",
+                "year": 1937,
+                "title": "Metamorphosis of Narcissus",
+                "artist": "Salvador Dalí",
+                "position": 2
+            },
+            {
+                "id": "qq5p5jw4e6",
+                "year": 1953,
+                "title": "Relativity",
+                "artist": "M.C. Escher",
+                "position": 3
+            },
+            {
+                "id": "n267rrxquh",
+                "year": 1982,
+                "title": "Radiant Baby",
+                "artist": "Keith Haring",
+                "position": 4
+            },
+            {
+                "id": "mr6un9kznv",
+                "year": 1943,
+                "title": "Broadway Boogie Woogie",
+                "artist": "Piet Mondrian",
+                "position": 5
+            },
+            {
+                "id": "6jh6uyrfkm",
+                "year": 1440,
+                "title": "David",
+                "artist": "Donatello",
+                "position": 6
+            },
+            {
+                "id": "ympstdsmvu",
+                "year": 1305,
+                "title": "The Lamentation of Christ",
+                "artist": "Giotto",
+                "position": 7
+            },
+            {
+                "id": "yvudyhbnn3",
+                "year": 1911,
+                "title": "Blue Horse I",
+                "artist": "Franz Marc",
+                "position": 8
+            },
+            {
+                "id": "q2shkr92nx",
+                "year": 1490,
+                "title": "An Old Man and His Grandson",
+                "artist": "Domenico Ghirlandaio",
+                "position": 9
+            },
+            {
+                "id": "zacxuhytdt",
+                "year": 1863,
+                "title": "Olympia",
+                "artist": "Édouard Manet",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
