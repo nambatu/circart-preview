@@ -174,7 +174,7 @@ D6. [ ] **Story series: record prices at auction** (Admin, 11 Nov) — 2–3 sto
     - Live check on a phone: in a live game the other player's moves should appear within about a second (realtime). Migration 030 changed the table rights realtime uses; if moves only appear every few seconds, realtime stopped and only the 4-second polling works.
 29. [ ] **More packs (round 3):** ideas "Women Artists", "Ukiyo-e", "Dutch Golden Age landscapes". Same format and checks as `src/packs/*.json` (25 PD cards, `artist_died` < 1956, trivia + trivia_de, Wikimedia URLs incl. original + fallback, no duplicates with the base deck or other packs, look at every downloaded image). Unlock rules not used yet: `games_won`, `free`.
 21. [x] **Artwork texts in German for the base deck** (done 26 Nov, see Done).
-25. [ ] ⏸ **Email (Resend) + Google login** — Admin said "later" (5 Nov). Before shipping: custom SMTP for magic links + feedback-by-email, Google OAuth client. Steps for Admin are in the security review (private project: `claude/legal/SECURITY-REVIEW.md`).
+25. [x] **Email + Google login** (done 30 Nov): sign-in emails via Brevo (free plan; DNS entries pending with the domain admin), Google sign-in live (Google Cloud project "CIRCArt", published consent screen without logo, web client for circart.langschwerts.de, provider + manual linking on in Supabase). Tested by Admin: a guest with games linked Google and kept them.
 26. [ ] ⏸ **Admin's own to-dos** (account and dashboard settings only he can change) are kept in the private claude.ai project "Circart" as Admin's private to-do note, not in this public repo. Remind Admin before shipping.
 18. [ ] ⏳ **Run tuning from real play** (runs in `games where kind='run'`).
 17b. [ ] ⏳ **iPhone push check.**
@@ -348,3 +348,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-11-30 · Claude · email sender chosen: Brevo free plan (Admin sets up account, DNS via the domain admin, SMTP in Supabase); privacy pages name Brevo · waiting for DNS
 - 2026-11-30 · Claude · sign-in emails in one language (user metadata lang + Go-template templates, tested) · deployed; Admin pastes templates
 - 2026-11-30 · Admin · Brevo account + SMTP in Supabase + one-language templates pasted · waiting for the domain admin to add the Brevo DNS entries; then test sign-in emails (DE + EN)
+- 2026-11-30 · Admin + Claude · Google sign-in set up and working (guest → Google keeps games, checked in the database) · task 25 done
