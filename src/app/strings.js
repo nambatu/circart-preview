@@ -249,6 +249,7 @@
             'err.display_name_invalid': 'Your name can be up to 24 characters long.',
             'err.username_invalid': 'Use 3 to 20 letters or numbers, without spaces. Dots and underscores are fine too.',
             'err.username_needs_account': 'Sign in with your email first, then you can pick a username.',
+            'err.pack_locked': 'You can only add packs you have unlocked.',
             'err.try_again': 'That did not work this time. Please try again in a moment.',
             'err.username_taken': 'Someone already has that name. Try another one.',
             'err.too_many_tries': 'Too many wrong codes. Please wait ten minutes and try again.',
@@ -346,6 +347,9 @@
             'game.movementBonus': 'Movement bonus',
             'game.movementBonusText': 'Then guess the art movement. One of four is right, and it\'s worth +100.',
             'game.bonusBoth': 'After each card you can guess the artist for +200 and the movement for +100.',
+            'game.packsTitle': 'Your card packs',
+            'game.packsText': 'Shuffle packs you unlocked into the deck. The others don\'t need them.',
+            'game.packsGuest': 'This game also deals cards from {packs}.',
             'game.bonusArtist': 'After each card you can guess the artist for +200.',
             'game.bonusMovement': 'After each card you can guess the movement for +100.',
             'game.bonusNone': 'Bonus questions are off, so every point comes straight from the timeline.',
@@ -436,6 +440,9 @@
             'solo.packShareText': 'CIRCArt ({pack}): {correct}/{total} · {score} pts',
             'solo.streak': '{n} in a row',
             'solo.noCards': 'Could not load the artworks. Check your connection and try again.',
+            'solo.packsLabel': 'Add your packs',
+            'solo.packsOn': '{n} in the deck',
+            'solo.packsOff': 'Base deck only',
             'gallery.back': 'Back to Menu',
             'gallery.loading': 'Loading gallery…',
             'gallery.failed': 'Could not load the gallery right now.',
@@ -688,13 +695,20 @@
             });
         }).catch(() => { triviaDe = null; });
     }
+    // Pack cards aren't in artline.json: packs.js hands their German texts over here (task 69).
+    const packTriviaDe = new Map();
+    function learnTrivia(cards) {
+        (Array.isArray(cards) ? cards : []).forEach(c => {
+            if (c && typeof c.trivia === 'string' && typeof c.trivia_de === 'string' && c.trivia_de) packTriviaDe.set(c.trivia.trim(), c.trivia_de);
+        });
+    }
     const de = (obj, key) => {
         if (!obj) return '';
         if (lang === 'de' && obj[key + '_de']) return obj[key + '_de'];
         const v = obj[key] || '';
         if (lang === 'de' && key === 'trivia' && typeof v === 'string' && v) {
             loadTriviaDe();
-            return (triviaDe && triviaDe.get(v.trim())) || v;
+            return (triviaDe && triviaDe.get(v.trim())) || packTriviaDe.get(v.trim()) || v;
         }
         return v;
     };
@@ -703,7 +717,7 @@
     const whoText = n => String(n == null ? '' : n).replace(/^~/, '');
     const who = n => (String(n || '').startsWith('~')
         ? `${esc(whoText(n))} <small class="guest-tag">${esc(t('ranks.guest'))}</small>` : esc(n));
-    window.CircI18n = { t, apply, setLanguage, languages, extend, esc, de, who, whoText, get lang() { return lang; } };
+    window.CircI18n = { t, apply, setLanguage, languages, extend, esc, de, learnTrivia, who, whoText, get lang() { return lang; } };
     (window.CIRC_PENDING_LANGS || []).forEach(a => extend.apply(null, a));
     if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', loadTriviaDe);
 })();

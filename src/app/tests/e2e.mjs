@@ -820,6 +820,41 @@ try {
   await playSoloCards(dora, packDeck, 5, { wantWrong: false, verifyPackImage: true });
   ok(!!(await dora.$('[data-act="soloAgain"]')), "pack solo: plays cleanly on #game-online-screen to finished screen");
 
+  console.log("\npacks on top of the base deck (task 69)");
+  await dora.goto('http://localhost:8772/?as=dora'); await homeReady(dora);
+  await dora.waitForSelector('#solo-packs:not(.hidden) [data-solo-pack="baroque-masters"]');
+  await dora.click('[data-solo-pack="baroque-masters"]');
+  await dora.waitForSelector('[data-solo-pack="baroque-masters"][aria-pressed="true"]');
+  ok((await dora.evaluate(() => localStorage.getItem('circart-solo-packs') || '')).includes('baroque-masters'),
+     "solo: an unlocked pack can be added to the base deck, and the choice is remembered");
+  await dora.locator('#solo-packs').scrollIntoViewIfNeeded();
+  await shot(dora, '69a-solo-packs-light');
+  await dora.emulateMedia({ colorScheme: 'dark' }); await dora.waitForTimeout(300);
+  await shot(dora, '69a-solo-packs-dark');
+  await dora.emulateMedia({ colorScheme: 'light' }); await dora.waitForTimeout(300);
+  await dora.click('#start-btn');
+  await dora.waitForSelector('#game-online-screen.active');
+  await waitText(dora, 'Tap where it belongs');
+  ok((await dora.textContent('#go-title')).trim() === 'Solo', "solo with a pack added starts a normal solo game");
+  await dora.click('.go-close');
+  await dora.waitForSelector('[data-x="yes"]'); await dora.click('[data-x="yes"]');
+  await homeReady(dora);
+  await dora.click('#home-friends');
+  if (await dora.$('#fs-name')) await dora.fill('#fs-name', 'Dora');
+  await dora.click('[data-kind="async"]');
+  await dora.waitForSelector('[data-game-pack="baroque-masters"]');
+  await dora.click('[data-game-pack="baroque-masters"]');
+  await dora.waitForSelector('[data-game-pack="baroque-masters"][aria-pressed="true"]');
+  const packCode = (await dora.textContent('.go-code')).trim();
+  const packGame = (await run(() => db.query(`select id, packs from games where code = $1 and status = 'lobby'`, [packCode]))).rows[0];
+  ok(packGame && (packGame.packs || []).includes('baroque-masters'), "lobby: the host adds an unlocked pack to the game");
+  await dora.locator('.go-packs').scrollIntoViewIfNeeded();
+  await shot(dora, '69b-lobby-packs-light');
+  await dora.emulateMedia({ colorScheme: 'dark' }); await dora.waitForTimeout(300);
+  await shot(dora, '69b-lobby-packs-dark');
+  await dora.emulateMedia({ colorScheme: 'light' }); await dora.waitForTimeout(300);
+  await rpc('dora', 'leave_game', { p_game: packGame.id });
+
   console.log("\nwave 1: streak (painting of the week removed in task 68) + price mode + compact history + badges");
   // Cleo finished today's daily (Fri 2026-11-20 -> day 4 of week 2026-11-16)
   await cleo.goto('http://localhost:8772/?as=cleo'); await homeReady(cleo);

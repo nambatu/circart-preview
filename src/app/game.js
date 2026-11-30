@@ -43,7 +43,7 @@
         refresh();
     }
 
-    async function openSolo({ rounds = 10, cards = null, packId = null, packTitle = null } = {}) {
+    async function openSolo({ rounds = 10, cards = null, packId = null, packTitle = null, addPacks = [] } = {}) {
         close(true);
         const token = soloToken;
         document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
@@ -54,8 +54,16 @@
 
         const baseDeck = (window.CircShell && window.CircShell.loadDeck) ? await window.CircShell.loadDeck() : [];
         if (token !== soloToken) return;
+        // unlocked packs shuffled into the base deck (task 69); a pack alone comes in as `cards`
+        let mixed = null;
+        if (!cards && addPacks && addPacks.length && window.CircPacks) {
+            const extra = await Promise.all(addPacks.map(id => window.CircPacks.cards(id)));
+            if (token !== soloToken) return;
+            const baseIds = new Set((baseDeck || []).map(c => String(c.id)));
+            mixed = (baseDeck || []).concat(...extra.map(list => list.filter(c => !baseIds.has(String(c.id)))));
+        }
 
-        const deck = ((cards || baseDeck) || []).filter(c => c && (c.image_local || c.image || c.image_source));
+        const deck = ((cards || mixed || baseDeck) || []).filter(c => c && (c.image_local || c.image || c.image_source));
         if (deck.length < 2) {
             window.CircShell.toast(t('solo.noCards'));
             close();
@@ -336,6 +344,10 @@
                     const opts = await O().gameOptions(cur.id);
                     if (G !== cur) return;
                     cur.opts = opts;
+                    // pack cards aren't in artline.json: load their German texts (task 69)
+                    if (opts && Array.isArray(opts.packs) && opts.packs.length && window.CircPacks && window.CircPacks.preload) {
+                        window.CircPacks.preload(opts.packs.map(p => p.id));
+                    }
                 } catch (e) {
                     if (G !== cur) return;
                     cur.opts = null;
@@ -538,6 +550,7 @@
               ? t('game.liveRules', { n: st.card_count })
               : t('game.asyncRules', { turns: st.turns, cards: st.cards_per_turn }))}</p>
           ${artistOption()}
+          ${packsOption()}
           ${st.is_host
               ? (st.kind === 'async'
                   ? `<button class="btn primary block" data-act="start">${esc(t('game.startNow'))}</button>
@@ -546,6 +559,20 @@
               : `<p class="muted" style="text-align:center">${esc(t('game.waitHost'))}</p>`}
           <button class="btn link" data-act="leave">${esc(t('game.leave'))}</button>
         </div>`;
+    }
+
+    // the host's unlocked packs, shuffled into this game's deck (task 69)
+    function packsOption() {
+        const chosen = (G.opts && Array.isArray(G.opts.packs)) ? G.opts.packs : [];
+        if (!G.st.is_host) {
+            return chosen.length ? `<p class="note" style="text-align:center">${esc(t('game.packsGuest', { packs: chosen.map(p => de(p, 'title')).join(', ') }))}</p>` : '';
+        }
+        const mine = window.CircPacks && window.CircPacks.unlocked ? window.CircPacks.unlocked() : [];
+        if (!mine.length || !O().setGamePacks) return '';
+        const on = new Set(chosen.map(p => p.id));
+        return `<div class="panel go-packs"><b>${esc(t('game.packsTitle'))}</b><br><span class="note">${esc(t('game.packsText'))}</span>
+            <div class="chips" role="group" aria-label="${esc(t('game.packsTitle'))}">${mine.map(p =>
+                `<button type="button" class="chip" data-game-pack="${esc(p.id)}" aria-pressed="${on.has(p.id)}">${esc(de(p, 'title'))}</button>`).join('')}</div></div>`;
     }
 
     // games with friends can switch the timer off (018); daily and runs always have it; solo has no timer
@@ -1499,7 +1526,24 @@
             try {
                 const opts = await O().setGameOptions(cur.id, o);
                 if (G !== cur) return;
-                cur.opts = opts;
+                cur.opts = Object.assign({}, opts, { packs: cur.opts && cur.opts.packs });
+            } catch (e) {
+                if (G !== cur) return;
+                window.CircShell.toast(e.message);
+            }
+            if (G === cur) draw();
+        }));
+        body.querySelectorAll('[data-game-pack]').forEach(b => b.addEventListener('click', async () => {
+            const cur = G;
+            if (!cur || !O().setGamePacks) return;
+            const now = new Set(((cur.opts && cur.opts.packs) || []).map(p => p.id));
+            const id = b.dataset.gamePack;
+            if (now.has(id)) now.delete(id); else now.add(id);
+            b.disabled = true;
+            try {
+                const packs = await O().setGamePacks(cur.id, [...now]);
+                if (G !== cur) return;
+                cur.opts = Object.assign({}, cur.opts || {}, { packs: Array.isArray(packs) ? packs : [] });
             } catch (e) {
                 if (G !== cur) return;
                 window.CircShell.toast(e.message);
@@ -1512,7 +1556,7 @@
             try {
                 const opts = await O().setGameOptions(cur.id, { seconds: Number(b.dataset.secs) });
                 if (G !== cur) return;
-                cur.opts = opts;
+                cur.opts = Object.assign({}, opts, { packs: cur.opts && cur.opts.packs });
             } catch (e) {
                 if (G !== cur) return;
                 window.CircShell.toast(e.message);
