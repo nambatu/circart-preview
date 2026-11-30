@@ -329,6 +329,17 @@ try {
   ok((await text(cleo)).includes('7 of 10 placed right'), "daily done: 7 of 10 right, score shown");
   ok(((await text(cleo)).match(/🟥/g) || []).length === 3 && ((await text(cleo)).match(/🟩/g) || []).length === 7, "daily done: 7 green and 3 red squares");
   await shot(cleo, '12-daily-done');
+  {
+    const nudge = await cleo.textContent('.go-run-nudge').catch(() => '');
+    ok(nudge.includes("This month's run") && (await cleo.locator('.go-run-nudge [data-act="runFromDaily"]').count()) === 1,
+       `daily done: Monthly Run card with a button (task 67): ${nudge.replace(/\s+/g, ' ').trim().slice(0, 120)}`);
+    await cleo.evaluate(() => document.querySelector('.go-run-nudge')?.scrollIntoView({ block: 'center' }));
+    await shot(cleo, '12d-daily-done-run-light');
+    await cleo.emulateMedia({ colorScheme: 'dark' }); await cleo.waitForTimeout(300);
+    await shot(cleo, '12e-daily-done-run-dark');
+    await cleo.emulateMedia({ colorScheme: 'light' }); await cleo.waitForTimeout(300);
+    await cleo.evaluate(() => { document.getElementById('go-body').scrollTop = 0; });
+  }
   const cleoCol = await cleo.evaluate(() => window.CircOnline.myCollection());
   ok(cleoCol && cleoCol.seen.length === 11 && cleoCol.correct.length === 7 && cleoCol.seen.every(id => /^daily:e2e:\d+$/.test(id)),
      `daily collection: returns 11 seen and 7 correct source_ids (${cleoCol?.seen?.length}/${cleoCol?.correct?.length})`);
@@ -404,6 +415,15 @@ try {
   const rkt = await dora.textContent('#ranks-body');
   ok(rkt.includes('🥇') && rkt.includes('dora') && rkt.toLowerCase().includes('winners'), "Ranks → Month: last month's winners with dora 🥇");
   await shot(dora, '19-winners');
+  {
+    const hall = await dora.textContent('#ranks-hall').catch(() => '');
+    ok(hall.includes('Hall of fame') && hall.includes('🥇') && hall.includes('dora'), "Ranks → Month: hall of fame with last month's 🥇 (task 67)");
+    await dora.evaluate(() => document.getElementById('ranks-hall')?.scrollIntoView({ block: 'center' }));
+    await shot(dora, '19b-hall-light');
+    await dora.emulateMedia({ colorScheme: 'dark' }); await dora.waitForTimeout(300);
+    await shot(dora, '19c-hall-dark');
+    await dora.emulateMedia({ colorScheme: 'light' }); await dora.waitForTimeout(300);
+  }
   await dora.click('.tabbar [data-tab="profile"]'); await dora.waitForTimeout(1200);
   ok((await dora.textContent('#profile-body')).includes('Monthly Run · place 1'), "Profile shows dora's badge");
   ok((await dora.$$('#profile-body input.input:not([type=email])')).length === 1 && (await dora.inputValue('#pf-name')) === 'dora', "Profile has ONE name field (the username)");

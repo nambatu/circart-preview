@@ -381,6 +381,12 @@
                     if (G !== cur) return;
                     cur.board = { entries: [] };
                 }
+                // the Monthly Run card under the result (task 67)
+                try {
+                    const r = O().runSummary ? await O().runSummary() : null;
+                    if (G !== cur) return;
+                    cur.runSum = r;
+                } catch (e) { if (G !== cur) return; cur.runSum = null; }
             }
             if (G !== cur) return;
             draw();
@@ -1346,6 +1352,7 @@
           ${G.story && de(G.story, 'outro') ? `<section class="panel go-chapter"><span class="eyebrow">${esc(de(G.story, 'title'))}</span>
             <p>${esc(de(G.story, 'outro'))}</p></section>` : ''}
           <button class="btn primary block" data-act="shareDaily">${esc(t('game.dailyShare'))}</button>
+          ${runNudge()}
           ${top.length ? `<h2 class="label">${esc(t('ranks.today'))}</h2>
             <ol class="go-stand">${top.map(e => `<li class="${e.is_me ? 'me' : ''}"><span class="go-rank" style="width:28px">${e.rank}</span>
               <span class="go-name">${window.CircI18n.who(e.username)}</span><span class="go-pts">${e.score.toLocaleString()}</span></li>`).join('')}</ol>` : ''}
@@ -1354,6 +1361,28 @@
           <p class="note" style="text-align:center">${esc(t('game.dailyTomorrow'))}</p>
           <button class="btn outline block" data-act="home">${esc(t('game.home'))}</button>
         </div>`;
+    }
+
+    // Monthly Run card on the "Daily done" screen: my rank and the gap to the next place,
+    // or an invitation if I haven't played this month (task 67)
+    function runNudge() {
+        const r = G.runSum;
+        if (!r) return '';
+        const n = v => Number(v).toLocaleString();
+        let line;
+        if (r.rank && r.above) {
+            const gap = Number(r.above.value) - Number(r.best);
+            line = t(gap === 1 ? 'done.run.behind1' : 'done.run.behind',
+                     { rank: r.rank, gap: n(gap), name: window.CircI18n.whoText(r.above.username) });
+        } else if (r.rank === 1) line = t('done.run.first');
+        else if (r.best != null) line = t('done.run.played', { score: n(r.best) });
+        else line = t(r.days_left <= 1 ? 'done.run.inviteLast' : 'done.run.invite', { days: r.days_left });
+        return `<section class="panel go-run-nudge">
+            <span class="eyebrow">${esc(t('done.run.eyebrow'))}</span>
+            <b class="serif">${esc(de(r, 'title'))}</b>
+            <p>${esc(line)}</p>
+            <button class="btn outline block" data-act="runFromDaily">${esc(r.active ? t('run.continue') : r.best != null ? t('done.run.again') : t('done.run.try'))}</button>
+          </section>`;
     }
 
     function viewPodium() {
@@ -1798,6 +1827,11 @@
             if (a === 'shareDaily') {
                 const st = cur.st;
                 return shareText(t('game.dailyShareText', { no: cur.challengeNo || '', correct: st.me.correct, total: st.card_count, score: st.me.score.toLocaleString() }) + '\n' + squares());
+            }
+            if (a === 'runFromDaily') {
+                const r = cur.runSum, g = await O().startRun();
+                if (G !== cur) return;
+                return open(g.id, { prevBest: r && r.best != null ? r.best : null });
             }
             if (a === 'runAgain') {
                 const best = Math.max(cur.prevBest || 0, cur.st.me.score);

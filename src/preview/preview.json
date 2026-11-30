@@ -2,13 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 23:30",
+  "label": "Mon 30 Nov, 15:34",
   "changes": [
-    "Guests now show up on all leaderboards, with a small 'guest' tag. Monthly prizes and badges still go to signed-in players only. If you play as a guest, the app reminds you to sign in to keep your place."
+    "The Monthly Run gets more attention. After the daily you now see your place in this month's run and how far you are from the next player, with a button to start a run. Ranks → Month has a new Hall of fame with the top 3 of every past month. In the last 3 days of a month, players who have played the run get one push with their place."
   ],
   "test": [
-    "Play the daily as a guest (e.g. a private window): you should appear in Ranks with the guest tag.",
-    "Ranks → Month: guests and accounts on one board."
+    "Finish the daily: below 'Share result' there is a card for this month's run. Tap 'Try a run' or 'One more run'.",
+    "Ranks → Month: scroll down to the Hall of fame."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

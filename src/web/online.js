@@ -491,6 +491,8 @@
     const monthlyWinners     = month => rpc('monthly_winners', { p_month: month || null });
     // months where I made the top 3: [{month, title, rank, value}], newest first
     const myBadges           = () => rpc('my_badges');
+    // every finished month's top 3 (accounts only), newest first: [{month, title, title_de, entries}]
+    const hallOfFame         = () => rpc('hall_of_fame');
     const myAchievements     = () => rpc('my_achievements');
     const priceSummary       = () => rpc('price_summary');
     const priceLeaderboard   = () => rpc('price_leaderboard');
@@ -615,7 +617,7 @@
         answer, reveal, myGames, watchGame,
         playDaily, dailySummary, dailyLeaderboard, monthlyLeaderboard, alltimeLeaderboard, myStats,
         myResults, rematch, rematchInfo, gameOptions, setGameOptions, pickBonus, startRun, runSummary,
-        monthlyWinners, myBadges, myAchievements, myPacks, myCollection, markPacksSeen, exportMyData,
+        monthlyWinners, hallOfFame, myBadges, myAchievements, myPacks, myCollection, markPacksSeen, exportMyData,
         priceSummary, priceLeaderboard, myStreak, myPainting, guessPainting, myRestorations, myHistory,
         roundLive, callIt, sendReaction, roundResults,
         sendFriendRequest, respondFriendRequest, removeFriend, myFriends, friendProfile, friendsLeaderboard,

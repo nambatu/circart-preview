@@ -32,6 +32,9 @@ select cron.schedule('circart-push-reminders', '*/10 * * * *', 'select public.qu
 -- every 15 minutes: the daily reminder at the hour each player picked (035)
 select cron.schedule('circart-daily-reminder', '*/15 * * * *', 'select public.queue_daily_reminders()');
 
+-- every hour: "3 days left" monthly challenge reminder, once per player per month (041)
+select cron.schedule('circart-run-reminder', '7 * * * *', 'select public.queue_run_reminders()');
+
 -- check:  select jobname, schedule, active from cron.job order by jobname;
 
 -- daily privacy clean-up (011)

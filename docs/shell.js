@@ -874,6 +874,18 @@
               <b>${window.CircI18n.who(e.username)}</b><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol></section>`;
     }
 
+    // Hall of fame (task 67): every finished month's podium, newest first; accounts only
+    function hallOfFame(h) {
+        if (!Array.isArray(h) || !h.length) return '';
+        return `<section class="panel hall" style="margin-top:14px" id="ranks-hall">
+            <div><h2 class="label">${esc(t('ranks.hallTitle'))}</h2><p class="note">${esc(t('ranks.hallNote'))}</p></div>
+            ${h.map(m => `<div class="hall-month"><div class="eyebrow">${esc(monthLabel(m.month))}</div>
+              <div class="note">${esc(de(m, 'title'))}</div>
+              <ol>${(m.entries || []).map(e => `<li class="${e.is_me ? 'me' : ''}"><span class="medal">${MEDALS[e.rank - 1] || e.rank}</span>
+                <b>${window.CircI18n.who(e.username)}</b><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol></div>`).join('')}
+          </section>`;
+    }
+
     async function renderBoard(o) {
         const mySeq = ++ranksSeq;
         const el = $('ranks-board');
@@ -925,7 +937,8 @@
                 el.innerHTML = `<p class="note" style="margin-bottom:8px">${esc(t('game.daily', { no: b.challenge_no }))} · ${esc(b.players === 1 ? t('ranks.players1') : t('ranks.players', { n: b.players }))}</p>
                   ${boardList(b.entries, e => pts(e.score))}`;
             } else if (ranksTab === 'month') {
-                const [b, w] = await Promise.all([o.monthlyLeaderboard(), o.monthlyWinners ? o.monthlyWinners().catch(() => null) : null]);
+                const [b, w, hall] = await Promise.all([o.monthlyLeaderboard(), o.monthlyWinners ? o.monthlyWinners().catch(() => null) : null,
+                                                        o.hallOfFame ? o.hallOfFame().catch(() => null) : null]);
                 if (mySeq !== ranksSeq) return;
                 const fmt = v => b.metric === 'accuracy' ? v + '%' : b.metric === 'best_streak' || b.metric === 'artists_named' ? String(v) : pts(v);
                 b.me = b.me && b.me.ranked === false ? null : b.me;      // guests: their best shows on the home card
@@ -933,7 +946,8 @@
                     <b class="serif" style="font-size:18px">${esc(de(b, 'title'))}</b>
                     <p class="note">${esc(de(b, 'description'))} · ${esc(t('ranks.daysLeft', { n: b.days_left }))}</p></section>
                   ${boardList(b.entries, e => fmt(e.value))}
-                  ${b.me && !b.entries.some(e => e.is_me) ? `<p class="note" style="margin-top:8px">${esc(t('ranks.youRank', { rank: b.me.rank, value: fmt(b.me.value) }))}</p>` : ''}`;
+                  ${b.me && !b.entries.some(e => e.is_me) ? `<p class="note" style="margin-top:8px">${esc(t('ranks.youRank', { rank: b.me.rank, value: fmt(b.me.value) }))}</p>` : ''}
+                  ${hallOfFame(hall)}`;
             } else if (ranksTab === 'price') {
                 const b = await o.priceLeaderboard();
                 if (mySeq !== ranksSeq) return;
