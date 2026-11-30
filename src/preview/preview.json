@@ -2,14 +2,12 @@
   "site": "https://nambatu.github.io/circart-preview",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Sun 29 Nov, 10:40",
+  "label": "Mon 30 Nov, 12:00",
   "changes": [
-    "On a story day the daily reminder now names the story and gives a short teaser, e.g. \"Today's story: Painting power 🎨\". Normal days keep the old reminder.",
-    "The start screen of a story daily now shows the picture of your start card above its story. Tap it to zoom."
+    "For artworks made before 1700, one of the wrong artist answers is now sometimes an 'unknown' option (like 'Unknown master'). So when 'unknown' shows up, it's no longer automatically the right answer."
   ],
   "test": [
-    "Open today's story daily: the start card's picture is on the start screen.",
-    "Keep the daily reminder on: tomorrow's push should say \"Today's story: Painting power\" (or the German version)."
+    "Play a few dailies or games with older paintings and watch for 'Unknown master' as a wrong answer."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }
