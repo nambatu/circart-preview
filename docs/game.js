@@ -1320,7 +1320,7 @@
           <button class="btn outline block" data-act="shareRun">${esc(t('game.dailyShare'))}</button>
           ${top.length ? `<h2 class="label">${esc(t('run.board'))} · ${esc((window.CircI18n.lang === 'de' && b.title_de) || b.title || '')}</h2>
             <ol class="go-stand">${top.map(e => `<li class="${e.is_me ? 'me' : ''}"><span class="go-rank" style="width:28px">${e.rank}</span>
-              <span class="go-name">${esc(e.username)}</span><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol>` : ''}
+              <span class="go-name">${window.CircI18n.who(e.username)}</span><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol>` : ''}
           <h2 class="label">${esc(t('game.yourTimeline'))}</h2>
           ${timeline(false)}
           <button class="btn outline block" data-act="home">${esc(t('game.home'))}</button>
@@ -1341,13 +1341,14 @@
               ${mine && mine.rank ? ' · ' + esc(t('game.dailyRank', { rank: mine.rank, players: b.players })) : ''}</p>
           </div>
           ${mine && !mine.ranked ? `<p class="note" style="text-align:center">${esc(t('game.dailyUnranked'))}</p>` : ''}
+          ${mine && mine.ranked && top.some(e => e.is_me && String(e.username).startsWith('~')) ? `<p class="note" style="text-align:center">${esc(t('game.guestRank', { rank: mine.rank }))}</p>` : ''}
           ${lookBack() ? storyRecap() : ''}
           ${G.story && de(G.story, 'outro') ? `<section class="panel go-chapter"><span class="eyebrow">${esc(de(G.story, 'title'))}</span>
             <p>${esc(de(G.story, 'outro'))}</p></section>` : ''}
           <button class="btn primary block" data-act="shareDaily">${esc(t('game.dailyShare'))}</button>
           ${top.length ? `<h2 class="label">${esc(t('ranks.today'))}</h2>
             <ol class="go-stand">${top.map(e => `<li class="${e.is_me ? 'me' : ''}"><span class="go-rank" style="width:28px">${e.rank}</span>
-              <span class="go-name">${esc(e.username)}</span><span class="go-pts">${e.score.toLocaleString()}</span></li>`).join('')}</ol>` : ''}
+              <span class="go-name">${window.CircI18n.who(e.username)}</span><span class="go-pts">${e.score.toLocaleString()}</span></li>`).join('')}</ol>` : ''}
           ${lookBack() ? '' : `<h2 class="label">${esc(t('game.yourTimeline'))}</h2>
           ${timeline(false)}`}
           <p class="note" style="text-align:center">${esc(t('game.dailyTomorrow'))}</p>

@@ -298,7 +298,7 @@
             text: r ? de(r, 'description') : t('run.rules'),
             status,
             button: `<button class="btn primary block" data-run="play">${esc(r && r.active ? t('run.continue') : t('run.play'))}</button>`,
-            foot: r && r.above ? `<span class="note">🎯 ${esc(t('run.above', { name: r.above.username, score: pts(r.above.value) }))}</span>` : '',
+            foot: r && r.above ? `<span class="note">🎯 ${esc(t('run.above', { name: window.CircI18n.whoText(r.above.username), score: pts(r.above.value) }))}</span>` : '',
         });
         box.querySelector('[data-run="play"]').addEventListener('click', async e => {
             const b = e.currentTarget; b.disabled = true;
@@ -857,7 +857,7 @@
         if (!entries.length) return `<p class="muted">${esc(t(emptyKey || 'ranks.nobody'))}</p>`;
         return `<ol class="go-stand">${entries.map(e => `
             <li class="${e.is_me ? 'me' : ''}"><span class="go-rank" style="width:28px">${e.rank}</span>
-              <span class="go-name">${esc(e.username)}${e.is_me ? ' ' + esc(t('game.you')) : ''}</span>
+              <span class="go-name">${window.CircI18n.who(e.username)}${e.is_me ? ' ' + esc(t('game.you')) : ''}</span>
               <span class="go-pts">${esc(value(e))}</span></li>`).join('')}</ol>`;
     }
 
@@ -871,7 +871,7 @@
             <div class="eyebrow">${esc(t('ranks.winnersTitle', { month: monthLabel(w.month) }))}</div>
             <div class="note">${esc(de(w, 'title'))}</div>
             <ol>${w.entries.map(e => `<li class="${e.is_me ? 'me' : ''}"><span class="medal">${MEDALS[e.rank - 1] || e.rank}</span>
-              <b>${esc(e.username)}</b><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol></section>`;
+              <b>${window.CircI18n.who(e.username)}</b><span class="go-pts">${Number(e.value).toLocaleString()}</span></li>`).join('')}</ol></section>`;
     }
 
     async function renderBoard(o) {

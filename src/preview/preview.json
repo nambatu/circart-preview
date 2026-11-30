@@ -2,12 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 22:30",
+  "label": "Mon 30 Nov, 23:30",
   "changes": [
-    "Sign-in emails now come in one language: German if you use CIRCArt in German, otherwise English."
+    "Guests now show up on all leaderboards, with a small 'guest' tag. Monthly prizes and badges still go to signed-in players only. If you play as a guest, the app reminds you to sign in to keep your place."
   ],
   "test": [
-    "Set the app to Deutsch, sign out, sign in with your email: the email should be German."
+    "Play the daily as a guest (e.g. a private window): you should appear in Ranks with the guest tag.",
+    "Ranks → Month: guests and accounts on one board."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

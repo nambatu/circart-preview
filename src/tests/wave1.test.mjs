@@ -216,31 +216,31 @@ await submitSolo("p_nohandle", { mode: "price", rounds: 20, correct: 20, streak:
 await submitSolo("p_gus", { mode: "price", rounds: 25, correct: 25, streak: 25 });
 
 ps = await call("p_ana", "price_summary");
-ok(ps.best === 10 && ps.runs === 1 && ps.rank === 3 && ps.players === 3
-   && ps.above && ps.above.username === "p_benny" && ps.above.value === 18,
-   `ana price_summary: best=10, rank=3/3, above=p_benny(18)`);
+ok(ps.best === 10 && ps.runs === 1 && ps.rank === 5 && ps.players === 5
+   && ps.above && ps.above.value === 18,
+   `040: ana price_summary: best=10, rank=5/5 (guest + no-name account now ranked), above has 18`);
 
 const psBen = await call("p_ben", "price_summary");
-ok(psBen.best === 18 && psBen.runs === 2 && psBen.rank === 1 && psBen.above === null,
-   "ben price_summary: best across 2 runs, rank 1 tie, above=null");
+ok(psBen.best === 18 && psBen.runs === 2 && psBen.rank === 3 && psBen.above && psBen.above.value === 20,
+   "040: ben price_summary: best across 2 runs, rank 3 tie, above = 20");
 
 plb = await call("p_ana", "price_leaderboard");
-ok(plb.metric === "price_best" && plb.players === 3 && plb.entries.length === 3
-   && plb.entries[0].rank === 1 && plb.entries[1].rank === 1 && plb.entries[2].rank === 3 && plb.entries[2].is_me
-   && plb.me.rank === 3 && plb.me.value === 10 && plb.me.best === 10 && plb.me.runs === 1 && plb.me.ranked === true,
-   "price_leaderboard ranks non-guest username accounts with best > 0, ties share rank 1");
+ok(plb.metric === "price_best" && plb.players === 5 && plb.entries.length === 5
+   && plb.entries[2].rank === 3 && plb.entries[3].rank === 3 && plb.entries[4].rank === 5 && plb.entries[4].is_me
+   && plb.me.rank === 5 && plb.me.value === 10 && plb.me.best === 10 && plb.me.runs === 1 && plb.me.ranked === true,
+   "040: price_leaderboard ranks everyone with best > 0, ties share a rank");
 
 const plbGus = await call("p_gus", "price_leaderboard");
-ok(!plbGus.entries.some(e => e.is_me) && plbGus.me && plbGus.me.rank === null && plbGus.me.best === 25 && plbGus.me.ranked === false,
-   "guest excluded from price_leaderboard entries, sees own me");
+ok(plbGus.entries.some(e => e.is_me && e.username.startsWith("~")) && plbGus.me && plbGus.me.rank === 1 && plbGus.me.best === 25 && plbGus.me.ranked === true,
+   "040: guest on the price_leaderboard, marked ~, rank 1");
 
 const plbZero = await call("p_zero", "price_leaderboard");
 ok(plbZero.me && plbZero.me.best === 0 && plbZero.me.rank === null && plbZero.me.ranked === false,
    "score 0 not ranked on price_leaderboard");
 
 const plbNoH = await call("p_nohandle", "price_leaderboard");
-ok(plbNoH.me && plbNoH.me.best === 20 && plbNoH.me.rank === null && plbNoH.me.ranked === false,
-   "account without username not ranked on price_leaderboard");
+ok(plbNoH.me && plbNoH.me.best === 20 && plbNoH.me.rank === 2 && plbNoH.me.ranked === true,
+   "040: account without username is ranked under its display name");
 
 // ─── 3. Grace Daily Streak (45) ─────────────────────────────────────────────
 console.log("\n3. Grace Daily Streak (45)");

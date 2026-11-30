@@ -73,14 +73,14 @@ ok(st.players.length === 0, "daily doesn't send the whole world's player list");
 const c = await call("ana", "next_card", g1.id);
 ok(c.wait === "turn_done", "no more cards today");
 let lb = await call("ben", "daily_leaderboard", null);
-ok(lb.entries.length === 3 && lb.entries[0].username === "ana" && lb.entries[2].username === "dan_d",
+ok(lb.entries.length === 4 && lb.entries.some(e => e.username.startsWith("~")) && lb.entries[3].username === "dan_d",
    `daily ranking: ${lb.entries.map(e => e.username + " " + e.score).join(", ")}`);
-ok(!lb.entries.some(e => e.username === null), "guests aren't ranked…");
+ok(!lb.entries.some(e => e.username === null), "040: guests are ranked under their guest name (marked ~)…");
 lb = await call("gus", "daily_leaderboard", null);
-ok(lb.me.score > 0 && lb.me.ranked === false, "…but see their own score");
+ok(lb.me.score > 0 && lb.me.ranked === true, "…and see their own rank");
 ok(lb.players === 4, "player count includes guests");
 let sum = await call("ana", "daily_summary");
-ok(sum.status === "done" && sum.me.rank === 1 && sum.streak === 1, "home card: done, rank 1, streak 1");
+ok(sum.status === "done" && sum.me.rank <= 2 && sum.streak === 1, "home card: done, top rank, streak 1");
 
 console.log("\nday 2");
 await setClock("2026-11-02T00:30:00+01:00");

@@ -403,7 +403,9 @@
             'ranks.nobody': 'Nobody on the board yet. Paint yourself in first!',
             'ranks.you': 'You',
             'ranks.youRank': 'You: #{rank} · {value}',
-            'ranks.notRanked': 'Sign in and pick a name in your Profile to appear here.',
+            'ranks.notRanked': 'You are on the board as a guest. Sign in and pick a name in your Profile to keep your place.',
+            'ranks.guest': 'guest',
+            'game.guestRank': 'You are #{rank} today. Sign in to keep your place on the board.',
             'ranks.daysLeft': '{n} days left',
             'ranks.online': 'ONLINE GAMES',
             'ranks.wins': 'wins',
@@ -711,7 +713,11 @@
         return v;
     };
 
-    window.CircI18n = { t, apply, setLanguage, languages, extend, esc, de, get lang() { return lang; } };
+    // names on the leaderboards: guests come back from the server as "~name" (migration 040)
+    const whoText = n => String(n == null ? '' : n).replace(/^~/, '');
+    const who = n => (String(n || '').startsWith('~')
+        ? `${esc(whoText(n))} <small class="guest-tag">${esc(t('ranks.guest'))}</small>` : esc(n));
+    window.CircI18n = { t, apply, setLanguage, languages, extend, esc, de, who, whoText, get lang() { return lang; } };
     (window.CIRC_PENDING_LANGS || []).forEach(a => extend.apply(null, a));
     if (typeof document !== 'undefined') document.addEventListener('DOMContentLoaded', loadTriviaDe);
 })();

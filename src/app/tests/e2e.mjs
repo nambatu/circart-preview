@@ -964,6 +964,8 @@ try {
   await shot(dora, 'w2-friends-profile-light');
   await dora.click('[data-fr-open="ana_1"]');
   await dora.waitForSelector('body > .modal .modal-content');
+  await dora.waitForFunction(() => { const m = document.querySelector('body > .modal .modal-content'); return m && m.textContent.includes('ana_1'); }, null, { timeout: 8000 }).catch(() => {});
+  await dora.waitForTimeout(300);
   const frModalTxt = await dora.textContent('body > .modal .modal-content');
   ok(frModalTxt.includes('ana_1') && (await dora.locator('body > .modal .hist-row').count()) === 0,
      "friends (task 33): tapping friend opens read-only stats & badges sheet with zero play history");
