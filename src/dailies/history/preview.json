@@ -1766,5 +1766,67 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-11-29",
+        "cards": [
+            {
+                "id": "h7yxs599e6",
+                "year": 1534,
+                "title": "Recanati Annunciation",
+                "artist": "Lorenzo Lotto",
+                "position": 0
+            },
+            {
+                "id": "gpbfn34b2x",
+                "year": 1850,
+                "title": "Ecce Ancilla Domini!",
+                "artist": "Dante Gabriel Rossetti",
+                "position": 1
+            },
+            {
+                "id": "dy6y3mwjfc",
+                "year": 1333,
+                "title": "Annunciation with St. Margaret and St. Ansanus",
+                "artist": "Simone Martini and Lippo Memmi",
+                "position": 2
+            },
+            {
+                "id": "suahzgkjpz",
+                "year": 1898,
+                "title": "The Annunciation",
+                "artist": "Henry Ossawa Tanner",
+                "position": 3
+            },
+            {
+                "id": "5heteturzv",
+                "year": 1475,
+                "title": "Annunciation",
+                "artist": "Leonardo da Vinci",
+                "position": 4
+            },
+            {
+                "id": "7nj76gxbha",
+                "year": 1891,
+                "title": "Ia Orana Maria (Hail Mary)",
+                "artist": "Paul Gauguin",
+                "position": 5
+            },
+            {
+                "id": "eqnpdx8y8g",
+                "year": 1436,
+                "title": "The Annunciation",
+                "artist": "Jan van Eyck",
+                "position": 6
+            },
+            {
+                "id": "82733uchnq",
+                "year": 1623,
+                "title": "Annunciation",
+                "artist": "Orazio Gentileschi",
+                "position": 7
+            }
+        ],
+        "story": "annunciation"
     }
 ]
