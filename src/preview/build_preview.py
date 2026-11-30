@@ -13,7 +13,7 @@ What it does
   3. Publishes every image again under its year-free key (docs/art/<key>.jpg).
      Keys live in <out>/card_keys.json so they stay the same between builds.
   4. Makes it obviously a preview: "CIRCArt Preview" name, a banner with the
-     build time linking to a "What's new / what to test" page, no CNAME
+     build time linking to a "What's new / what to test" page, CNAME = host of "site" (none for github.io)
      (so it never claims a custom domain).
   5. Writes supabase/migrations/*.sql and supabase/deck.sql for the GitHub
      Action, which applies them to the preview database.
@@ -118,7 +118,7 @@ def main():
     docs = out / "docs"
     clean_dir(docs)
     shutil.copytree(src_docs, docs, dirs_exist_ok=True)
-    (docs / "CNAME").unlink(missing_ok=True)          # never claim the real domain
+    (docs / "CNAME").unlink(missing_ok=True)          # written again at the end, from the site's address
     (docs / ".nojekyll").write_text("")               # serve files as they are
     for stale in (docs / "app.js", docs / "Abstract Painting Loader.json"):
         stale.unlink(missing_ok=True)
@@ -281,9 +281,12 @@ def main():
                       "event.respondWith(networkFirst(request, SHELL_CACHE));")
         s += (claude / "app" / "sw-push.js").read_text(encoding="utf-8")   # push + notification taps
         sw.write_text(s, encoding="utf-8")
+    # custom domain (Admin, 30 Nov 2026: the preview is the public site): CNAME = the site's host.
+    # A github.io site gets no CNAME, so it can never claim a domain by accident.
+    host = urlparse(site).hostname or ""
     (docs / "CNAME").unlink(missing_ok=True)
-    if (docs / "CNAME").exists():
-        sys.exit("build_preview: CNAME must never exist in preview docs/")
+    if host and not host.endswith("github.io"):
+        (docs / "CNAME").write_text(host + "\n", encoding="utf-8")
 
     # every script and stylesheet the page loads must really be there
     # (6 Nov: packs.js was missing from the build for a day and nobody noticed)

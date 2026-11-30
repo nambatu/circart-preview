@@ -45,6 +45,10 @@ done
 PY="${PY:-$(command -v python3 || command -v python)}"
 "$PY" "$PV/preview/build_preview.py" --game "$GAME" --claude "$PV" --out "$OUT" --config "$SRC/preview/preview.json"
 for f in docs/*.js; do node --check "$f" || { echo "syntax error in $f"; exit 1; }; done
+# the custom domain must survive every deploy (Admin, 30 Nov 2026)
+SITE=$("$PY" -c "import json,sys; print(json.load(open(sys.argv[1]))['site'].rstrip('/'))" "$SRC/preview/preview.json")
+HOST=$("$PY" -c "from urllib.parse import urlparse; import sys; print(urlparse(sys.argv[1]).hostname or '')" "$SITE")
+case "$HOST" in *github.io|"") rm -f docs/CNAME ;; *) echo "$HOST" > docs/CNAME ;; esac
 git add -A
 git diff --cached --quiet && { echo "nothing to deploy"; exit 0; }
 git -c user.name="circart-bot" -c user.email="circart-preview-bot@users.noreply.github.com" commit -q -m "$MSG
@@ -100,4 +104,4 @@ if db_failed:
     sys.exit("ERROR: preview-db did not succeed")
 PYEOF
 fi
-echo "done: https://nambatu.github.io/circart-preview/"
+echo "done: $SITE/"

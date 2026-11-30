@@ -8,7 +8,7 @@ repo (a clone of nambatu/circart-preview):
   docs/art/<key>.jpg     → copies of downloaded photos (second run, after the download)
 
   python3 publish_story.py --stories <folder with <date>-<slug>.json> --out <preview clone> \
-                           --deck <folder with card_keys.py> [--site https://nambatu.github.io/circart-preview]
+                           --deck <folder with card_keys.py> [--site <default: preview.json site>]
 
 Run it once, commit + push (photos get downloaded), pull, run it again, commit + push
 (the cards then use the preview's own copies). Every story file in --stories is
@@ -25,8 +25,11 @@ def main():
     ap.add_argument("--stories", required=True, help="folder with <date>-<slug>.json files")
     ap.add_argument("--out", required=True, help="clone of nambatu/circart-preview")
     ap.add_argument("--deck", required=True, help="folder with card_keys.py (claude/backend/deck)")
-    ap.add_argument("--site", default="https://nambatu.github.io/circart-preview")
+    ap.add_argument("--site", default=None, help="default: 'site' from preview.json next to this file")
     a = ap.parse_args()
+    if not a.site:
+        import json as _json
+        a.site = _json.loads((HERE / "preview.json").read_text(encoding="utf-8"))["site"].rstrip("/")
     out = Path(a.out)
     sys.path.insert(0, str(HERE))
     sys.path.insert(0, str(Path(a.deck)))
