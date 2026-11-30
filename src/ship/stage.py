@@ -233,6 +233,8 @@ def main():
     shutil.copy2(be / "web" / "online.js", game / "www" / "online.js")   # placeholders; build fills them
     for f in ROOT_FROM_DECK:
         shutil.copy2(be / "deck" / f, game / f)
+    if (be / "deck" / "image_fixes").is_dir():               # replacement pictures (deck_fixes.IMAGE_FIX)
+        shutil.copytree(be / "deck" / "image_fixes", game / "image_fixes", dirs_exist_ok=True)
     weekly_src = be / "weekly" / "paintings.json"
     if not weekly_src.exists() and a.preview_repo:
         cand_weekly = Path(a.preview_repo).resolve() / "src" / "weekly" / "paintings.json"

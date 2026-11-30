@@ -161,6 +161,7 @@ def main():
     (docs / "artline.json").write_text(json.dumps(all_cards, ensure_ascii=False, indent=2), encoding="utf-8")
     cards = [c for c in all_cards if c.get("id")]
     keys, added, _ = card_keys.load_keys(cards)
+    log(f"deck fixes: {deck_fixes.copy_fixed_images(cards, docs / 'images')} replaced pictures")
     (docs / "art").mkdir(exist_ok=True)
     n = 0
     for c in cards:

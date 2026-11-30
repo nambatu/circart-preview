@@ -475,6 +475,7 @@ def main():
         print(f"  + deck fixes applied ({fixed} style updates)")
         cards = [c for c in all_cards if c.get("id")]
         keys, added, key_file = load_keys(cards)
+        print(f"  + {deck_fixes.copy_fixed_images(cards, DST / 'images')} replaced pictures (deck_fixes.IMAGE_FIX)")
         for c in cards:
             name = image_name(c)
             if not name:

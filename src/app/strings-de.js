@@ -156,6 +156,8 @@
         'game.yourGuess': 'Dein Tipp',
         'game.rightSpot': 'Richtiger Platz auf deinem Zeitstrahl.',
         'game.offByOne': 'Ganz knapp, du lagst nur eine Karte daneben.',
+        'game.yearsOff': 'Deine Stelle war {n} Jahre entfernt.',
+        'game.yearsOffOne': 'Deine Stelle war nur ein Jahr entfernt.',
         'game.offBy': 'Du lagst {n} Karten daneben.',
         'game.streak': '{n} in Folge · Serienbonus',
         'game.next': 'Weiter',

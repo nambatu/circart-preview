@@ -104,7 +104,9 @@ def build_rows(cards, keys, site):
             "tier": tier,
             "explicit": bool(c.get("explicit")),
             "visual_type": c.get("visual_type") or "object",
-            "image_url": f"{site}/art/{keys[cid]}.jpg" if has_image else None,
+            "image_url": (f"{site}/art/{keys[cid]}.jpg" + (f"?v={deck_fixes.IMAGE_FIX[cid][1]}"
+                          if deck_fixes is not None and cid in getattr(deck_fixes, "IMAGE_FIX", {}) else ""))
+                         if has_image else None,
             "trivia": texts["trivia"],
             "wikidata_qid": c.get("wikidata_qid"),
             "active": True,

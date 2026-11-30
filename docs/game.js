@@ -702,8 +702,12 @@
             if (i < to) strip += `<li class="go-ob-year">${esc(ys[i])}</li>`;
         }
         if (to < n) strip += '<li class="go-ob-more">…</li>';
+        // years between the card and the nearest edge of the gap I picked (FB #7)
+        const yr = Number(year), edge = Number(mine > right ? ys[mine - 1] : ys[mine]);
+        const yrs = Number.isFinite(yr) && Number.isFinite(edge) ? Math.abs(edge - yr) : null;
+        const yrsLine = yrs ? `<span class="note go-yb-years">${esc(yrs === 1 ? t('game.yearsOffOne') : t('game.yearsOff', { n: yrs }))}</span>` : '';
         return `<section class="go-yearbox bad">
-          <div class="go-yb-top">${y}<span>${esc(d === 1 ? t('game.offByOne') : t('game.offBy', { n: d }))}</span></div>
+          <div class="go-yb-top">${y}<span>${esc(d === 1 ? t('game.offByOne') : t('game.offBy', { n: d }))}${yrsLine ? '<br>' + yrsLine : ''}</span></div>
           <ol class="go-ob-strip" aria-hidden="true">${strip}</ol></section>`;
     }
 

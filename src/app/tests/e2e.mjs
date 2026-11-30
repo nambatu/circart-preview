@@ -223,6 +223,7 @@ try {
     await waitText(ana, 'Next');
     if (k === 0) { ok(/\d{4}/.test(await text(ana)), "then the card's year and story"); await shot(ana, '7-async-result'); }
     if (k === 1) { const tx = await text(ana); ok(tx.includes('Back to the drawing board') && tx.includes('Your guess') && /cards? off/.test(tx), "wrong placement shown, with where I put it");
+      ok(/(\d+ years|one year) away/.test(tx), "FB #7: how many years my spot was away");
       await ana.waitForTimeout(1000); await shot(ana, '7c-async-wrong'); }
     await ana.click('[data-act="next"]');
   }

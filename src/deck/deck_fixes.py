@@ -33,6 +33,8 @@ STYLE_NONE = [
 # Wrong or unclear descriptions reported by players and checked (20 Nov 2026).
 # "This Is Fine": the card image shows the whole six-panel strip, the old text talked about two panels.
 TRIVIA_FIX = {
+    # FB #6 (30 Nov 2026): say which version the picture shows
+    "1944-francis-bacon-three-studies-for-figures-at-the": "Shown in London in April 1945, in the same weeks the first photographs from Belsen and Buchenwald were appearing in British newspapers, and viewers reportedly left the room. Bacon later said the exhibition made his name and that he had destroyed nearly all his earlier work. The figures are based on the Furies. He painted on the unprimed reverse of the canvas, which meant the paint could never be corrected once applied. Forty-four years later, in 1988, Bacon painted a larger second version of the triptych with a blood-red background, which also belongs to the Tate. This card shows the 1944 original in orange.",
     "2013-kc-green-this-is-fine": (
         "The strip has six panels: a dog in a hat sits in a burning room with a coffee cup and says "
         "everything is fine. The meme usually shows only the first two, and what it cuts off is the rest "
@@ -50,6 +52,31 @@ _DE_FILE = Path(__file__).with_name("trivia_de.json")
 TRIVIA_DE = json.loads(_DE_FILE.read_text(encoding="utf-8")) if _DE_FILE.exists() else {}
 
 
+# Wrong pictures in the base deck: card id -> (replacement file in image_fixes/, version).
+# The version goes into the image links so phones load the new picture instead of a cached one.
+# Bacon 1944 (FB #6, 30 Nov 2026): the game showed the 1988 "Second Version of Triptych 1944"
+# (deep red); replaced with the 1944 original (orange), low-res copy from English Wikipedia.
+IMAGE_FIX = {
+    "1944-francis-bacon-three-studies-for-figures-at-the": ("1944-francis-bacon-three-studies-for-figures-at-the.jpg", "20261130"),
+}
+
+
+def copy_fixed_images(cards, images_dir):
+    """Copy the replacement pictures over the deck's images (call after apply()). Returns the count."""
+    import shutil
+    n = 0
+    for c in cards:
+        fix = IMAGE_FIX.get(c.get("id"))
+        if not fix:
+            continue
+        name = (c.get("image_local") or "").replace("\\", "/").split("/")[-1].split("?")[0]
+        src = Path(__file__).with_name("image_fixes") / fix[0]
+        if name and src.exists():
+            shutil.copy2(src, Path(images_dir) / name)
+            n += 1
+    return n
+
+
 def apply(cards, fix_text=lambda s: s):
     """Returns how many cards were changed. Also repairs broken characters in names (AbramoviÄ‡)."""
     n = 0
@@ -61,6 +88,8 @@ def apply(cards, fix_text=lambda s: s):
             c["trivia"] = TRIVIA_FIX[c["id"]]
         if isinstance(c.get("trivia"), str):
             c["trivia"] = fix_text(c["trivia"])        # same text the server gets from sync_deck
+        if c.get("id") in IMAGE_FIX and c.get("image_local"):
+            c["image_local"] = c["image_local"].split("?")[0] + "?t=" + IMAGE_FIX[c["id"]][1]
         if c.get("id") in TRIVIA_DE:
             c["trivia_de"] = TRIVIA_DE[c["id"]]
         for f in ("artist", "title"):

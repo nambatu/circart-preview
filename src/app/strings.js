@@ -160,6 +160,8 @@
             'game.yourGuess': 'Your guess',
             'game.rightSpot': 'Right spot on your timeline.',
             'game.offByOne': 'So close, you were just one card off.',
+            'game.yearsOff': 'Your spot was {n} years away.',
+            'game.yearsOffOne': 'Your spot was just one year away.',
             'game.offBy': 'You were {n} cards off.',
             'game.streak': '{n} in a row · streak bonus',
             'game.next': 'Next',

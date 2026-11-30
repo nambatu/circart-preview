@@ -2,15 +2,16 @@
   "site": "https://nambatu.github.io/circart-preview",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 13:30",
+  "label": "Mon 30 Nov, 16:00",
   "changes": [
+    "Feedback #7: when you place a card wrong, you now also see how many years your spot was away, not just how many cards.",
+    "Feedback #6: Francis Bacon's 'Three Studies for Figures at the Base of a Crucifixion' showed the 1988 second version. It now shows the 1944 original in orange, and the card text explains the two versions.",
     "The artist or style you pick is now a filled wine-red button, not just a thin outline, so you can see your choice clearly in dark mode too.",
-    "The app now tells phone browsers that it has its own dark mode, so browsers like Samsung Internet don't repaint its colours.",
-    "For artworks made before 1700, one of the wrong artist answers is now sometimes an 'unknown' option (like 'Unknown master'). So when 'unknown' shows up, it's no longer automatically the right answer."
+    "The app now tells phone browsers that it has its own dark mode, so browsers like Samsung Internet don't repaint its colours."
   ],
   "test": [
-    "Switch the phone to dark mode, play a card and pick an artist and a style: both choices should stand out clearly.",
-    "If the friend who reported it uses Samsung Internet or opens the app from WhatsApp or Instagram, ask them to try again."
+    "Place a card in the wrong spot and look for 'Your spot was … years away'.",
+    "Find the Bacon triptych (Gallery): it should be orange now. If your phone still shows the red one, close and reopen the app."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }
