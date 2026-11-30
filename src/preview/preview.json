@@ -2,13 +2,12 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 20:00",
+  "label": "Mon 30 Nov, 21:30",
   "changes": [
-    "CIRCArt no longer calls itself a preview: the banner at the top is gone. Every update since 9 November is listed under Profile → What's new."
+    "The privacy page now names Brevo, the EU service that will send the sign-in emails. It only gets your email address and the code, and it doesn't track opens or clicks."
   ],
   "test": [
-    "Profile → What's new: the full list of updates opens.",
-    "The browser tab and home screen name say CIRCArt."
+    "Profile → Privacy: section 7 lists Brevo in English and German."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

@@ -1,5 +1,12 @@
 [
  {
+  "label": "Mon 30 Nov, 21:30",
+  "date": "2026-11-30",
+  "changes": [
+   "The privacy page now names Brevo, the EU service that will send the sign-in emails. It only gets your email address and the code, and it doesn't track opens or clicks."
+  ]
+ },
+ {
   "label": "Mon 30 Nov, 20:00",
   "date": "2026-11-30",
   "changes": [

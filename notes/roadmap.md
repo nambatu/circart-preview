@@ -345,3 +345,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-11-30 · Claude · FB #6 (Bacon picture) + FB #7 (years off) · deployed
 - 2026-11-30 · Claude · task 65 domain move · deployed, live over HTTPS, old github.io forwards
 - 2026-11-30 · Claude · public look + full changelog in settings · deployed
+- 2026-11-30 · Claude · email sender chosen: Brevo free plan (Admin sets up account, DNS via the domain admin, SMTP in Supabase); privacy pages name Brevo · waiting for DNS
