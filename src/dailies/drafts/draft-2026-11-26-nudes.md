@@ -6,7 +6,7 @@ Idea 19 (Admin, 25 Nov: "for a free day, put David in, mix in more niche works")
 |---|---|
 | **Theme** | Greatest nudes of all time / Die größten Akte aller Zeiten |
 | **Red thread** | The naked body from Bible stories and goddesses to bathrooms and Jobcentres, and the question of who is looking at whom. |
-| **Suggested date** | **Thu 3 Dec** (a free day; build in the Tue 1 run). Tue 1 Dec works too if you'd rather have it sooner. |
+| **Date (approved 30 Nov)** | **Fri 4 Dec** (Admin: one normal day between stories). Was suggested: **Thu 3 Dec** (a free day; build in the Tue 1 run). Tue 1 Dec works too if you'd rather have it sooner. |
 | **Questions after each card** | Nine artists, many styles → artist and style questions stay on. |
 
 ## Works (start card + 8, order as played)

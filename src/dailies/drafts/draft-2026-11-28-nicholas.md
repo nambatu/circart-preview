@@ -6,7 +6,7 @@ Idea 10 (calendar days: St Nicholas, 6 December). Written in the museum guide + 
 |---|---|
 | **Theme** | From bishop to Santa / Vom Bischof zum Weihnachtsmann |
 | **Red thread** | How a bishop from Myra slowly turns into Santa Claus, one picture at a time. |
-| **Suggested date** | **Sun 6 Dec** (St Nicholas Day; build in the Thu 3 or Fri 4 run). Sat 5 Dec (Nikolausabend) works too. |
+| **Date (approved 30 Nov)** | **Sun 6 Dec**. Was suggested: **Sun 6 Dec** (St Nicholas Day; build in the Thu 3 or Fri 4 run). Sat 5 Dec (Nikolausabend) works too. |
 | **Questions after each card** | Seven artists, many styles → artist and style questions stay on. |
 
 ## Works (start card + 6, order as played)
