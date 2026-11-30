@@ -820,7 +820,7 @@ try {
   await playSoloCards(dora, packDeck, 5, { wantWrong: false, verifyPackImage: true });
   ok(!!(await dora.$('[data-act="soloAgain"]')), "pack solo: plays cleanly on #game-online-screen to finished screen");
 
-  console.log("\nwave 1: streak + weekly painting (Gallery-only) + price mode + compact history + badges");
+  console.log("\nwave 1: streak (painting of the week removed in task 68) + price mode + compact history + badges");
   // Cleo finished today's daily (Fri 2026-11-20 -> day 4 of week 2026-11-16)
   await cleo.goto('http://localhost:8772/?as=cleo'); await homeReady(cleo);
   await cleo.waitForSelector('#home-streak:not(.hidden)');
@@ -830,14 +830,15 @@ try {
      `home: single streak pill '${cleoStreak.trim()}', no duplicate flame in Daily, and no weekly frame on Home`);
   await shot(cleo, 'w1-home-clean-light');
   await cleo.click('#home-streak');
-  await cleo.waitForSelector('[data-open-studio]');
-  await cleo.click('[data-open-studio]');
-  await cleo.waitForSelector('#gallery-restorations .wk-card');
-  ok((await cleo.locator('#gallery-restorations .wk-patch').count()) === 1,
-     "Gallery -> Restorations (Cleo): active weekly painting opens from streak popover with 1 cleaned patch");
-  await shot(cleo, 'w1-gallery-painting-light');
+  await cleo.waitForSelector('.wk-streak-pop');
+  ok(!(await cleo.$('[data-open-studio]')), "streak popover: no Painting of the Week button any more (task 68)");
+  await cleo.click('body > .modal [data-close]');
+  await cleo.click('.tabbar [data-tab="gallery"]');
+  await cleo.waitForSelector('#gallery-seg [data-gview="packs"]');
+  ok(!(await cleo.$('#gallery-seg [data-gview="restorations"]')) && !(await cleo.$('#gallery-restorations')),
+     "gallery: no Restorations view any more (task 68)");
 
-  // Dora plays 3 days in week 2026-11-16 (Mon..Wed), guesses artist in Gallery, finishes Sunday -> Restorations
+  // Dora plays dailies on four days of the week of 16 Nov (kept as data setup for the later steps)
   const finishDailyAt = async (who, iso) => {
     await run(() => db.exec(`set circart.test_now = '${iso}'`));
     const dg = await rpc(who, 'play_daily', {});
@@ -851,28 +852,7 @@ try {
   await finishDailyAt('dora', '2026-11-16T12:00:00+01:00');
   await finishDailyAt('dora', '2026-11-17T12:00:00+01:00');
   await finishDailyAt('dora', '2026-11-18T12:00:00+01:00');
-  await dora.goto('http://localhost:8772/?as=dora'); await homeReady(dora);
-  await dora.click('.tabbar [data-tab="gallery"]');
-  await dora.waitForSelector('#gallery-seg [data-gview="restorations"]');
-  await dora.click('#gallery-seg [data-gview="restorations"]');
-  await dora.waitForSelector('[data-wk-guess]');
-  await dora.click('[data-wk-guess]');
-  await dora.waitForSelector('[data-wk-choice]');
-  await dora.click('[data-wk-choice]');
-  await dora.waitForSelector('#wk-guess-res:not(.hidden)');
-  ok((await dora.textContent('#wk-guess-res')).trim().length > 0, "weekly painting: 3-day artist guess in Gallery saves and shows feedback");
-  await dora.click('body > .modal [data-close]');
-  await dora.waitForSelector('body > .modal', { state: 'detached' }).catch(() => {});
   await finishDailyAt('dora', '2026-11-22T12:00:00+01:00');
-  await dora.goto('http://localhost:8772/?as=dora'); await homeReady(dora);
-  await dora.click('.tabbar [data-tab="gallery"]');
-  await dora.waitForSelector('#gallery-seg [data-gview="restorations"]');
-  await dora.click('#gallery-seg [data-gview="restorations"]');
-  await dora.waitForSelector('#gallery-restorations .wk-rest-card');
-  ok((await dora.textContent('#gallery-restorations')).includes('Vermeer')
-     && (await dora.locator('#gallery-restorations .wk-rest-card').count()) >= 1,
-     "Gallery -> Restorations lists completed Sunday weekly restoration");
-  await shot(dora, 'w1-restorations-light');
   await run(() => db.exec('reset circart.test_now'));
 
   // Dora (ranked username dora_2) plays Price Mode (3 right, 3 wrong -> score 3, Ledger, Ranks Price tab)
@@ -929,11 +909,6 @@ try {
   // Dark mode screenshot of Price Mode + Profile Compact History + Price Leaderboard
   await ben.goto('http://localhost:8772/?as=ben'); await homeReady(ben);
   await shot(ben, 'w1-home-clean-dark');
-  await ben.click('.tabbar [data-tab="gallery"]');
-  await ben.waitForSelector('#gallery-seg [data-gview="restorations"]');
-  await ben.click('#gallery-seg [data-gview="restorations"]');
-  await ben.waitForSelector('#gallery-restorations .wk-card');
-  await shot(ben, 'w1-gallery-painting-dark');
   await ben.click('.tabbar [data-tab="play"]'); await homeReady(ben);
   await ben.waitForSelector('[data-price="play"]');
   await ben.click('[data-price="play"]');

@@ -224,14 +224,14 @@
         const u = await safeUser(o);
         $('home-avatar').textContent = u ? (await profileName()).slice(0, 1).toUpperCase() : '?';
         renderDaily(o, u);
-        renderStreakAndPainting(o, u);
+        renderStreak(o, u);
         renderRun(o, u);
         renderPrice(o, u);
         checkPacks(o, u);
         renderOnlineHome(o, u);
     }
 
-    async function renderStreakAndPainting(o, u) {
+    async function renderStreak(o, u) {
         if (!window.CircStreak) return;
         if (!o || !u || !o.myStreak) {
             window.CircStreak.renderHeaderStreak(null);
@@ -359,7 +359,7 @@
 
     // ─── card packs: unlock check on home, the collection in the Gallery ──
     let packsCache = null;          // my_packs() result
-    let galleryView = 'works';      // 'works' | 'packs'
+    let galleryView = 'works';      // 'works' | 'packs' | 'styles'
     let openPack = null;            // pack id shown in detail, or null
 
     async function checkPacks(o, u) {
@@ -381,11 +381,9 @@
         if ($('gallery-count')) $('gallery-count').classList.toggle('hidden', v !== 'works');
         $('gallery-packs').classList.toggle('hidden', v !== 'packs');
         if ($('gallery-styles')) $('gallery-styles').classList.toggle('hidden', v !== 'styles');
-        if ($('gallery-restorations')) $('gallery-restorations').classList.toggle('hidden', v !== 'restorations');
         if (v === 'works' && window.CircCollection) window.CircCollection.renderGallery($('gallery-grid'));
         if (v === 'packs') renderGalleryPacks();
         if (v === 'styles' && window.CircStyles) window.CircStyles.renderGuide($('gallery-styles'));
-        if (v === 'restorations' && window.CircStreak) window.CircStreak.renderRestorations($('gallery-restorations'), online());
     }
 
     async function renderGalleryPacks() {
@@ -2116,10 +2114,6 @@
             pushLocalHistory(game);
             const o = online();
             if (o && game && game.cards && game.cards.length > 1) o.saveSoloGame(game);
-        },
-        openRestorations() {
-            galleryView = 'restorations';
-            showTab('gallery');
         },
         // Cards this player saw on any device in the last day (artline ids).
         serverSeen: () => serverSeen,

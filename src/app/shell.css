@@ -500,47 +500,10 @@ body.tabs-on #install-hint { bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .st-ex figcaption { font-size: 12px; line-height: 1.3; opacity: .75; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .st-help { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin-left: 6px; border-radius: 50%; border: 1px solid currentColor; background: transparent; color: var(--accent-text); font-weight: 600; font-size: 14px; cursor: pointer; vertical-align: middle; }
 
-/* ---------- Painting of the Week & Conservation Studio (task 45) ---------- */
+/* ---------- Streak popover (task 45; the Painting of the Week was removed in task 68) ---------- */
 .wk-streak-pop { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
 .wk-streak-flame { font-family: var(--font-heading); font-size: 32px; font-weight: 700; line-height: 1.1; }
 .wk-streak-facts { width: 100%; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left; }
-.wk-mat { padding: 8px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
-.wk-canvas { position: relative; overflow: hidden; border-radius: 6px; background: #2d2518; min-height: 140px; }
-.wk-base { display: block; width: 100%; height: auto; }
-.wk-patch { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; display: block; }
-@keyframes wkWipe {
-    from { clip-path: inset(0 100% 0 0); }
-    to { clip-path: inset(0 0 0 0); }
-}
-.wk-patch.wk-wipe { animation: wkWipe 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-@media (prefers-reduced-motion: reduce) { .wk-patch.wk-wipe { animation: none; } }
-.wk-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; padding: 4px 0; }
-.wk-day { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.wk-dot {
-    width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-    font-size: 13px; font-weight: 700; border: 1.5px dashed var(--line); color: var(--text-secondary);
-}
-.wk-day.earned .wk-dot {
-    border-style: solid;
-    border-color: color-mix(in srgb, var(--partial) 60%, var(--line));
-    background: color-mix(in srgb, var(--partial) 22%, var(--card-bg));
-    color: var(--text-primary);
-}
-.wk-day.earned.latest .wk-dot { border-color: var(--accent-color); background: var(--accent-color); color: var(--on-accent); }
-.wk-day.earned.perfect .wk-dot { box-shadow: 0 0 0 2px #c9a227; }
-.wk-day.today:not(.earned) .wk-dot { border-color: var(--accent-text); }
-.wk-dlbl { font-size: 11px; color: var(--text-secondary); font-weight: 500; }
-.wk-placard { display: flex; flex-direction: column; gap: 6px; padding-top: 2px; }
-.wk-meta { font-size: 14px; }
-.wk-view-toggle { height: auto; padding: 0; font-size: 13px; }
-.wk-guess-opts { display: flex; flex-direction: column; gap: 8px; }
-.wk-guess-res { padding: 10px 12px; border-radius: 10px; font-weight: 600; font-size: 14px; text-align: center; }
-.wk-guess-res.ok { background: color-mix(in srgb, var(--success) 16%, var(--card-bg)); color: var(--success); }
-.wk-guess-res.bad { background: color-mix(in srgb, var(--error) 12%, var(--card-bg)); color: var(--error); }
-.wk-spotted { font-weight: 600; color: var(--success); margin: 0; }
-.gallery-restorations { max-width: 720px; margin: 0 auto; padding: 12px; }
-.wk-rest-list { display: flex; flex-direction: column; gap: 14px; }
-.wk-rest-card { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
 
 /* ---------- Price Mode (task 46) ---------- */
 .price-bar { justify-content: space-between; align-items: center; gap: 8px; }

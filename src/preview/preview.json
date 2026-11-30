@@ -2,13 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 15:34",
+  "label": "Mon 30 Nov, 15:45",
   "changes": [
-    "The Monthly Run gets more attention. After the daily you now see your place in this month's run and how far you are from the next player, with a button to start a run. Ranks → Month has a new Hall of fame with the top 3 of every past month. In the last 3 days of a month, players who have played the run get one push with their place."
+    "The Painting of the Week is gone from the app. Your 🔥 streak stays exactly as it was, and old guesses are still in 'Download my data'."
   ],
   "test": [
-    "Finish the daily: below 'Share result' there is a card for this month's run. Tap 'Try a run' or 'One more run'.",
-    "Ranks → Month: scroll down to the Hall of fame."
+    "Tap the 🔥 on Home: the popup shows your streak without a Painting of the Week button.",
+    "Gallery: there are now three views (Works, Packs, Styles) and no Restorations."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

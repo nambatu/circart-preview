@@ -497,9 +497,6 @@
     const priceSummary       = () => rpc('price_summary');
     const priceLeaderboard   = () => rpc('price_leaderboard');
     const myStreak           = () => rpc('my_streak');
-    const myPainting         = (week = null) => rpc('my_painting', { p_week: week });
-    const guessPainting      = choice => rpc('guess_painting', { p_choice: choice });
-    const myRestorations     = () => rpc('my_restorations');
     const myHistory          = ({ kind = null, limit = 30, offset = 0 } = {}) =>
         rpc('my_history', { p_kind: kind, p_limit: limit, p_offset: offset });
     // card packs: [{id, title, title_de, description(_de), unlock_text(_de), progress, needed, unlocked, new, cards}]
@@ -618,7 +615,7 @@
         playDaily, dailySummary, dailyLeaderboard, monthlyLeaderboard, alltimeLeaderboard, myStats,
         myResults, rematch, rematchInfo, gameOptions, setGameOptions, pickBonus, startRun, runSummary,
         monthlyWinners, hallOfFame, myBadges, myAchievements, myPacks, myCollection, markPacksSeen, exportMyData,
-        priceSummary, priceLeaderboard, myStreak, myPainting, guessPainting, myRestorations, myHistory,
+        priceSummary, priceLeaderboard, myStreak, myHistory,
         roundLive, callIt, sendReaction, roundResults,
         sendFriendRequest, respondFriendRequest, removeFriend, myFriends, friendProfile, friendsLeaderboard,
         inviteFriendsToGame, sendScoreChallenge, myGameInvites, respondGameInvite,
