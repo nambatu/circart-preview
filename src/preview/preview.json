@@ -2,16 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 16:00",
+  "label": "Mon 30 Nov, 18:30",
   "changes": [
-    "Feedback #7: when you place a card wrong, you now also see how many years your spot was away, not just how many cards.",
-    "Feedback #6: Francis Bacon's 'Three Studies for Figures at the Base of a Crucifixion' showed the 1988 second version. It now shows the 1944 original in orange, and the card text explains the two versions.",
-    "The artist or style you pick is now a filled wine-red button, not just a thin outline, so you can see your choice clearly in dark mode too.",
-    "The app now tells phone browsers that it has its own dark mode, so browsers like Samsung Internet don't repaint its colours."
+    "CIRCArt now lives at circart.langschwerts.de. The old github.io address forwards here. Guests from the old address start fresh; email accounts just sign in again, and notifications need to be turned on again."
   ],
   "test": [
-    "Place a card in the wrong spot and look for 'Your spot was … years away'.",
-    "Find the Bacon triptych (Gallery): it should be orange now. If your phone still shows the red one, close and reopen the app."
+    "Open circart.langschwerts.de, sign in with your email code, and turn notifications on again.",
+    "Check that card pictures load in the daily and the Gallery."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }
