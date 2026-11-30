@@ -206,6 +206,7 @@ body.tabs-on #back-to-menu-btn { display: none; }
 }
 .list > *:last-child { border-bottom: none; }
 .list > button { cursor: pointer; }
+.list > a { text-decoration: none; }
 .list .value { color: var(--text-secondary); font-size: 14px; }
 .danger { color: var(--error) !important; }
 .seg { display: inline-grid; grid-auto-flow: column; gap: 2px; padding: 3px; background: var(--surface-2); border-radius: 10px; }

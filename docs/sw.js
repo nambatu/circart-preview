@@ -9,7 +9,7 @@
    for you, so you normally never touch this file.
    ============================================================ */
 
-const CACHE_VERSION = 'preview-20261130-113559';
+const CACHE_VERSION = 'preview-20261130-114414';
 
 const SHELL_CACHE  = `circart-shell-${CACHE_VERSION}`;
 const IMAGE_CACHE  = `circart-images-${CACHE_VERSION}`;
@@ -30,7 +30,6 @@ const SHELL_ASSETS = [
     './packs.js',
     './price-deck.json',
     './online.js',
-    './preview.js',
     './privacy-en.html',
     './privacy-de.html',
     './impressum.html',

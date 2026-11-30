@@ -80,6 +80,7 @@
             'profile.theme.dark': 'Dark',
             'profile.language': 'Language',
             'profile.feedback': 'Send feedback or report a card',
+            'profile.whatsNew': 'What\'s new',
             'profile.about': 'About & image credits',
             'profile.signOut': 'Sign out',
             'profile.delete': 'Delete account',

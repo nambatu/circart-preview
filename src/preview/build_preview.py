@@ -221,13 +221,12 @@ def main():
     s = re.sub(r"img-src\s+[^;\"]+", "img-src 'self' data: blob:", s, count=1)
     if "*.supabase.co" in s or f"https://{sb_host} wss://{sb_host}" not in s or "img-src 'self' data: blob:" not in s:
         sys.exit("build_preview: failed to tighten CSP in docs/index.html")
-    s = s.replace("<title>CIRCArt</title>", "<title>CIRCArt Preview</title>")
-    s = s.replace('content="CIRCArt">', 'content="CIRCArt β">')
-    s = s.replace('<script src="pwa.js"></script>', '<script src="pwa.js"></script>\n    <script src="preview.js"></script>')
+    # public site since 30 Nov 2026: no "Preview" name or banner; the change history is
+    # reachable from Profile → What's new (the app shows that row when this meta is there)
+    s = s.replace("</head>", '    <meta name="circart-whatsnew" content="changes.html">\n</head>', 1)
     idx.write_text(s, encoding="utf-8")
-    shutil.copy2(claude / "preview" / "preview.js", docs / "preview.js")
-    (docs / "preview.json").write_text(json.dumps({"label": cfg.get("label", stamp)}), encoding="utf-8")
-    (docs / "changes.html").write_text(changes_page(cfg), encoding="utf-8")
+    log_entries = update_changelog(claude, out, cfg)
+    (docs / "changes.html").write_text(changes_page(log_entries), encoding="utf-8")
 
     sw = docs / "sw.js"
     if sw.exists():
@@ -243,7 +242,7 @@ def main():
         extra_assets = [
             "shell.css", "shell.js", "strings.js", "strings-de.js", "game.js",
             "dealer.js", "collection.js", "styles.js", "streak.js", "onboarding.js",
-            "onboarding.css", "packs.js", "price-deck.json", "online.js", "preview.js",
+            "onboarding.css", "packs.js", "price-deck.json", "online.js",
             "privacy-en.html", "privacy-de.html", "impressum.html", "changes.html",
         ] + vendor_assets
         extra = "".join(f"\n    './{f}'," for f in dict.fromkeys(extra_assets) if (docs / f).exists() and f"'./{f}'" not in s)
@@ -295,7 +294,7 @@ def main():
     missing = [r for r in refs if not r.startswith("//") and not (docs / r).exists()]
     if missing:
         sys.exit("build_preview: index.html loads files that are not in docs/: " + ", ".join(missing))
-    log("preview name, banner, What's new page, network-first service worker")
+    log("public name, What's new page (full history), network-first service worker")
 
     # 5. database files for the GitHub Action
     mig = out / "supabase" / "migrations"
@@ -473,8 +472,21 @@ def build_dailies(claude, out, docs, card_keys, site, images):
     return ", ".join(summary) or "none"
 
 
-def changes_page(cfg):
-    li = lambda xs: "".join(f"<li>{html.escape(x)}</li>" for x in xs) or "<li>—</li>"
+def update_changelog(claude, out, cfg):
+    """All player-facing changes, newest first (src/preview/changelog.json). The current
+    label + changes from preview.json are added once; the file is saved back to src/."""
+    src_log = out / "src" / "preview" / "changelog.json"
+    path = src_log if src_log.exists() else claude / "preview" / "changelog.json"
+    entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    label, changes = cfg.get("label"), cfg.get("changes") or []
+    if label and changes and not any(e.get("label") == label for e in entries):
+        entries.insert(0, {"label": label, "date": datetime.now().strftime("%Y-%m-%d"), "changes": changes})
+        if src_log.parent.is_dir():
+            src_log.write_text(json.dumps(entries, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return entries
+
+
+def changes_page(entries):
     theme_js = "try{var t=localStorage.getItem('circart-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}"
     script_hash = base64.b64encode(hashlib.sha256(theme_js.encode("utf-8")).digest()).decode("ascii")
     csp = (
@@ -488,23 +500,24 @@ def changes_page(cfg):
         f"base-uri 'self'; "
         f"form-action 'self'"
     )
+    blocks = "".join(
+        f'<h2 class="label">{html.escape(e.get("label", ""))}</h2><ul>'
+        + "".join(f"<li>{html.escape(x)}</li>" for x in e.get("changes", [])) + "</ul>"
+        for e in entries) or "<p class=\"muted\">—</p>"
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="referrer" content="no-referrer">
-<title>CIRCArt Preview · What's new</title>
+<title>CIRCArt · What's new</title>
 <link rel="stylesheet" href="shell.css"><style>body{{margin:0;font-family:Inter,system-ui,sans-serif}}
-.page{{max-width:560px}} li{{margin:6px 0;line-height:1.45}} h2{{margin-top:12px}}</style>
+.page{{max-width:560px}} li{{margin:6px 0;line-height:1.45}} ul{{margin:6px 0 0;padding-left:20px}} h2.label{{margin:24px 0 0}}</style>
 <script>{theme_js}</script>
 </head><body><div class="page">
-<p class="eyebrow">PREVIEW · {html.escape(cfg.get('label', ''))}</p>
-<h1 class="serif" style="font-size:28px">What's new</h1><ul>{li(cfg.get('changes', []))}</ul>
-<h2 class="serif" style="font-size:22px">What to test</h2><ol>{li(cfg.get('test', []))}</ol>
-<p class="note">Something wrong? In the app: Profile → Send feedback, or the flag during a game.
-It lands in the preview database and the next evening build reads it.</p>
-<p class="note">This is a test version with its own database. Your live game is not affected.</p>
-<p><a class="btn primary" href="./">Open the preview</a></p>
-<p class="muted"><a href="privacy-en.html">Privacy policy</a> · <a href="privacy-de.html">Datenschutz</a> · <a href="impressum.html">Imprint</a></p>
+<p><a class="btn link" href="./">‹ CIRCArt</a></p>
+<h1 class="serif" style="font-size:28px">What's new · Neuigkeiten</h1>
+<p class="note">Every update to CIRCArt, newest first. Jede Änderung an CIRCArt, die neueste zuerst.</p>
+{blocks}
+<p class="muted" style="margin-top:28px"><a href="privacy-en.html">Privacy policy</a> · <a href="privacy-de.html">Datenschutz</a> · <a href="impressum.html">Imprint</a></p>
 </div></body></html>
 """
 

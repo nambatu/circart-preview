@@ -2,13 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 18:30",
+  "label": "Mon 30 Nov, 20:00",
   "changes": [
-    "CIRCArt now lives at circart.langschwerts.de. The old github.io address forwards here. Guests from the old address start fresh; email accounts just sign in again, and notifications need to be turned on again."
+    "CIRCArt no longer calls itself a preview: the banner at the top is gone. Every update since 9 November is listed under Profile → What's new."
   ],
   "test": [
-    "Open circart.langschwerts.de, sign in with your email code, and turn notifications on again.",
-    "Check that card pictures load in the daily and the Gallery."
+    "Profile → What's new: the full list of updates opens.",
+    "The browser tab and home screen name say CIRCArt."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

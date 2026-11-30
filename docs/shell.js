@@ -1514,6 +1514,7 @@
             <button id="pf-feedback"><span>${esc(t('profile.feedback'))}</span><span class="value" aria-hidden="true">›</span></button>
             ${isInstalled() ? '' : `<button id="pf-install"><span>${esc(t('install.title'))}</span><span class="value" aria-hidden="true">⤓</span></button>`}
             ${window.CircOnboarding ? `<button id="pf-howto"><span>${esc(t('profile.howTo'))}</span><span class="value" aria-hidden="true">›</span></button>` : ''}
+            ${document.querySelector('meta[name="circart-whatsnew"]') ? `<a id="pf-whatsnew" href="${esc(document.querySelector('meta[name="circart-whatsnew"]').content)}"><span>${esc(t('profile.whatsNew'))}</span><span class="value" aria-hidden="true">›</span></a>` : ''}
             <button id="pf-about"><span>${esc(t('profile.about'))}</span><span class="value" aria-hidden="true">›</span></button>
             <a id="pf-privacy" href="${window.CircI18n.lang === 'de' ? 'privacy-de.html' : 'privacy-en.html'}"><span>${esc(t('profile.privacy'))}</span><span class="value" aria-hidden="true">›</span></a>
             <a id="pf-impressum" href="impressum.html"><span>${esc(t('profile.impressum'))}</span><span class="value" aria-hidden="true">›</span></a>

@@ -76,6 +76,7 @@
         'profile.theme.dark': 'Dunkel',
         'profile.language': 'Sprache',
         'profile.feedback': 'Feedback senden oder Karte melden',
+        'profile.whatsNew': 'Neuigkeiten',
         'profile.about': 'Über CIRCArt & Bildnachweise',
         'profile.signOut': 'Abmelden',
         'profile.delete': 'Konto löschen',

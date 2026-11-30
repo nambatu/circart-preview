@@ -1,0 +1,380 @@
+[
+ {
+  "label": "Mon 30 Nov, 20:00",
+  "date": "2026-11-30",
+  "changes": [
+   "CIRCArt no longer calls itself a preview: the banner at the top is gone. Every update since 9 November is listed under Profile → What's new."
+  ]
+ },
+ {
+  "label": "Mon 30 Nov, 18:30",
+  "date": "2026-11-30",
+  "changes": [
+   "CIRCArt now lives at circart.langschwerts.de. The old github.io address forwards here. Guests from the old address start fresh; email accounts just sign in again, and notifications need to be turned on again."
+  ]
+ },
+ {
+  "label": "Mon 30 Nov, 16:00",
+  "date": "2026-11-30",
+  "changes": [
+   "Feedback #7: when you place a card wrong, you now also see how many years your spot was away, not just how many cards.",
+   "Feedback #6: Francis Bacon's 'Three Studies for Figures at the Base of a Crucifixion' showed the 1988 second version. It now shows the 1944 original in orange, and the card text explains the two versions.",
+   "The artist or style you pick is now a filled wine-red button, not just a thin outline, so you can see your choice clearly in dark mode too.",
+   "The app now tells phone browsers that it has its own dark mode, so browsers like Samsung Internet don't repaint its colours."
+  ]
+ },
+ {
+  "label": "Mon 30 Nov, 13:30",
+  "date": "2026-11-30",
+  "changes": [
+   "The artist or style you pick is now a filled wine-red button, not just a thin outline, so you can see your choice clearly in dark mode too.",
+   "The app now tells phone browsers that it has its own dark mode, so browsers like Samsung Internet don't repaint its colours.",
+   "For artworks made before 1700, one of the wrong artist answers is now sometimes an 'unknown' option (like 'Unknown master'). So when 'unknown' shows up, it's no longer automatically the right answer."
+  ]
+ },
+ {
+  "label": "Mon 30 Nov, 12:00",
+  "date": "2026-11-30",
+  "changes": [
+   "For artworks made before 1700, one of the wrong artist answers is now sometimes an 'unknown' option (like 'Unknown master'). So when 'unknown' shows up, it's no longer automatically the right answer."
+  ]
+ },
+ {
+  "label": "Sun 29 Nov, 10:40",
+  "date": "2026-11-29",
+  "changes": [
+   "On a story day the daily reminder now names the story and gives a short teaser, e.g. \"Today's story: Painting power 🎨\". Normal days keep the old reminder.",
+   "The start screen of a story daily now shows the picture of your start card above its story. Tap it to zoom."
+  ]
+ },
+ {
+  "label": "Thu 26 Nov, 19:00",
+  "date": "2026-11-26",
+  "changes": [
+   "Games with friends over several days start right away. You tap 'Start now' and play turn 1 without waiting. Friends join with the code, the link or an invite while turn 1 is open, and they play the same cards. If nobody joins within a day, the game ends and you get a notification."
+  ]
+ },
+ {
+  "label": "Thu 26 Nov, 17:00",
+  "date": "2026-11-26",
+  "changes": [
+   "iPads now also get the 'add CIRCArt to your home screen' hint for notifications (they pretend to be a Mac, so they were missed before).",
+   "If CIRCArt is opened inside Instagram, WhatsApp, TikTok and similar apps, the notification ask now explains that notifications only work after opening it in Chrome or Safari.",
+   "After your first finished daily, CIRCArt asks once if it may send you one daily reminder, and you pick the time (7, 9, 13, 18 or 20 o'clock). It only comes if you haven't played the daily yet. 'Not now' asks again in a week, 'Never ask me again' stops it."
+  ]
+ },
+ {
+  "label": "Thu 26 Nov, 15:00",
+  "date": "2026-11-26",
+  "changes": [
+   "After your first finished daily, CIRCArt asks once if it may send you one daily reminder, and you pick the time (7, 9, 13, 18 or 20 o'clock). It only comes if you haven't played the daily yet. 'Not now' asks again in a week, 'Never ask me again' stops it.",
+   "When you start a game with friends that runs over several days, the app asks you to allow notifications.",
+   "Profile → Notifications is now a small panel: your turn, invites and challenges, and the daily reminder time can each be switched on or off. The test notification is gone.",
+   "Smaller fixes from the code review: a declined friend request can only be sent again after a week, score challenges always use your real best score, and 'Download my data' now includes reactions and calls."
+  ]
+ },
+ {
+  "label": "Thu 26 Nov, 11:00",
+  "date": "2026-11-26",
+  "changes": [
+   "All 230 cards of the main deck now have their story in German. If the app is set to German, every card text after a round is German too, in solo, the daily, the run and games with friends."
+  ]
+ },
+ {
+  "label": "Tue 24 Nov, 11:00",
+  "date": "2026-11-24",
+  "changes": [
+   "When you play online, the app now saves your device's time zone, so the usage dashboard can count roughly which countries players come from. Never the IP address or the city. The privacy page says so."
+  ]
+ },
+ {
+  "label": "Sun 22 Nov, 22:45",
+  "date": "2026-11-22",
+  "changes": [
+   "Story dailies can now look back: after each card you read the story behind that card, and the start card has its own little story on the start screen.",
+   "At the end of such a story the results screen shows every card in the right order with its story, so the whole tale comes together. Older stories still look as before."
+  ]
+ },
+ {
+  "label": "Sat 21 Nov, 11:30",
+  "date": "2026-11-21",
+  "changes": [
+   "Fix: if a card picture fails to load (for example on a shaky connection), the app now tries again by itself instead of leaving the space empty.",
+   "Privacy page: says plainly that there is no separate agreement with Anthropic for the AI help with feedback."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 23:12",
+  "date": "2026-11-20",
+  "changes": [
+   "Pinned the active artwork to the top of the game screen so you can scroll your timeline or bonus questions without losing sight of it.",
+   "All 60 Auction Prices works now use official US CPI-U inflation figures, show local currency beside dollars, and update Banksy's Love Is in the Bin.",
+   "Painting of the Week moved off the Play screen into Gallery under Restorations with a quick link inside your top-right flame popup.",
+   "Polished game and setting texts in English and German and removed the duplicate flame on the Daily card."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 22:45",
+  "date": "2026-11-20",
+  "changes": [
+   "All 60 Auction Prices works now use official US CPI-U inflation figures, show local currency beside dollars, and update Banksy's Love Is in the Bin.",
+   "Painting of the Week moved off the Play screen into Gallery under Restorations with a quick link inside your top-right flame popup.",
+   "Removed the duplicate flame on the Daily card so only the single counter at top right tracks your streak.",
+   "Polished game and setting texts in English and German to read clearly and match current timers."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 22:05",
+  "date": "2026-11-20",
+  "changes": [
+   "Live games with friends now keep the painting on screen while you wait and unlock its story once your answer is locked in.",
+   "While others are still thinking you can bet +25 points with Call-It or send quick emoji reactions, followed by a player-by-player breakdown on reveal.",
+   "Add friends on Profile by username or invite link to view their badges and stats and switch every Ranks board between Everyone and Friends.",
+   "Games over a few days now let you invite friends directly to their Home screen without sharing a lobby code, alongside Price mode and Painting of the Week."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 20:54",
+  "date": "2026-11-20",
+  "changes": [
+   "Price mode lets you guess whether famous artworks sold for more or less at public auction until your third mistake.",
+   "A new fire streak and Painting of the Week clean away aged varnish each day until Sunday's full reveal in Gallery.",
+   "Profile now keeps only your three most recent games upfront with a full filterable history behind one tap.",
+   "All eleven badges and the updated privacy pages with the 24-month inactive-account reminder are live."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 19:42",
+  "date": "2026-11-20",
+  "changes": [
+   "Signing out now clears your pending games and push settings on this device.",
+   "Reporting a hidden card stays spoiler-free even when you are offline.",
+   "Shared dailies expose less data and keep your Gallery unlocks in sync."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 21:30",
+  "date": "2026-11-20",
+  "changes": [
+   "After placing a card you see no right or wrong until you lock in artist and style, and tapping answers no longer redraws the screen.",
+   "After lock-in one headline sums up the card (Picture perfect, Almost a masterpiece, A good first sketch, Back to the drawing board) and a year box says if the spot was right.",
+   "If the spot was wrong, the year box shows where you put the card and where it belongs, for example \"just one card off\"."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 20:05",
+  "date": "2026-11-20",
+  "changes": [
+   "The \"Play again (test version only)\" button is gone from the daily result screen."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 19:40",
+  "date": "2026-11-20",
+  "changes": [
+   "Gallery: cards you play in the daily, the monthly run and games with friends now unlock (before, only solo cards did).",
+   "The example pictures in \"How to spot a style\" open full screen when you tap them.",
+   "\"This Is Fine\": the description now says the picture shows the whole six-panel strip."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 18:55",
+  "date": "2026-11-20",
+  "changes": [
+   "Four new badges on your Profile: Daily Brushstroke (7/30/100 days in a row), Masterpiece (all cards right in a daily), Signature Spotter (100 artists named) and Photo Finish (won a game with friends by under 100 points).",
+   "Badges are worked out by the server from your games, so nobody can give themselves one."
+  ]
+ },
+ {
+  "label": "Fri 20 Nov, 01:44",
+  "date": "2026-11-20",
+  "changes": [
+   "Solo play and Card Packs now run on the same game screen and round flow as Daily and Games with Friends.",
+   "For each card you place the artwork on the timeline first, then lock in your artist and style choices before seeing the year and story.",
+   "Wrong cards still stay off your timeline in Solo, and your score counts 1 point per right answer with coloured squares and your full timeline at the end."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 22:30",
+  "date": "2026-11-19",
+  "changes": [
+   "Games with friends catch up at once when you come back to the app, and no longer ask the server for updates while the app is in the background.",
+   "Profile buttons ignore a second quick tap, so you don't get two sign-in emails."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 22:00",
+  "date": "2026-11-19",
+  "changes": [
+   "Privacy page updated in English and German: what stays on your device, the sign-in code, moving guest games into your account, and what happens when you delete your account.",
+   "New: Impressum in the profile (still with placeholders until Julian fills in his details), and a privacy link under the sign-in buttons."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 21:30",
+  "date": "2026-11-19",
+  "changes": [
+   "Security check of the app: tapping a notification can only ever open CIRCArt itself."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 21:00",
+  "date": "2026-11-19",
+  "changes": [
+   "New: Gallery → Styles explains every style in two plain sentences, with famous examples from the game.",
+   "New: a small \"?\" next to the style question shows what to look for in the four styles you can pick from."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 20:00",
+  "date": "2026-11-19",
+  "changes": [
+   "Every card's style is now checked against two sources: the base deck, the packs and the story cards. Schongauer's Saint Martin now counts as Late Gothic (style group Gothic), Beckmann's The Night as New Objectivity."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 19:30",
+  "date": "2026-11-19",
+  "changes": [
+   "Card styles: every pack card's style is now confirmed by two sources. Beckmann's \"The Night\" now shows New Objectivity instead of Expressionism."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 18:30",
+  "date": "2026-11-19",
+  "changes": [
+   "When you sign in to an account you already have on a device where you played as a guest, your games from that device now come along: solo games, card packs and games with friends. The daily and the Monthly Run stay behind, so nobody gets a second try.",
+   "Sign-in fixed: a device that played as a guest can now sign in to an existing account. Email sign-in sends a 6-digit code that you type into the app."
+  ]
+ },
+ {
+  "label": "Thu 19 Nov, 17:30",
+  "date": "2026-11-19",
+  "changes": [
+   "Sign-in fixed: if you played as a guest on a device, you can now sign in to an account you already have. Before, this was refused, which locked people out on a second device.",
+   "Email sign-in now sends a 6-digit code that you type into the app. It works on any device, also when you read the email on your phone and play on your laptop."
+  ]
+ },
+ {
+  "label": "Tue 17 Nov, 17:00",
+  "date": "2026-11-17",
+  "changes": [
+   "The Gallery is now a collection: paintings you have played show in full colour, the ones you haven't met yet are grey and blurred without title or year, and a counter says how many you have discovered. Paintings you placed right at least once get a small gold star."
+  ]
+ },
+ {
+  "label": "Mon 16 Nov, 17:10",
+  "date": "2026-11-16",
+  "changes": [
+   "Behind the scenes only: the app now remembers on your phone which paintings you have met and which you placed right in solo games, even offline. The Gallery will use it in the next step."
+  ]
+ },
+ {
+  "label": "Sun 15 Nov, 17:00",
+  "date": "2026-11-15",
+  "changes": [
+   "Behind the scenes only: the server can now tell which paintings you have met and which you placed right. The Gallery will use it in the next step."
+  ]
+ },
+ {
+  "label": "Sat 14 Nov, 17:00",
+  "date": "2026-11-14",
+  "changes": [
+   "Behind the scenes only: safer feedback and account handling, a short minimum time for speed points, limits on saved solo games, and guests can no longer reserve a username. Deleting your account now deletes your feedback too."
+  ]
+ },
+ {
+  "label": "Sat 14 Nov, 09:45",
+  "date": "2026-11-14",
+  "changes": [
+   "Story dailies can switch off the questions after each card (who painted it, which style). Today's Monet story no longer asks them, because every card is by Monet."
+  ]
+ },
+ {
+  "label": "Fri 13 Nov, 17:30",
+  "date": "2026-11-13",
+  "changes": [
+   "Story dailies: after each card you now see the story chapter and the photo credit, without the usual card trivia."
+  ]
+ },
+ {
+  "label": "Fri 13 Nov, 09:00",
+  "date": "2026-11-13",
+  "changes": [
+   "Style check for artists N–Z: three cards (Whistler, Sargent, Wyeth) had a style no source confirms, so they now show no style and get no style question.",
+   "Seven more cards have only one source for their style; they stay as they are until Julian decides."
+  ]
+ },
+ {
+  "label": "Fri 13 Nov, 00:30",
+  "date": "2026-11-12",
+  "changes": [
+   "Security: after 8 wrong game codes you have to wait ten minutes, so nobody can guess their way into a lobby.",
+   "Security: limits on how many lobbies and solo games one player can create, and notifications only go to the real push services.",
+   "Privacy: the visitor counter (GoatCounter) is gone. The privacy page says so, and deleting your account now also switches off notifications in the browser."
+  ]
+ },
+ {
+  "label": "Thu 12 Nov, 19:00",
+  "date": "2026-11-12",
+  "changes": [
+   "The countdown bar now stays pinned at the top of the screen while a card is on, also when you scroll down.",
+   "It also stays visible during the artist and style questions, where before only a small circle showed the time."
+  ]
+ },
+ {
+  "label": "Thu 12 Nov, 18:00",
+  "date": "2026-11-12",
+  "changes": [
+   "Solo games now deal cards fairly: famous paintings like the Mona Lisa and The Last Supper come up about as often as every other card, instead of about half as often.",
+   "Only cards you actually play count as seen, so the rest stay available for your next game."
+  ]
+ },
+ {
+  "label": "Thu 12 Nov, 17:00",
+  "date": "2026-11-12",
+  "changes": [
+   "After placing a card you can now change your artist and style answers as often as you like. Nothing shows as right or wrong until you press \"Lock in my answers\" (or the timer runs out, then your current picks count).",
+   "This also removes the short flash of green or red that sometimes appeared while picking."
+  ]
+ },
+ {
+  "label": "Wed 11 Nov, 17:30",
+  "date": "2026-11-11",
+  "changes": [
+   "Daily and Monthly Run now give you 45 seconds per card (was 20). In the daily, the 45 seconds cover placing the card and the artist and style questions together.",
+   "The texts that mention the time are updated in English and German. Games already running keep their old timer."
+  ]
+ },
+ {
+  "label": "Wed 11 Nov, 17:00",
+  "date": "2026-11-11",
+  "changes": [
+   "Style check, first half of the deck: 14 cards whose style could not be confirmed by two sources (e.g. Chardin, Modigliani, Escher, two Hogarths) now show no style and get no style question.",
+   "A broken artist name (Abramović) is fixed in the solo game too."
+  ]
+ },
+ {
+  "label": "Tue 10 Nov, 17:00",
+  "date": "2026-11-10",
+  "changes": [
+   "In solo play, the card info page now shows the same style as the style question, so the two never disagree."
+  ]
+ },
+ {
+  "label": "Mon 9 Nov, 17:00",
+  "date": "2026-11-09",
+  "changes": [
+   "The countdown bar no longer jumps back to full in the middle of a card. It now always shows the time that is really left."
+  ]
+ },
+ {
+  "label": "Mon 9 Nov, 11:30",
+  "date": "2026-11-09",
+  "changes": [
+   "Tap any painting to see it big. Pinch or double-tap to zoom in, and tap once to close.",
+   "\"Play this pack\" now opens the game on its own full screen.",
+   "Behind the scenes: the code now lives in this repo, so future updates come out faster."
+  ]
+ }
+]
