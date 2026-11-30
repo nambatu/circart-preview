@@ -347,3 +347,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-11-30 · Claude · public look + full changelog in settings · deployed
 - 2026-11-30 · Claude · email sender chosen: Brevo free plan (Admin sets up account, DNS via the domain admin, SMTP in Supabase); privacy pages name Brevo · waiting for DNS
 - 2026-11-30 · Claude · sign-in emails in one language (user metadata lang + Go-template templates, tested) · deployed; Admin pastes templates
+- 2026-11-30 · Admin · Brevo account + SMTP in Supabase + one-language templates pasted · waiting for the domain admin to add the Brevo DNS entries; then test sign-in emails (DE + EN)
