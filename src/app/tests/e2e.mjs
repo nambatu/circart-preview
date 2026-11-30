@@ -203,6 +203,10 @@ try {
       ok((await ana.$$('[data-artist]')).length === names.length, "artist answers stay changeable after the first tap");
       await ana.click(`[data-artist="${other.replace(/"/g, '\\"')}"]`); await ana.waitForTimeout(150);
       ok(!(await ana.$('.go-pick.right, .go-pick.wrong')), "nothing shown as right or wrong while picking");
+      if (!(await ana.$('.go-pick.chosen'))) await ana.click('button.go-pick');
+      await shot(ana, '7a-picking-light');
+      await ana.emulateMedia({ colorScheme: 'dark' }); await ana.waitForTimeout(200); await shot(ana, '7a-picking-dark');
+      await ana.emulateMedia({ colorScheme: 'light' });
       await ana.click(`[data-artist="${wrongA.replace(/"/g, '\\"')}"]`);
       if (await ana.$('[data-movement]')) {
         ok(!(await ana.isVisible('[data-act="lock"]')), "no lock-in button until both are picked");

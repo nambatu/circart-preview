@@ -342,9 +342,9 @@ button.go-pick { color: var(--text-primary); font-family: var(--font-body); curs
 @media (hover: hover) and (pointer: fine) {
     button.go-pick:not(.chosen):hover { border-color: var(--text-secondary); }
 }
-.go-pick.chosen { border-color: var(--text-primary); }
-.go-pick.right { background: color-mix(in srgb, var(--success) 18%, var(--card-bg)); border-color: var(--success); color: var(--success); }
-.go-pick.wrong { background: color-mix(in srgb, var(--error) 14%, var(--card-bg)); border-color: var(--error); color: var(--error); }
+.go-pick.chosen { background: var(--accent-color); border-color: var(--accent-color); color: var(--on-accent); }
+.go-pick.right { background: var(--card-bg); background: color-mix(in srgb, var(--success) 18%, var(--card-bg)); border-color: var(--success); color: var(--success); }
+.go-pick.wrong { background: var(--card-bg); background: color-mix(in srgb, var(--error) 14%, var(--card-bg)); border-color: var(--error); color: var(--error); }
 .go-artline { font-weight: 600; }
 .go-artline.ok { color: var(--success); }
 .go-artline.bad { color: var(--error); }
