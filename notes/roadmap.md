@@ -60,7 +60,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 - **January:** app stores (41), Google login (25), more packs (29), run tuning (18).
 
 ## Queue (top = next)
-65. [ ] 🔧 Claude 2026-11-30 **Preview moves to its own domain** (Admin, 30 Nov): the preview becomes the public site at its custom domain (same Supabase project). Guests on the old address start fresh (Admin chose that).
+65. [x] **Preview moves to its own domain** (done 30 Nov, see Done) (Admin, 30 Nov): the preview becomes the public site at its custom domain (same Supabase project). Guests on the old address start fresh (Admin chose that).
 64. [x] **"Unknown" as a wrong artist answer** (done 30 Nov, see Done) (Admin, 30 Nov): unknown artists are always the right answer when they show up; sometimes offer an "unknown" option as a wrong answer too.
 63. [x] **Async games start right away** (done 26 Nov, see Done) (Admin, 26 Nov): no waiting room; the host plays turn 1 at once, others join (code, link, invite) while turn 1 is open; turn 1 closes when everyone joined has played and at least 2 are in, or after 24 h; nobody joined → the game ends and the host is told.
 62. [x] **Daily reminder notification** (done 26 Nov, see Done) (Admin, 26 Nov): one-time pop-up asking if CIRCArt may send ONE daily reminder for the daily challenge, with a time choice (7, 9, 13, 18 h); ask for notifications when someone starts an async game; remove the test notification from settings.
@@ -189,6 +189,7 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - **Art grid** (like HLTV's gridgame): 3×3 grid, row and column conditions (country, style, museum, century, "lived past 80"…), name an artist who fits both, each artist once, rare answers shown at the end. Needs a bigger artist list (~400) and a generator that checks every square has enough answers. About 3–4 sessions; more for art nerds.
 
 ## Done
+- [x] 2026-11-30 — **The preview is the public site at circart.langschwerts.de (task 65, migration 039).** `site` in `preview.json`; `build_preview.py` writes `docs/CNAME` from it and `deploy_preview.sh` re-checks it on every deploy; `publish_story.py` reads the site from `preview.json`. 039 moved 478 card picture links and the push settings (`site`, `vapid_subject`); feedback context left as it was. Email templates point at the new domain. Admin moved the domain from nambatu/circart to this repo in GitHub Pages and updates Supabase Auth URLs + templates. Ship-it differences written down in `notes/public-site.md` (workflow unchanged).
 - [x] 2026-11-30 — **FB #6 + FB #7.** #6: the Bacon 1944 triptych card showed the 1988 second version; replaced with the 1944 original via the new `deck_fixes.IMAGE_FIX` (replacement files in `src/deck/image_fixes/`, copied by build_preview, build_deploy and stage.py; a version in `image_local` and in the server `image_url` makes phones fetch the new picture). Card text EN + DE now mentions the 1988 version. #7: a wrong placement also shows how many years the chosen spot was away (`game.yearsOff`).
 - [x] 2026-11-30 — **Dark mode: picked artist/style hard to see** (player report via Admin). The chosen answer was only a 2px light border; now a filled accent button (`.go-pick.chosen`). `index.html` declares `<meta name="color-scheme" content="light dark">` so browsers with their own forced dark mode (Samsung Internet, in-app browsers) leave the colours alone. Fallback background for `color-mix` on older iPhones. Screenshots in e2e (7a-picking light/dark).
 - [x] 2026-11-30 — **"Unknown" as a wrong artist answer (task 64, migration 038).** `_artist_options`: for works before 1700 whose artist is known, about one card in three swaps a wrong answer for a period label ("Unknown (Roman)" before 400, "Unknown master" before 1500, else "Unknown artist"); unknown-artist cards keep three named wrong answers; named decoys never use "unknown" artists. New deals only. Test `unknown_artist.test.mjs`.
@@ -341,3 +342,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-11-30 · Claude · task 64 unknown-artist decoy (038) · deployed
 - 2026-11-30 · Claude · dark mode pick fix · deployed
 - 2026-11-30 · Claude · FB #6 (Bacon picture) + FB #7 (years off) · deployed
+- 2026-11-30 · Claude · task 65 domain move · deployed, live over HTTPS, old github.io forwards
