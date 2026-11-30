@@ -60,6 +60,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 - **January:** app stores (41), Google login (25), more packs (29), run tuning (18).
 
 ## Queue (top = next)
+64. [ ] 🔧 Claude 2026-11-30 **"Unknown" as a wrong artist answer** (Admin, 30 Nov): unknown artists are always the right answer when they show up; sometimes offer an "unknown" option as a wrong answer too.
 63. [x] **Async games start right away** (done 26 Nov, see Done) (Admin, 26 Nov): no waiting room; the host plays turn 1 at once, others join (code, link, invite) while turn 1 is open; turn 1 closes when everyone joined has played and at least 2 are in, or after 24 h; nobody joined → the game ends and the host is told.
 62. [x] **Daily reminder notification** (done 26 Nov, see Done) (Admin, 26 Nov): one-time pop-up asking if CIRCArt may send ONE daily reminder for the daily challenge, with a time choice (7, 9, 13, 18 h); ask for notifications when someone starts an async game; remove the test notification from settings.
 D16. [ ] **Story daily for Fri 4 Dec: "Greatest nudes of all time"** (Admin approved 30 Nov; `src/dailies/drafts/draft-2026-11-26-nudes.md`) — build in the Mon 30 or Tue 1 run.
