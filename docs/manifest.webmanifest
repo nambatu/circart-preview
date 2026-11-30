@@ -1,6 +1,6 @@
 {
-  "name": "CIRCArt Preview",
-  "short_name": "CIRCArt β",
+  "name": "CIRCArt",
+  "short_name": "CIRCArt",
   "description": "Place masterpieces of art history in the correct chronological order on the timeline.",
   "id": "./",
   "start_url": "./",

@@ -12,7 +12,7 @@ What it does
      and points online.js at the PREVIEW Supabase project.
   3. Publishes every image again under its year-free key (docs/art/<key>.jpg).
      Keys live in <out>/card_keys.json so they stay the same between builds.
-  4. Makes it obviously a preview: "CIRCArt Preview" name, a banner with the
+  4. (Until 30 Nov 2026 it was marked as a preview: "CIRCArt Preview" name, a banner with the
      build time linking to a "What's new / what to test" page, CNAME = host of "site" (none for github.io)
      (so it never claims a custom domain).
   5. Writes supabase/migrations/*.sql and supabase/deck.sql for the GitHub
@@ -210,7 +210,7 @@ def main():
     if man.exists():
         m = json.loads(man.read_text(encoding="utf-8"))
         m["id"] = "./"
-        m["name"], m["short_name"] = "CIRCArt Preview", "CIRCArt β"
+        m["name"], m["short_name"] = "CIRCArt", "CIRCArt"     # public site since 30 Nov 2026
         man.write_text(json.dumps(m, indent=2, ensure_ascii=False), encoding="utf-8")
     idx = docs / "index.html"
     s = idx.read_text(encoding="utf-8")

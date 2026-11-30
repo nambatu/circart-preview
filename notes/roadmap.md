@@ -362,3 +362,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-11-30 · Claude · task 68 Painting of the Week removed from the app (data kept) · ALL GREEN, deployed
 - 2026-11-30 · Claude · task 69 packs on top of the base deck (042: games.packs, set_game_packs, _deal) · ALL GREEN, deployed
 - 2026-11-30 · Claude · fix: new visitors without any account saw "sign in" in Ranks; opening Ranks now creates the silent guest account (like the first online game) · deployed
+- 2026-12-01 · Claude · manifest name "CIRCArt" (was Preview/β) · deployed; live site checked: loads fine for new visitors and guests; email OTP returns 500 while Brevo is not verified

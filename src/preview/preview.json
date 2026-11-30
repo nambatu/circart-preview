@@ -2,12 +2,12 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 23:59",
+  "label": "Tue 1 Dec, 00:30",
   "changes": [
-    "New visitors can now open Ranks straight away and see the leaderboards, without playing an online game first."
+    "The installed app is now simply called CIRCArt (it said 'CIRCArt Preview' / 'CIRCArt β' before)."
   ],
   "test": [
-    "Open CIRCArt in a private window and tap Ranks: the boards should appear."
+    "Remove the installed app from the home screen and install it again: the name is CIRCArt."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }
