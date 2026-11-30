@@ -1,6 +1,6 @@
 # CIRCArt sign-in emails
 
-Supabase sends these emails; their HTML lives in the Supabase dashboard, not in the app code. All three templates are bilingual (German first) because Supabase sends one template per event to every player.
+Supabase sends these emails; their HTML lives in the Supabase dashboard, not in the app code. Each email is in ONE language (Admin, 30 Nov 2026): German if the account's metadata has `lang: "de"`, otherwise English. The app saves `lang` when a code is requested and again after signing in (`online.js`, `mailLang()`).
 
 ## Setup in Supabase
 
@@ -12,9 +12,11 @@ Supabase sends these emails; their HTML lives in the Supabase dashboard, not in 
 
 | Template in Supabase | File | Subject |
 |---|---|---|
-| Confirm signup | `confirm-signup.html` | `Dein CIRCArt-Code · Your CIRCArt code` |
-| Magic Link | `magic-link.html` | `Dein CIRCArt-Code · Your CIRCArt code` |
-| Change Email Address | `change-email.html` | `Bestätige deine E-Mail · Confirm your email` |
+| Confirm sign up | `confirm-signup.html` | `{{ $de := false }}{{ with .Data }}{{ $de = eq (printf "%v" .lang) "de" }}{{ end }}{{ if $de }}Dein CIRCArt-Code{{ else }}Your CIRCArt code{{ end }}` |
+| Magic link or OTP | `magic-link.html` | same as above |
+| Change email address | `change-email.html` | `{{ $de := false }}{{ with .Data }}{{ $de = eq (printf "%v" .lang) "de" }}{{ end }}{{ if $de }}Bestätige deine E-Mail{{ else }}Confirm your email{{ end }}` |
+
+If a subject ever arrives with the `{{ … }}` text visible, use the plain English subject instead (`Your CIRCArt code` / `Confirm your email`). The templates were tested with Go's html/template for lang de, en, missing and no metadata at all.
 
 ## Important details
 

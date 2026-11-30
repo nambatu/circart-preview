@@ -28,7 +28,8 @@ function makeWorld(opts = {}) {
     },
     onAuthStateChange() {},
     async signInAnonymously() { session = { user: { id: "guest" + (++n), is_anonymous: true } }; calls.push("anon"); return { data: { user: session.user }, error: null }; },
-    async updateUser({ email }, uOpts) {
+    async updateUser({ email, data }, uOpts) {
+      if (data && !email) { calls.push("meta:" + data.lang); return { error: null }; }   // email language (lang)
       calls.push("updateUser");
       if (accounts.has(email)) return { error: { code: "email_exists", message: "A user with this email address has already been registered" } };
       sent.push({ email, type: "email_change", redirect: uOpts && uOpts.emailRedirectTo });
@@ -36,7 +37,7 @@ function makeWorld(opts = {}) {
     },
     async signInWithOtp({ email, options }) {
       calls.push("otp");
-      sent.push({ email, type: "email", redirect: options && options.emailRedirectTo });
+      sent.push({ email, type: "email", redirect: options && options.emailRedirectTo, lang: options && options.data && options.data.lang });
       return { error: null };
     },
     async verifyOtp({ email, token, type }) {
@@ -106,6 +107,7 @@ const code = async f => { try { await f(); return null; } catch (e) { return e.c
   const mode = await w.o.signInWithEmail("New@Example.com ");
   ok(mode === "attach", "guest + new email: attached to the guest account");
   ok(w.sent[0].redirect === "https://nambatu.github.io/circart-preview/", "the email links back to this site");
+  ok(w.calls.indexOf("meta:en") > -1 && w.calls.indexOf("meta:en") < w.calls.indexOf("updateUser"), "the email language is saved before the email is sent");
   await w.o.verifyEmailCode("new@example.com", "123 456", mode);
   ok(w.me().id === "guest1" && !w.me().is_anonymous, "after the code: same account, now with email");
 }
@@ -131,6 +133,7 @@ const code = async f => { try { await f(); return null; } catch (e) { return e.c
   w.accounts.set("admin@example.com", { id: "acct-admin" });
   const mode = await w.o.signInWithEmail("admin@example.com");
   ok(mode === "signin" && !w.calls.includes("updateUser") && !w.calls.includes("rpc:start_guest_transfer"), "signed out: normal sign-in, no ticket");
+  ok(w.sent.some(x => x.lang === "en"), "a new account gets the email language with the sign-in request");
   await w.o.verifyEmailCode("admin@example.com", "123456", mode);
   ok(w.me().id === "acct-admin", "signed in to the account");
   await w.o.signOut();

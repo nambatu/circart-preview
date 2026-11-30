@@ -259,6 +259,10 @@
     //   locked people out on any device that had played as a guest.)
     // · Signed out: normal sign-in ('signin'); a new email creates an account.
     // Returns the mode; verifyEmailCode() needs it.
+    // the language of the sign-in emails: kept in the account's metadata (lang), read by the
+    // Supabase email templates (src/email/). English unless the app is set to German.
+    const mailLang = () => (window.CircI18n && window.CircI18n.lang === 'de' ? 'de' : 'en');
+
     async function signInWithEmail(email) {
         if (!sb) throw fail('offline');
         email = String(email || '').trim().toLowerCase();
@@ -266,6 +270,7 @@
         const back = { emailRedirectTo: location.origin + location.pathname };
         const u = await user();
         if (u && u.is_anonymous) {
+            try { await sb.auth.updateUser({ data: { lang: mailLang() } }); } catch (e) { /* email falls back to English */ }
             const { error } = await sb.auth.updateUser({ email }, back);
             if (!error) return 'attach';
             if (error.code !== 'email_exists' && !/already been registered/i.test(error.message || '')) throw fail(error);
@@ -273,7 +278,7 @@
         // signing in to an existing account: get a ticket first, so the guest's
         // games on this device can follow (migration 026)
         if (u && u.is_anonymous) await saveTransferTicket();
-        const { error } = await sb.auth.signInWithOtp({ email, options: back });
+        const { error } = await sb.auth.signInWithOtp({ email, options: Object.assign({ data: { lang: mailLang() } }, back) });
         if (error) throw fail(error);
         return u && u.is_anonymous ? 'existing' : 'signin';
     }
@@ -323,6 +328,7 @@
         if (token.length < 6) throw fail('otp_expired');
         const { error } = await sb.auth.verifyOtp({ email, token, type: mode === 'attach' ? 'email_change' : 'email' });
         if (error) throw fail(error);
+        try { await sb.auth.updateUser({ data: { lang: mailLang() } }); } catch (e) { /* next email in the old language */ }
         const moved = await finishGuestTransfer();
         return { user: await user(), moved };
     }

@@ -1,5 +1,12 @@
 [
  {
+  "label": "Mon 30 Nov, 22:30",
+  "date": "2026-11-30",
+  "changes": [
+   "Sign-in emails now come in one language: German if you use CIRCArt in German, otherwise English."
+  ]
+ },
+ {
   "label": "Mon 30 Nov, 21:30",
   "date": "2026-11-30",
   "changes": [
