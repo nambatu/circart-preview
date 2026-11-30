@@ -862,8 +862,11 @@
         const box = $('ranks-body');
         const o = online();
         if (!o) { box.innerHTML = `<p class="muted">${esc(t('ranks.offline'))}</p>`; return; }
-        const u = await safeUser(o);
-        if (!u) { box.innerHTML = `<p class="muted">${esc(t('ranks.signIn'))}</p>`; return; }
+        // first visit without any account: make the silent guest account (like the first
+        // online game does), so new players see the boards right away (Admin, 30 Nov)
+        let u = await safeUser(o);
+        if (!u) { try { u = await o.ensureGuest(); } catch (e) { u = null; } }
+        if (!u) { box.innerHTML = `<p class="muted">${esc(t('ranks.offline'))}</p>`; return; }
         const tabs = ['today', 'month', 'price', 'allTime'];
         const scopes = ['all', 'friends'];
         box.innerHTML = `
