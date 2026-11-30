@@ -60,6 +60,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 - **January:** app stores (41), Google login (25), more packs (29), run tuning (18).
 
 ## Queue (top = next)
+65. [ ] 🔧 Claude 2026-11-30 **Preview moves to its own domain** (Admin, 30 Nov): the preview becomes the public site at its custom domain (same Supabase project). Guests on the old address start fresh (Admin chose that).
 64. [x] **"Unknown" as a wrong artist answer** (done 30 Nov, see Done) (Admin, 30 Nov): unknown artists are always the right answer when they show up; sometimes offer an "unknown" option as a wrong answer too.
 63. [x] **Async games start right away** (done 26 Nov, see Done) (Admin, 26 Nov): no waiting room; the host plays turn 1 at once, others join (code, link, invite) while turn 1 is open; turn 1 closes when everyone joined has played and at least 2 are in, or after 24 h; nobody joined → the game ends and the host is told.
 62. [x] **Daily reminder notification** (done 26 Nov, see Done) (Admin, 26 Nov): one-time pop-up asking if CIRCArt may send ONE daily reminder for the daily challenge, with a time choice (7, 9, 13, 18 h); ask for notifications when someone starts an async game; remove the test notification from settings.
