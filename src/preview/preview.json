@@ -2,13 +2,15 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Mon 30 Nov, 15:45",
+  "label": "Mon 30 Nov, 16:16",
   "changes": [
-    "The Painting of the Week is gone from the app. Your 🔥 streak stays exactly as it was, and old guesses are still in 'Download my data'."
+    "Card packs now also go on top of the base deck. On the Solo card on Home you can tick any packs you unlocked, and their cards get shuffled in with the normal ones. Playing a pack on its own still works from Gallery → Packs.",
+    "In games with friends the host can add their unlocked packs in the lobby or when inviting friends. The others don't need to own them. The daily and the Monthly Run stay base deck only."
   ],
   "test": [
-    "Tap the 🔥 on Home: the popup shows your streak without a Painting of the Week button.",
-    "Gallery: there are now three views (Works, Packs, Styles) and no Restorations."
+    "Home → Solo: tick a pack under 'Add your packs', start a game and look for cards from that pack.",
+    "Start a game with friends: in the lobby, tap one of your packs. Your friend sees which packs are in the game.",
+    "In German, check that a pack card shows its German text in a game with friends."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

@@ -1,5 +1,13 @@
 [
  {
+  "label": "Mon 30 Nov, 16:16",
+  "date": "2026-11-30",
+  "changes": [
+   "Card packs now also go on top of the base deck. On the Solo card on Home you can tick any packs you unlocked, and their cards get shuffled in with the normal ones. Playing a pack on its own still works from Gallery → Packs.",
+   "In games with friends the host can add their unlocked packs in the lobby or when inviting friends. The others don't need to own them. The daily and the Monthly Run stay base deck only."
+  ]
+ },
+ {
   "label": "Mon 30 Nov, 15:45",
   "date": "2026-11-30",
   "changes": [

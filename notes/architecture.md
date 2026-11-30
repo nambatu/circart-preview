@@ -30,7 +30,7 @@ The app = base game assets (`artline.json`, `images/`, `icons/`, `style.css`, `p
 
 ## Content
 - Base deck: `artline.json` from the game repo, synced to `cards` (`src/deck/sync_deck.py` with `--site` validation and hardened SQL escaping); `src/deck/deck_fixes.py` applied in both preview and production builds.
-- Packs: `src/packs/*.json` (25 public-domain cards each, own images downloaded by the `pack-images` Action into `pack-art/` and staged year-free for production via `--preview-repo`).
+- Packs: `src/packs/*.json` (25 public-domain cards each, own images downloaded by the `pack-images` Action into `pack-art/` and staged year-free for production via `--preview-repo`). Pack cards sit in `cards` with `pack_id` and `active = false`. Since task 69 (042): solo mixes picked packs into the base deck on the phone (`circart-solo-packs` in localStorage, `CircPacks.soloPicks()`), and games with friends store the host's packs in `games.packs` (`set_game_packs`, lobby only, unlocked packs only); `_deal()` then adds those pack cards for `live`/`async` games only. German pack trivia reaches `CircI18n.de()` through `CircI18n.learnTrivia()` when `packs.js` loads a pack.
 - Story dailies: `src/dailies/<date>-<slug>.json`, built and published by Claude's story-daily task (`src/dailies/SKILL.md`, `src/preview/publish_story.py`, `src/tools/check_story.py`); `dailies.sql` never emits `upload.wikimedia.org` URLs (all images point to `{site}/art/<key>.jpg`), and every finished daily is saved to `src/dailies/history/` by the `daily-history` Action.
 
 ## Tests

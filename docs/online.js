@@ -62,6 +62,7 @@
         not_enough_patches: 'Clean at least three patches first before guessing.',
         no_painting: 'There is no weekly painting active right now.',
         too_early: 'Clean at least three patches first before guessing.',
+        pack_locked: 'You can only add packs you have unlocked.',
         friend_needs_account: 'Sign in and pick a username before adding friends.',
         user_not_found: 'No player with that username was found.',
         not_friends: 'You can only do that with accepted friends.',
@@ -510,6 +511,8 @@
     const rematch            = id => rpc('rematch', { p_game: id });
     const rematchInfo        = id => rpc('rematch_info', { p_game: id });
     const gameOptions        = id => rpc('game_options', { p_game: id });
+    // host only, in the lobby: unlocked packs shuffled into this game's deck (task 69)
+    const setGamePacks       = (id, packs) => rpc('set_game_packs', { p_game: id, p_packs: packs || [] });
     // story dailies (019): title, intro, my chapters so far, outro when done; null on normal days
     const dailyStory         = (date = null) => rpc('daily_story', { p_date: date });
     const setGameOptions     = (id, { artistBonus = null, movementBonus = null, timer = null, seconds = null } = {}) =>
@@ -613,7 +616,7 @@
         serverNow, createGame, joinGame, startGame, leaveGame, getGame, nextCard,
         answer, reveal, myGames, watchGame,
         playDaily, dailySummary, dailyLeaderboard, monthlyLeaderboard, alltimeLeaderboard, myStats,
-        myResults, rematch, rematchInfo, gameOptions, setGameOptions, pickBonus, startRun, runSummary,
+        myResults, rematch, rematchInfo, gameOptions, setGameOptions, setGamePacks, pickBonus, startRun, runSummary,
         monthlyWinners, hallOfFame, myBadges, myAchievements, myPacks, myCollection, markPacksSeen, exportMyData,
         priceSummary, priceLeaderboard, myStreak, myHistory,
         roundLive, callIt, sendReaction, roundResults,

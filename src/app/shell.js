@@ -367,7 +367,8 @@
         let packs;
         try { packs = await o.myPacks(); } catch (e) { return; }
         packsCache = packs;
-        window.CircPacks.setUnlocked(packs.filter(p => p.unlocked).map(p => p.id));
+        window.CircPacks.setUnlocked(packs.filter(p => p.unlocked));
+        renderSoloPacks();
         const fresh = packs.filter(p => p.new);
         if (fresh.length) { fresh.forEach(p => toast(t('packs.new', { name: packText(p, 'title') }))); o.markPacksSeen().catch(() => {}); }
     }
@@ -384,6 +385,27 @@
         if (v === 'works' && window.CircCollection) window.CircCollection.renderGallery($('gallery-grid'));
         if (v === 'packs') renderGalleryPacks();
         if (v === 'styles' && window.CircStyles) window.CircStyles.renderGuide($('gallery-styles'));
+    }
+
+    // Home → Solo: tick unlocked packs to shuffle them into the base deck (task 69)
+    function renderSoloPacks() {
+        const box = $('solo-packs');
+        if (!box || !window.CircPacks || !window.CircPacks.unlocked) return;
+        const list = window.CircPacks.unlocked();
+        box.classList.toggle('hidden', !list.length);
+        if (!list.length) { box.innerHTML = ''; return; }
+        const picked = new Set(window.CircPacks.soloPicks());
+        box.innerHTML = `<div class="row" style="justify-content:space-between;align-items:baseline">
+              <span class="label" id="solo-packs-label">${esc(t('solo.packsLabel'))}</span>
+              <span class="note">${esc(picked.size ? t('solo.packsOn', { n: picked.size }) : t('solo.packsOff'))}</span></div>
+            <div class="chips solo-pack-chips" role="group" aria-labelledby="solo-packs-label">${list.map(p =>
+                `<button type="button" class="chip" data-solo-pack="${esc(p.id)}" aria-pressed="${picked.has(p.id)}">${esc(packText(p, 'title'))}</button>`).join('')}</div>`;
+        box.querySelectorAll('[data-solo-pack]').forEach(b => b.addEventListener('click', () => {
+            const id = b.dataset.soloPack;
+            if (picked.has(id)) picked.delete(id); else picked.add(id);
+            window.CircPacks.setSoloPicks([...picked]);
+            renderSoloPacks();
+        }));
     }
 
     async function renderGalleryPacks() {
@@ -751,6 +773,7 @@
         const directBox = m.querySelector('#fs-direct');
         if (!directBox) return;
         let invKind = 'async';
+        const myPacks = window.CircPacks && window.CircPacks.unlocked ? window.CircPacks.unlocked() : [];
         directBox.innerHTML = `
           <div class="fr-direct">
             <div class="row" style="justify-content:space-between;flex-wrap:wrap;gap:6px">
@@ -763,12 +786,19 @@
             <div class="fr-pick-chips">
               ${fr.friends.map(f => `<button type="button" class="chip fr-pick-chip" data-inv-friend="${esc(f.username)}" aria-pressed="${preselect.has(f.username)}">${esc(f.displayName)}</button>`).join('')}
             </div>
+            ${myPacks.length ? `<span class="label" style="margin:0">${esc(t('game.packsTitle'))}</span>
+            <div class="chips fr-pick-chips" role="group" aria-label="${esc(t('game.packsTitle'))}">
+              ${myPacks.map(p => `<button type="button" class="chip" data-inv-pack="${esc(p.id)}" aria-pressed="false">${esc(packText(p, 'title'))}</button>`).join('')}
+            </div>` : ''}
             <button type="button" class="btn primary block" data-send-inv>${esc(t('invites.sendInvite'))}</button>
           </div>`;
 
         directBox.querySelectorAll('[data-inv-kind]').forEach(b => b.addEventListener('click', () => {
             invKind = b.dataset.invKind;
             directBox.querySelectorAll('[data-inv-kind]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.invKind === invKind)));
+        }));
+        directBox.querySelectorAll('[data-inv-pack]').forEach(b => b.addEventListener('click', () => {
+            b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
         }));
         directBox.querySelectorAll('[data-inv-friend]').forEach(b => b.addEventListener('click', () => {
             b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
@@ -788,6 +818,8 @@
                 cachedProfile = null;
                 toast(t('invites.sentMsg'));
                 const gid = (res && (res.game_id || res.id)) || (typeof res === 'string' ? res : null);
+                const packs = [...directBox.querySelectorAll('[data-inv-pack][aria-pressed="true"]')].map(b => b.dataset.invPack);
+                if (gid && packs.length && o.setGamePacks) await o.setGamePacks(gid, packs).catch(e => toast(errText(e)));
                 if (gid) window.CircGame.open(gid);
                 else renderHome();
             } catch (e) {
@@ -2175,7 +2207,10 @@
                 b.setAttribute('aria-pressed', String(Number(b.dataset.rounds) === selectedRounds));
             });
         }));
-        $('start-btn').addEventListener('click', () => window.CircGame.openSolo({ rounds: selectedRounds }));
+        $('start-btn').addEventListener('click', () => window.CircGame.openSolo({
+            rounds: selectedRounds,
+            addPacks: window.CircPacks && window.CircPacks.soloPicks ? window.CircPacks.soloPicks() : [],
+        }));
         if ($('back-to-menu-btn')) $('back-to-menu-btn').addEventListener('click', () => showTab('play'));
         if ($('go-flag')) $('go-flag').addEventListener('click', openFeedback);
         setupFeedback();
@@ -2192,6 +2227,7 @@
         document.addEventListener('circart:auth', () => {
             cachedProfile = null;
             packsCache = null;
+            if (window.CircPacks) { window.CircPacks.setUnlocked([]); renderSoloPacks(); }
             openPack = null;
             serverSeen = new Set();
             deleteArmed = false;
