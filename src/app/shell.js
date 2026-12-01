@@ -1663,18 +1663,36 @@
         if (!o) return;
         on('pf-google', guard(() => o.signInWithGoogle()));
         on('pf-email-toggle', () => { $('pf-email-box').classList.remove('hidden'); $('pf-email-toggle').classList.add('hidden'); $('pf-email').focus(); });
-        // email sign-in: send a code (and link), then type the code here
-        let emailMode = null, emailAddr = '';
-        on('pf-email-send', guard(async () => {
-            emailAddr = $('pf-email').value.trim();
-            emailMode = await o.signInWithEmail(emailAddr);
-            $('pf-code-note').textContent = t(emailMode === 'existing' ? 'profile.codeSentExisting' : 'profile.codeSent');
+        // email sign-in: send a code (and link), then type the code here.
+        // The request is remembered for an hour, so the code field is still there when
+        // you come back from the mail app, even if the phone reloaded the page (Admin, 1 Dec).
+        const PENDING_KEY = 'circart-email-pending';
+        const readPending = () => { try { const p = JSON.parse(store.get(PENDING_KEY) || 'null'); return p && Date.now() - p.at < 3600e3 ? p : null; } catch (e) { return null; } };
+        const showCodeBox = p => {
+            if (!$('pf-code-box')) return;
+            $('pf-email-box').classList.remove('hidden');
+            $('pf-email-toggle').classList.add('hidden');
+            $('pf-email').value = p.email;
+            $('pf-code-note').textContent = t(p.mode === 'existing' ? 'profile.codeSentExisting' : 'profile.codeSent');
             $('pf-code-box').classList.remove('hidden');
             $('pf-email-send').textContent = t('profile.emailResend');
+        };
+        let pending = readPending();
+        if (pending) showCodeBox(pending);
+        on('pf-email-send', guard(async () => {
+            const email = $('pf-email').value.trim();
+            const mode = await o.signInWithEmail(email);
+            pending = { email, mode, at: Date.now() };
+            store.set(PENDING_KEY, JSON.stringify(pending));
+            showCodeBox(pending);
             $('pf-code').focus();
         }));
         on('pf-code-send', guard(async () => {
-            const r = await o.verifyEmailCode(emailAddr, $('pf-code').value, emailMode);
+            const p = pending || readPending();
+            if (!p) return;
+            const r = await o.verifyEmailCode(p.email, $('pf-code').value, p.mode);
+            try { localStorage.removeItem(PENDING_KEY); } catch (e) { /* ignore */ }
+            pending = null;
             cachedProfile = null;
             toast(t(r && r.moved && r.moved.moved ? 'profile.signedInMoved' : 'profile.signedIn'));
             renderProfile();
@@ -2244,7 +2262,11 @@
         // first visit: a short "how to play" (once per device, never over an invite link)
         setTimeout(() => { if (window.CircOnboarding) window.CircOnboarding.maybeShow(); }, 600);
 
-        document.addEventListener('circart:auth', () => {
+        document.addEventListener('circart:auth', e => {
+            // only real sign-in changes redraw everything; "account updated" (e.g. the email
+            // language saved while asking for a code) and token refreshes must not (Admin, 1 Dec)
+            const ev = e && e.detail && e.detail.event;
+            if (ev === 'USER_UPDATED' || ev === 'TOKEN_REFRESHED') return;
             cachedProfile = null;
             packsCache = null;
             if (window.CircPacks) { window.CircPacks.setUnlocked([]); renderSoloPacks(); }

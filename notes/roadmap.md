@@ -366,3 +366,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-01 · Claude · manifest name "CIRCArt" (was Preview/β) · deployed; live site checked: loads fine for new visitors and guests; email OTP returns 500 while Brevo is not verified
 - 2026-11-30 (18:30) · story-daily run · D16 "Greatest nudes of all time" live for Fri 4 Dec (9 cards, photos checked); no new draft tonight (budget: one build per run)
 - 2026-12-01 · Claude · fix: Google sign-in stuck in the installed app; home always loads · deployed
+- 2026-12-01 · Claude · fix: email code field vanished (USER_UPDATED from saving the email language re-rendered the profile); pending code request kept for 1 h in localStorage · deployed. Admin: set Supabase Email OTP length to 6

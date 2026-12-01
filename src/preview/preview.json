@@ -2,14 +2,12 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Tue 1 Dec, 11:00",
+  "label": "Tue 1 Dec, 12:30",
   "changes": [
-    "Fixed: signing in with Google as a guest could leave the installed app stuck or half-empty when that Google account already had a CIRCArt account. The app now asks once and signs you in with one tap, and your guest games come along.",
-    "The home screen now always loads fully, even on a first visit or after a sign-in went wrong."
+    "Fixed: after asking for a sign-in code by email, the field to type the code disappeared right away. It now stays, and it's still there for an hour when you come back from your mail app."
   ],
   "test": [
-    "In the installed app as a guest: Profile → Continue with Google with an account that already exists → the app asks, tap the button, you're signed in.",
-    "Reload the app afterwards: everything loads."
+    "Profile → Sign in with email → send → switch to your mail app → come back: the code field is still there, type the code."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

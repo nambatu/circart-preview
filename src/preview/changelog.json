@@ -1,5 +1,12 @@
 [
  {
+  "label": "Tue 1 Dec, 12:30",
+  "date": "2026-12-01",
+  "changes": [
+   "Fixed: after asking for a sign-in code by email, the field to type the code disappeared right away. It now stays, and it's still there for an hour when you come back from your mail app."
+  ]
+ },
+ {
   "label": "Tue 1 Dec, 11:00",
   "date": "2026-12-01",
   "changes": [
