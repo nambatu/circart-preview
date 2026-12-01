@@ -69,6 +69,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 63. [x] **Async games start right away** (done 26 Nov, see Done) (Admin, 26 Nov): no waiting room; the host plays turn 1 at once, others join (code, link, invite) while turn 1 is open; turn 1 closes when everyone joined has played and at least 2 are in, or after 24 h; nobody joined → the game ends and the host is told.
 62. [x] **Daily reminder notification** (done 26 Nov, see Done) (Admin, 26 Nov): one-time pop-up asking if CIRCArt may send ONE daily reminder for the daily challenge, with a time choice (7, 9, 13, 18 h); ask for notifications when someone starts an async game; remove the test notification from settings.
 D17. [ ] **Story daily for Sun 6 Dec: "From bishop to Santa"** (St Nicholas; Admin approved 30 Nov; `src/dailies/drafts/draft-2026-11-28-nicholas.md`) — build in the Thu 3 run. Always one normal day between two stories (Admin, 30 Nov).
+D18. [ ] **Story daily for Thu 10 Dec: "Who counts as all?"** (Human Rights Day; Admin approved 1 Dec; `src/dailies/drafts/draft-2026-12-01-equal-rights.md`) — build in the Sat 5 or Mon 7 run, after D17.
 D10b. [ ] **Later, if Admin wants it: cards dealt in small groups / cards sharing a spot on the timeline** (Admin, 22 Nov, idea from the story review) — a game change, size it first.
 61. [x] **Name and logo before the launch** (Admin, 24 Nov): decided 26 Nov to keep the name CIRCArt and the current logo. Two sketch rounds (`notes/logo-script-sketches*.png`) were looked at and none was taken.
 60. [x] **Fix the e2e weekly-painting step** (gone 30 Nov: the feature was removed in task 68, and its e2e steps with it.)
@@ -368,3 +369,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-01 · Claude · fix: Google sign-in stuck in the installed app; home always loads · deployed
 - 2026-12-01 · Claude · fix: email code field vanished (USER_UPDATED from saving the email language re-rendered the profile); pending code request kept for 1 h in localStorage · deployed. Admin: set Supabase Email OTP length to 6
 - 2026-12-01 · story-daily run · nothing to build (Wed 2 + Fri 4 live, St Nicholas for Sun 6 builds in the Thu 3 run) · new draft "Who counts as all?" (Human Rights Day, suggested Thu 10 Dec), waiting for Admin
+- 2026-12-01 · story-daily run · Admin approved "Who counts as all?" for Thu 10 Dec → D18
