@@ -320,9 +320,13 @@ const code = async f => { try { await f(); return null; } catch (e) { return e.c
   });
   await new Promise(r => setTimeout(r, 10));
   ok(replaced.length === 1 && replaced[0] === "/circart-preview/", "OAuth query callback error: cleans URL search params via history.replaceState");
+  ok(!wCbQuery.calls.includes("signInWithOAuth:google") && wCbQuery.o.googleExistsPending() === true,
+    "OAuth query callback error: no automatic jump to Google (blocked in installed apps), the app asks first");
+  await wCbQuery.o.continueWithGoogle();
   ok(wCbQuery.calls.includes("rpc:start_guest_transfer") && wCbQuery.calls.includes("signInWithOAuth:google")
-    && wCbQuery.calls.indexOf("rpc:start_guest_transfer") < wCbQuery.calls.indexOf("signInWithOAuth:google"),
-    "OAuth query callback error: saves guest transfer ticket and triggers signInWithOAuth fallback");
+    && wCbQuery.calls.indexOf("rpc:start_guest_transfer") < wCbQuery.calls.indexOf("signInWithOAuth:google")
+    && wCbQuery.o.googleExistsPending() === false,
+    "OAuth query callback error: one tap saves the guest transfer ticket, then signs in with Google");
 
   const wCbHashNoHist = makeWorld({
     initialSession: { user: { id: "guest-g3", is_anonymous: true } },
@@ -333,6 +337,7 @@ const code = async f => { try { await f(); return null; } catch (e) { return e.c
     },
   });
   await new Promise(r => setTimeout(r, 10));
+  await wCbHashNoHist.o.continueWithGoogle();
   ok(wCbHashNoHist.calls.includes("rpc:start_guest_transfer") && wCbHashNoHist.calls.includes("signInWithOAuth:google"),
     "OAuth hash callback error without history global: safely falls back without crashing");
 

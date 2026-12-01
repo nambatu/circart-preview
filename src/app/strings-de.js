@@ -54,6 +54,8 @@
         'profile.guestText': 'Sichere dein Konto, dann ziehen deine Spiele mit auf ein neues Handy. Außerdem landest du so in den Ranglisten.',
         'profile.signedOutTitle': 'Anmelden',
         'profile.signedOutText': 'Mit einem Konto werden deine Spiele gespeichert, und du kannst mit Freunden spielen. Du willst einfach nur spielen? Solo geht auch ohne.',
+        'google.existsTitle': 'Zu diesem Google-Konto gibt es schon ein CIRCArt-Konto',
+        'google.existsText': 'Melde dich jetzt dort an. Deine Gast-Spiele von diesem Gerät kommen mit.',
         'profile.google': 'Weiter mit Google',
         'profile.email': 'Lieber mit E-Mail',
         'profile.emailPlaceholder': 'du@beispiel.at',

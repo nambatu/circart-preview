@@ -58,6 +58,8 @@
             'profile.guestText': 'Save your account and your games will follow you to a new phone. It also puts you on the leaderboards.',
             'profile.signedOutTitle': 'Sign in',
             'profile.signedOutText': 'With an account your games are saved and you can play with friends. Just want to play? Solo works without one.',
+            'google.existsTitle': 'This Google account already has a CIRCArt account',
+            'google.existsText': 'Sign in to it now. Your guest games from this device come along.',
             'profile.google': 'Continue with Google',
             'profile.email': 'Use email instead',
             'profile.emailPlaceholder': 'you@example.com',

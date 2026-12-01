@@ -1,5 +1,13 @@
 [
  {
+  "label": "Tue 1 Dec, 11:00",
+  "date": "2026-12-01",
+  "changes": [
+   "Fixed: signing in with Google as a guest could leave the installed app stuck or half-empty when that Google account already had a CIRCArt account. The app now asks once and signs you in with one tap, and your guest games come along.",
+   "The home screen now always loads fully, even on a first visit or after a sign-in went wrong."
+  ]
+ },
+ {
   "label": "Tue 1 Dec, 00:30",
   "date": "2026-11-30",
   "changes": [

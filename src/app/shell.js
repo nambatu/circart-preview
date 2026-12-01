@@ -221,7 +221,10 @@
         }
 
         const o = online();
-        const u = await safeUser(o);
+        // no account on this device yet (first visit, or a stored login that broke):
+        // make the silent guest account now, so the daily and everything else loads (Admin, 1 Dec)
+        let u = await safeUser(o);
+        if (!u && o && o.ensureGuest) { try { u = await o.ensureGuest(); } catch (e) { u = null; } }
         $('home-avatar').textContent = u ? (await profileName()).slice(0, 1).toUpperCase() : '?';
         renderDaily(o, u);
         renderStreak(o, u);
@@ -2142,6 +2145,19 @@
         });
     }
 
+    // back from Google with "this Google account already has a CIRCArt account":
+    // one tap signs in to it (guest games from this device come along)
+    function askGoogleSwitch() {
+        const o = online();
+        if (!o || !o.googleExistsPending || !o.googleExistsPending()) return;
+        const m = sheet(`<h2 class="serif" style="font-size:22px">${esc(t('google.existsTitle'))}</h2>
+          <p class="muted" style="font-size:14px">${esc(t('google.existsText'))}</p>
+          <button class="btn primary block" data-act="google">${esc(t('profile.google'))}</button>`);
+        m.querySelector('[data-act="google"]').addEventListener('click', () => {
+            o.continueWithGoogle().catch(e => toast(errText(e)));
+        });
+    }
+
     window.CircShell = {
         askDailyReminder, askGamePush,
         // Finished solo/price game → saved locally + queued for signed-in players.
@@ -2224,6 +2240,7 @@
         setupZoom();
         syncTabs();
         renderHome();
+        askGoogleSwitch();
         // first visit: a short "how to play" (once per device, never over an invite link)
         setTimeout(() => { if (window.CircOnboarding) window.CircOnboarding.maybeShow(); }, 600);
 

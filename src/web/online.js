@@ -158,7 +158,9 @@
         } catch (e) { /* ignore */ }
     }
 
+    let googleExistsPending = false;
     async function handleGoogleLinkFallback() {
+        googleExistsPending = false;
         if (!sb) return;
         const u = await user();
         if (u && u.is_anonymous) await saveTransferTicket();
@@ -181,9 +183,10 @@
             emitAuth(event);
         });
         window.addEventListener('online', flushQueue);
-        if (cbErr && isIdentityExistsErr(cbErr)) {
-            handleGoogleLinkFallback().catch(() => {});
-        }
+        // Google said "already linked to another user": that Google account has its own
+        // CIRCArt account. Don't jump to Google automatically (installed apps on Android block
+        // a redirect without a tap and got stuck, Admin 1 Dec); the app asks, one tap continues.
+        if (cbErr && isIdentityExistsErr(cbErr)) googleExistsPending = true;
         flushQueue();
         return true;
     }
@@ -610,6 +613,7 @@
     window.CircOnline = {
         init, available, user, ensureGuest,
         signInWithGoogle, signInWithEmail, verifyEmailCode, finishGuestTransfer, signOut,
+        googleExistsPending: () => googleExistsPending, continueWithGoogle: () => handleGoogleLinkFallback(),
         getProfile, updateProfile, usernameAvailable, deleteAccount,
         saveSoloGame, flushQueue, recentlySeen, soloStats,
         sendFeedback,

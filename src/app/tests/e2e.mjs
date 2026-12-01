@@ -358,7 +358,8 @@ try {
 
   console.log("\nmonthly run");
   const dora = await page('dora'); await dora.goto('http://localhost:8772/?as=dora'); await dora.waitForTimeout(600);
-  await dora.waitForFunction(() => document.getElementById('home-run').innerText.includes('Masterpieces') || document.getElementById('home-run').innerText.includes('Monthly Run'));
+  // the card's title changes every month (theme), so look for the run card and its button instead
+  await dora.waitForFunction(() => /run/i.test(document.getElementById('home-run').innerText) && !!document.querySelector('[data-run="play"]'));
   await shot(dora, '16-home-run');
   await dora.click('[data-run="play"]');
   await waitText(dora, 'until your third mistake');
