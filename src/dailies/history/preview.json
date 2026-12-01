@@ -1828,5 +1828,67 @@
             }
         ],
         "story": "annunciation"
+    },
+    {
+        "date": "2026-11-30",
+        "cards": [
+            {
+                "id": "73rvecx9jg",
+                "year": 1801,
+                "title": "Napoleon Crossing the Alps",
+                "artist": "Jacques-Louis David",
+                "position": 0
+            },
+            {
+                "id": "vu8zgkbdq9",
+                "year": 1537,
+                "title": "Portrait of Henry VIII",
+                "artist": "Hans Holbein the Younger",
+                "position": 1
+            },
+            {
+                "id": "cajsbzwf3c",
+                "year": 2008,
+                "title": "Barack Obama (Hope)",
+                "artist": "Shepard Fairey",
+                "position": 2
+            },
+            {
+                "id": "4bs4yrhrkb",
+                "year": 1701,
+                "title": "Portrait of Louis XIV",
+                "artist": "Hyacinthe Rigaud",
+                "position": 3
+            },
+            {
+                "id": "pa5hxmnmk8",
+                "year": 1588,
+                "title": "Armada Portrait of Elizabeth I",
+                "artist": "Unknown English artist",
+                "position": 4
+            },
+            {
+                "id": "5q3zuk6bzy",
+                "year": 1973,
+                "title": "Mao",
+                "artist": "Andy Warhol",
+                "position": 5
+            },
+            {
+                "id": "8r2z3zxnbd",
+                "year": 1635,
+                "title": "Charles I at the Hunt",
+                "artist": "Anthony van Dyck",
+                "position": 6
+            },
+            {
+                "id": "9f2ucqc67d",
+                "year": 1796,
+                "title": "George Washington (Lansdowne Portrait)",
+                "artist": "Gilbert Stuart",
+                "position": 7
+            }
+        ],
+        "story": "power"
     }
 ]
