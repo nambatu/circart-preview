@@ -1890,5 +1890,88 @@
             }
         ],
         "story": "power"
+    },
+    {
+        "date": "2026-12-01",
+        "cards": [
+            {
+                "id": "9pz54drgv8",
+                "year": 1821,
+                "title": "The Hay Wain",
+                "artist": "John Constable",
+                "position": 0
+            },
+            {
+                "id": "cwc9bwbrwn",
+                "year": 1998,
+                "title": "Angel of the North",
+                "artist": "Antony Gormley",
+                "position": 1
+            },
+            {
+                "id": "p2kwbbpnw2",
+                "year": 1952,
+                "title": "Woman I",
+                "artist": "Willem de Kooning",
+                "position": 2
+            },
+            {
+                "id": "w4c77badfc",
+                "year": 1750,
+                "title": "Mr and Mrs Andrews",
+                "artist": "Thomas Gainsborough",
+                "position": 3
+            },
+            {
+                "id": "6rrbwp5a8q",
+                "year": 1888,
+                "title": "Sunflowers",
+                "artist": "Vincent van Gogh",
+                "position": 4
+            },
+            {
+                "id": "2svw7g9q6z",
+                "year": 1658,
+                "title": "The Milkmaid",
+                "artist": "Johannes Vermeer",
+                "position": 5
+            },
+            {
+                "id": "xej8f2r9ek",
+                "year": 1991,
+                "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+                "artist": "Damien Hirst",
+                "position": 6
+            },
+            {
+                "id": "nm929yw558",
+                "year": 1925,
+                "title": "Self-Portrait in the Green Bugatti",
+                "artist": "Tamara de Lempicka",
+                "position": 7
+            },
+            {
+                "id": "4mnt7kfz8g",
+                "year": 1917,
+                "title": "The Embrace",
+                "artist": "Egon Schiele",
+                "position": 8
+            },
+            {
+                "id": "9wkj2hb38d",
+                "year": 1511,
+                "title": "The School of Athens",
+                "artist": "Raphael",
+                "position": 9
+            },
+            {
+                "id": "n9sjdrctfr",
+                "year": 1500,
+                "title": "The Garden of Earthly Delights",
+                "artist": "Hieronymus Bosch",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
