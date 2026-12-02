@@ -370,3 +370,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-01 · Claude · fix: email code field vanished (USER_UPDATED from saving the email language re-rendered the profile); pending code request kept for 1 h in localStorage · deployed. Admin: set Supabase Email OTP length to 6
 - 2026-12-01 · story-daily run · nothing to build (Wed 2 + Fri 4 live, St Nicholas for Sun 6 builds in the Thu 3 run) · new draft "Who counts as all?" (Human Rights Day, suggested Thu 10 Dec), waiting for Admin
 - 2026-12-01 · story-daily run · Admin approved "Who counts as all?" for Thu 10 Dec → D18
+- 2026-12-02 · story-daily run · nothing due (Fri 4 live, Sun 6 is built in the Thu 3 run) · new draft "Light in the dark" (St Lucy, suggested Sun 13 Dec), waiting for Admin
