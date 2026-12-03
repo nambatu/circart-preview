@@ -70,6 +70,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 62. [x] **Daily reminder notification** (done 26 Nov, see Done) (Admin, 26 Nov): one-time pop-up asking if CIRCArt may send ONE daily reminder for the daily challenge, with a time choice (7, 9, 13, 18 h); ask for notifications when someone starts an async game; remove the test notification from settings.
 D17. [ ] **Story daily for Sun 6 Dec: "From bishop to Santa"** (St Nicholas; Admin approved 30 Nov; `src/dailies/drafts/draft-2026-11-28-nicholas.md`) — build in the Thu 3 run. Always one normal day between two stories (Admin, 30 Nov).
 D18. [ ] **Story daily for Thu 10 Dec: "Who counts as all?"** (Human Rights Day; Admin approved 1 Dec; `src/dailies/drafts/draft-2026-12-01-equal-rights.md`) — build in the Sat 5 or Mon 7 run, after D17.
+D19. [ ] **Story daily for Sun 13 Dec: "Light in the dark"** (St Lucy; Admin approved 3 Dec; `src/dailies/drafts/draft-2026-12-02-lucia.md`) — build in the Thu 10 or Fri 11 run, after D18. Hopper's Automat needs a web photo.
 D10b. [ ] **Later, if Admin wants it: cards dealt in small groups / cards sharing a spot on the timeline** (Admin, 22 Nov, idea from the story review) — a game change, size it first.
 61. [x] **Name and logo before the launch** (Admin, 24 Nov): decided 26 Nov to keep the name CIRCArt and the current logo. Two sketch rounds (`notes/logo-script-sketches*.png`) were looked at and none was taken.
 60. [x] **Fix the e2e weekly-painting step** (gone 30 Nov: the feature was removed in task 68, and its e2e steps with it.)
@@ -371,3 +372,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-01 · story-daily run · nothing to build (Wed 2 + Fri 4 live, St Nicholas for Sun 6 builds in the Thu 3 run) · new draft "Who counts as all?" (Human Rights Day, suggested Thu 10 Dec), waiting for Admin
 - 2026-12-01 · story-daily run · Admin approved "Who counts as all?" for Thu 10 Dec → D18
 - 2026-12-02 · story-daily run · nothing due (Fri 4 live, Sun 6 is built in the Thu 3 run) · new draft "Light in the dark" (St Lucy, suggested Sun 13 Dec), waiting for Admin
+- 2026-12-03 · live with Admin · "Light in the dark" changed to two deck cards (Caravaggio in) and approved for Sun 13 Dec → D19
