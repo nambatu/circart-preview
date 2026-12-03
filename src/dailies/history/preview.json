@@ -1973,5 +1973,74 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-02",
+        "cards": [
+            {
+                "id": "5ucrhuqhg6",
+                "year": 1800,
+                "title": "Portrait of Madeleine",
+                "artist": "Marie-Guillemine Benoist",
+                "position": 0
+            },
+            {
+                "id": "b3644kjayj",
+                "year": 1862,
+                "title": "A Ride for Liberty – The Fugitive Slaves",
+                "artist": "Eastman Johnson",
+                "position": 1
+            },
+            {
+                "id": "xupykxpu46",
+                "year": 1650,
+                "title": "Juan de Pareja",
+                "artist": "Diego Velázquez",
+                "position": 2
+            },
+            {
+                "id": "72gnv8huwx",
+                "year": 1994,
+                "title": "Gone: An Historical Romance of a Civil War as It Occurred b'tween the Dusky Thighs of One Young Negress and Her Heart",
+                "artist": "Kara Walker",
+                "position": 3
+            },
+            {
+                "id": "nzcfnqdm5q",
+                "year": 1840,
+                "title": "Slavers Throwing Overboard the Dead and Dying – Typhoon Coming On (The Slave Ship)",
+                "artist": "J. M. W. Turner",
+                "position": 4
+            },
+            {
+                "id": "pezwgp89xn",
+                "year": 1661,
+                "title": "The Calling of Saint Matthew",
+                "artist": "Juan de Pareja",
+                "position": 5
+            },
+            {
+                "id": "nsn5y3nq4v",
+                "year": 1938,
+                "title": "The Life of Toussaint L'Ouverture, No. 21: General Toussaint L'Ouverture attacked the English at Artibonite and there captured two towns",
+                "artist": "Jacob Lawrence",
+                "position": 6
+            },
+            {
+                "id": "77pw9p9jun",
+                "year": 1787,
+                "title": "Anti-slavery medallion: Am I Not a Man and a Brother?",
+                "artist": "Josiah Wedgwood (model probably by William Hackwood)",
+                "position": 7
+            },
+            {
+                "id": "qjyf4cg8p3",
+                "year": 1867,
+                "title": "Forever Free",
+                "artist": "Edmonia Lewis",
+                "position": 8
+            }
+        ],
+        "story": "slavery"
     }
 ]
