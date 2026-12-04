@@ -374,3 +374,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-02 · story-daily run · nothing due (Fri 4 live, Sun 6 is built in the Thu 3 run) · new draft "Light in the dark" (St Lucy, suggested Sun 13 Dec), waiting for Admin
 - 2026-12-03 · live with Admin · "Light in the dark" changed to two deck cards (Caravaggio in) and approved for Sun 13 Dec → D19
 - 2026-12-03 · story-daily run · D17 "From bishop to Santa" built and live for Sun 6 Dec (7 cards, checks passed, photos checked) · no new draft tonight (budget: one build per run; D18 + D19 already approved)
+- 2026-12-04 · story-daily run · nothing to build (Sat 5 free, Sun 6 live; D18 due in the Sat 5/Mon 7 run) · new draft "Camille Claudel's life in seven sculptures" for Tue 8 Dec, waiting for Admin
