@@ -2042,5 +2042,88 @@
             }
         ],
         "story": "slavery"
+    },
+    {
+        "date": "2026-12-03",
+        "cards": [
+            {
+                "id": "b4aa257hjk",
+                "year": 1939,
+                "title": "The Two Fridas",
+                "artist": "Frida Kahlo",
+                "position": 0
+            },
+            {
+                "id": "uscf5g4qb4",
+                "year": 1832,
+                "title": "Fine Wind, Clear Morning",
+                "artist": "Katsushika Hokusai",
+                "position": 1
+            },
+            {
+                "id": "q2jjd9pacq",
+                "year": 1951,
+                "title": "Christ of Saint John of the Cross",
+                "artist": "Salvador Dalí",
+                "position": 2
+            },
+            {
+                "id": "wt2mpa29cb",
+                "year": 1927,
+                "title": "Oriental Poppies",
+                "artist": "Georgia O'Keeffe",
+                "position": 3
+            },
+            {
+                "id": "tjpyrf2fqe",
+                "year": 1618,
+                "title": "The Rape of the Daughters of Leucippus",
+                "artist": "Peter Paul Rubens",
+                "position": 4
+            },
+            {
+                "id": "e39nggyfck",
+                "year": 1632,
+                "title": "The Anatomy Lesson of Dr Nicolaes Tulp",
+                "artist": "Rembrandt",
+                "position": 5
+            },
+            {
+                "id": "cqvqnk2jvt",
+                "year": 1886,
+                "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+                "artist": "Georges Seurat",
+                "position": 6
+            },
+            {
+                "id": "gfesjywmdh",
+                "year": 1513,
+                "title": "Knight, Death and the Devil",
+                "artist": "Albrecht Dürer",
+                "position": 7
+            },
+            {
+                "id": "74f8g87m8z",
+                "year": 1610,
+                "title": "David with the Head of Goliath",
+                "artist": "Caravaggio",
+                "position": 8
+            },
+            {
+                "id": "hvem9m5dsj",
+                "year": 1961,
+                "title": "Movement in Squares",
+                "artist": "Bridget Riley",
+                "position": 9
+            },
+            {
+                "id": "y6khez2m9d",
+                "year": 1565,
+                "title": "Hunters in the Snow",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
