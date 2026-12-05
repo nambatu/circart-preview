@@ -2005,15 +2005,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Camille_Claudel_08092019_Camille_Claudel_La_Valse_1893_Pl%C3%A2tre_sign%C3%A9%2C_titr%C3%A9%2C_patin%C3%A9_et_retouch%C3%A9_avant_1896_1_8646.jpg"
  },
  {
-  "key": "bqujzgyhb3",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/L%27%C3%82ge_m%C3%BBr%2C_Camille_Claudel%2C_1897_%2816844325198%29.jpg/1280px-L%27%C3%82ge_m%C3%BBr%2C_Camille_Claudel%2C_1897_%2816844325198%29.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%82ge_m%C3%BBr%2C_Camille_Claudel%2C_1897_%2816844325198%29.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%82ge_m%C3%BBr%2C_Camille_Claudel%2C_1897_%2816844325198%29.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:L%27%C3%82ge_m%C3%BBr%2C_Camille_Claudel%2C_1897_%2816844325198%29.jpg"
- },
- {
   "key": "j94kwux75f",
   "urls": [
    "https://lh3.googleusercontent.com/ci/AL18g_QzYH4ydfA6IO09CtHsKmhUwqXXJrVUXFXYA9yDnM-29j8Hm2Dkhl5PrMRfZXQlBjuQdkWwdQ=s1600",
@@ -2057,5 +2048,14 @@
    "https://commons.wikimedia.org/wiki/Special:FilePath/Buste_de_Rodin%2C_PPS1268%281%29.jpg?width=1280"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:Buste_de_Rodin%2C_PPS1268%281%29.jpg"
+ },
+ {
+  "key": "bqujzgyhb3",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Claudel-2014-05.jpg/1280px-Claudel-2014-05.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Claudel-2014-05.jpg"
  }
 ]
