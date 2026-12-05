@@ -2125,5 +2125,74 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-04",
+        "cards": [
+            {
+                "id": "jgzyjtukam",
+                "year": 1654,
+                "title": "Bathsheba at Her Bath",
+                "artist": "Rembrandt",
+                "position": 0
+            },
+            {
+                "id": "d9x633pm45",
+                "year": 1863,
+                "title": "Olympia",
+                "artist": "Édouard Manet",
+                "position": 1
+            },
+            {
+                "id": "3er2rfa3v3",
+                "year": 1425,
+                "title": "Expulsion from the Garden of Eden",
+                "artist": "Masaccio",
+                "position": 2
+            },
+            {
+                "id": "c66su9swxm",
+                "year": 1814,
+                "title": "The Dream of the Fisherman's Wife",
+                "artist": "Katsushika Hokusai",
+                "position": 3
+            },
+            {
+                "id": "ygpwfg75ft",
+                "year": 1504,
+                "title": "David",
+                "artist": "Michelangelo",
+                "position": 4
+            },
+            {
+                "id": "2bc8t2c4jh",
+                "year": 1910,
+                "title": "Seated Male Nude",
+                "artist": "Egon Schiele",
+                "position": 5
+            },
+            {
+                "id": "272qrhex7e",
+                "year": 1538,
+                "title": "Venus of Urbino",
+                "artist": "Titian",
+                "position": 6
+            },
+            {
+                "id": "fxukza8mf6",
+                "year": 1995,
+                "title": "Benefits Supervisor Sleeping",
+                "artist": "Lucian Freud",
+                "position": 7
+            },
+            {
+                "id": "nwfsmheedb",
+                "year": 1886,
+                "title": "The Tub",
+                "artist": "Edgar Degas",
+                "position": 8
+            }
+        ],
+        "story": "nudes"
     }
 ]
