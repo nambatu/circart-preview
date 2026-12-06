@@ -2194,5 +2194,88 @@
             }
         ],
         "story": "nudes"
+    },
+    {
+        "date": "2026-12-05",
+        "cards": [
+            {
+                "id": "srvtypj2uq",
+                "year": 1927,
+                "title": "Portrait of the Journalist Sylvia von Harden",
+                "artist": "Otto Dix",
+                "position": 0
+            },
+            {
+                "id": "t4apnjmvss",
+                "year": 1899,
+                "title": "Nuda Veritas",
+                "artist": "Gustav Klimt",
+                "position": 1
+            },
+            {
+                "id": "uvmtxxutgk",
+                "year": 1781,
+                "title": "The Nightmare",
+                "artist": "Henry Fuseli",
+                "position": 2
+            },
+            {
+                "id": "af2xq6czx7",
+                "year": 1599,
+                "title": "Judith Beheading Holofernes",
+                "artist": "Caravaggio",
+                "position": 3
+            },
+            {
+                "id": "ccwaepc5bv",
+                "year": 2024,
+                "title": "Untitled (Collage)",
+                "artist": "Marina Caspe",
+                "position": 4
+            },
+            {
+                "id": "nhfbmgg4fk",
+                "year": 1755,
+                "title": "The Bucintoro Returning to the Molo",
+                "artist": "Canaletto",
+                "position": 5
+            },
+            {
+                "id": "jwkhx4xhbj",
+                "year": 2018,
+                "title": "Love Is in the Bin",
+                "artist": "Banksy",
+                "position": 6
+            },
+            {
+                "id": "2anet3nwtg",
+                "year": 1915,
+                "title": "The Birthday",
+                "artist": "Marc Chagall",
+                "position": 7
+            },
+            {
+                "id": "ym3rehvswa",
+                "year": 1923,
+                "title": "Composition VIII",
+                "artist": "Wassily Kandinsky",
+                "position": 8
+            },
+            {
+                "id": "7f9mh4bvz4",
+                "year": 1656,
+                "title": "Las Meninas",
+                "artist": "Diego Velázquez",
+                "position": 9
+            },
+            {
+                "id": "428zyfpvkh",
+                "year": 1963,
+                "title": "Whaam!",
+                "artist": "Roy Lichtenstein",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
