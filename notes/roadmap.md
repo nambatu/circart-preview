@@ -71,6 +71,7 @@ Web app first (circart.langschwerts.de, installable), app stores in January (Goo
 D18. [ ] **Story daily for Thu 10 Dec: "Who counts as all?"** (Human Rights Day; Admin approved 1 Dec; `src/dailies/drafts/draft-2026-12-01-equal-rights.md`) — build in the **Mon 7 run** (Sat 5 builds D20).
 D20. [x] **Story daily for Tue 8 Dec: "Camille Claudel's life in seven sculptures"** (her birthday; Admin approved 5 Dec as drafted; `src/dailies/drafts/draft-2026-12-04-claudel.md`) — build in the **Sat 5 run**, before D18. Hard day on purpose: Admin will see how it plays before deciding on more like it.
 D19. [ ] **Story daily for Sun 13 Dec: "Light in the dark"** (St Lucy; Admin approved 3 Dec; `src/dailies/drafts/draft-2026-12-02-lucia.md`) — build in the Thu 10 or Fri 11 run, after D18. Hopper's Automat needs a web photo.
+D21. [ ] **Story daily for Wed 16 Dec: "Kandinsky: from blue riders to floating circles"** (his birthday; Admin approved 6 Dec; `src/dailies/drafts/draft-2026-12-06-kandinsky.md`) — build in the **Sat 12 or Mon 14 run**, after D19. Couple Riding counts as 1907 (`date_note` 1906–07, Lenbachhaus). Sky Blue, Moscow I and Dominant Curve still need photos.
 D10b. [ ] **Later, if Admin wants it: cards dealt in small groups / cards sharing a spot on the timeline** (Admin, 22 Nov, idea from the story review) — a game change, size it first.
 61. [x] **Name and logo before the launch** (Admin, 24 Nov): decided 26 Nov to keep the name CIRCArt and the current logo. Two sketch rounds (`notes/logo-script-sketches*.png`) were looked at and none was taken.
 60. [x] **Fix the e2e weekly-painting step** (gone 30 Nov: the feature was removed in task 68, and its e2e steps with it.)
@@ -380,3 +381,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-05 · live with Admin · Claudel draft approved for Tue 8 Dec → D20 (Sat 5 run); D18 moves to the Mon 7 run
 - 2026-12-05 (18:00) · story-daily run · D20 Claudel built and live for Tue 8 Dec (7 cards, checks passed, photos checked) · no new draft tonight (budget: one build per run) · next: Mon 7 run builds D18 (Thu 10)
 - 2026-12-06 · story-daily run · nothing to build (Mon 7 free, Tue 8 Claudel live; D18 due in the Mon 7 run) · new draft "Kandinsky: from blue riders to floating circles" for Wed 16 Dec (his birthday), waiting for Admin
+- 2026-12-06 · live with Admin · Kandinsky draft approved for Wed 16 Dec → D21 (Sat 12 or Mon 14 run)
