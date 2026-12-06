@@ -379,3 +379,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-04 · story-daily run · nothing to build (Sat 5 free, Sun 6 live; D18 due in the Sat 5/Mon 7 run) · new draft "Camille Claudel's life in seven sculptures" for Tue 8 Dec, waiting for Admin
 - 2026-12-05 · live with Admin · Claudel draft approved for Tue 8 Dec → D20 (Sat 5 run); D18 moves to the Mon 7 run
 - 2026-12-05 (18:00) · story-daily run · D20 Claudel built and live for Tue 8 Dec (7 cards, checks passed, photos checked) · no new draft tonight (budget: one build per run) · next: Mon 7 run builds D18 (Thu 10)
+- 2026-12-06 · story-daily run · nothing to build (Mon 7 free, Tue 8 Claudel live; D18 due in the Mon 7 run) · new draft "Kandinsky: from blue riders to floating circles" for Wed 16 Dec (his birthday), waiting for Admin
