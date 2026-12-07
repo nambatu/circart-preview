@@ -2277,5 +2277,60 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-06",
+        "cards": [
+            {
+                "id": "k2rh6fk86e",
+                "year": 1668,
+                "title": "The Feast of Saint Nicholas",
+                "artist": "Jan Steen",
+                "position": 0
+            },
+            {
+                "id": "8qf4wckg3z",
+                "year": 1863,
+                "title": "Santa Claus in Camp",
+                "artist": "Thomas Nast",
+                "position": 1
+            },
+            {
+                "id": "7cztf73hga",
+                "year": 1425,
+                "title": "Saint Nicholas and the Three Poor Girls",
+                "artist": "Gentile da Fabriano",
+                "position": 2
+            },
+            {
+                "id": "z93svnd62d",
+                "year": 1931,
+                "title": "My Hat's Off to the Pause That Refreshes (the first Coca-Cola Santa)",
+                "artist": "Haddon Sundblom",
+                "position": 3
+            },
+            {
+                "id": "72ztfsntxn",
+                "year": 1529,
+                "title": "Saint Nicholas in Glory",
+                "artist": "Lorenzo Lotto",
+                "position": 4
+            },
+            {
+                "id": "eudw6ec8c2",
+                "year": 1888,
+                "title": "Saint Nicholas of Myra Saves Three Innocents from Death",
+                "artist": "Ilya Repin",
+                "position": 5
+            },
+            {
+                "id": "bxkk3x32by",
+                "year": 1847,
+                "title": "Herr Winter",
+                "artist": "Moritz von Schwind",
+                "position": 6
+            }
+        ],
+        "story": "nicholas"
     }
 ]
