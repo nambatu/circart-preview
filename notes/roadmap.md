@@ -384,3 +384,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-06 · story-daily run · nothing to build (Mon 7 free, Tue 8 Claudel live; D18 due in the Mon 7 run) · new draft "Kandinsky: from blue riders to floating circles" for Wed 16 Dec (his birthday), waiting for Admin
 - 2026-12-06 · live with Admin · Kandinsky draft approved for Wed 16 Dec → D21 (Sat 12 or Mon 14 run)
 - 2026-12-07 (17:53) · story-daily run · D18 "Who counts as all?" built and live for Thu 10 Dec (7 cards, checks passed, photos checked) · no new draft tonight (budget: one build per run) · next: Thu 10 or Fri 11 run builds D19 (Sun 13)
+- 2026-12-08 · story-daily run · nothing to build (Wed 9 free, Thu 10 equal-rights live; D19 due in the Thu 10/Fri 11 run) · new draft "White as snow?" (winter pictures) for Mon 21 Dec, waiting for Admin
