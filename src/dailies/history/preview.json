@@ -2332,5 +2332,88 @@
             }
         ],
         "story": "nicholas"
+    },
+    {
+        "date": "2026-12-07",
+        "cards": [
+            {
+                "id": "6yp2bw8eee",
+                "year": 1940,
+                "title": "Self-Portrait with Thorn Necklace and Hummingbird",
+                "artist": "Frida Kahlo",
+                "position": 0
+            },
+            {
+                "id": "9mdbnvqxnh",
+                "year": 2010,
+                "title": "You're Right and You Know It (And So Should Everyone Else)",
+                "artist": "Barbara Kruger",
+                "position": 1
+            },
+            {
+                "id": "scu4ec2ptr",
+                "year": 1964,
+                "title": "Pope Leo X (after Raphael)",
+                "artist": "Fernando Botero",
+                "position": 2
+            },
+            {
+                "id": "fhusguevcs",
+                "year": 1953,
+                "title": "No. 61 (Rust and Blue)",
+                "artist": "Mark Rothko",
+                "position": 3
+            },
+            {
+                "id": "6ua3w7b9ry",
+                "year": 1545,
+                "title": "Venus, Cupid, Folly and Time",
+                "artist": "Bronzino",
+                "position": 4
+            },
+            {
+                "id": "bzujucrgsx",
+                "year": 1814,
+                "title": "La Grande Odalisque",
+                "artist": "Jean-Auguste-Dominique Ingres",
+                "position": 5
+            },
+            {
+                "id": "sdm7bsrjy6",
+                "year": 1962,
+                "title": "Marilyn Diptych",
+                "artist": "Andy Warhol",
+                "position": 6
+            },
+            {
+                "id": "8rkjg2zf4h",
+                "year": 2002,
+                "title": "Girl with Balloon",
+                "artist": "Banksy",
+                "position": 7
+            },
+            {
+                "id": "5t2zrhnc2m",
+                "year": 1818,
+                "title": "Wanderer above the Sea of Fog",
+                "artist": "Caspar David Friedrich",
+                "position": 8
+            },
+            {
+                "id": "pfbmvpdgd2",
+                "year": 1967,
+                "title": "A Bigger Splash",
+                "artist": "David Hockney",
+                "position": 9
+            },
+            {
+                "id": "njgjt6au5m",
+                "year": 1915,
+                "title": "Black Square",
+                "artist": "Kazimir Malevich",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
