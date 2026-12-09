@@ -387,3 +387,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-07 (17:53) · story-daily run · D18 "Who counts as all?" built and live for Thu 10 Dec (7 cards, checks passed, photos checked) · no new draft tonight (budget: one build per run) · next: Thu 10 or Fri 11 run builds D19 (Sun 13)
 - 2026-12-08 · story-daily run · nothing to build (Wed 9 free, Thu 10 equal-rights live; D19 due in the Thu 10/Fri 11 run) · new draft "White as snow?" (winter pictures) for Mon 21 Dec, waiting for Admin
 - 2026-12-09 · live with Admin · "White as snow?" approved for Mon 21 Dec → D22 (Tue 15 or Thu 17 run)
+- 2026-12-09 (17:57) · story-daily run · nothing to build (Thu 10 equal-rights live, Fri 11 free; D19 due in the Thu 10/Fri 11 run) · new draft "Who comes to the manger?" (nativities) for Thu 24 Dec, waiting for Admin
