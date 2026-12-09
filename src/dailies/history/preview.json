@@ -2415,5 +2415,60 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-08",
+        "cards": [
+            {
+                "id": "2wcpctgdgv",
+                "year": 1893,
+                "title": "The Waltz",
+                "artist": "Camille Claudel",
+                "position": 0
+            },
+            {
+                "id": "bqujzgyhb3",
+                "year": 1902,
+                "title": "The Mature Age",
+                "artist": "Camille Claudel",
+                "position": 1
+            },
+            {
+                "id": "j94kwux75f",
+                "year": 1888,
+                "title": "Sakuntala",
+                "artist": "Camille Claudel",
+                "position": 2
+            },
+            {
+                "id": "885bngrb2a",
+                "year": 1897,
+                "title": "The Gossips",
+                "artist": "Camille Claudel",
+                "position": 3
+            },
+            {
+                "id": "auga9pftac",
+                "year": 1882,
+                "title": "Old Helen",
+                "artist": "Camille Claudel",
+                "position": 4
+            },
+            {
+                "id": "x64e34cj37",
+                "year": 1905,
+                "title": "Vertumnus and Pomona",
+                "artist": "Camille Claudel",
+                "position": 5
+            },
+            {
+                "id": "7vwhqzj9ch",
+                "year": 1892,
+                "title": "Bust of Rodin",
+                "artist": "Camille Claudel",
+                "position": 6
+            }
+        ],
+        "story": "claudel"
     }
 ]
