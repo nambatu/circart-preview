@@ -2470,5 +2470,88 @@
             }
         ],
         "story": "claudel"
+    },
+    {
+        "date": "2026-12-09",
+        "cards": [
+            {
+                "id": "en5v4bzf8p",
+                "year": 1924,
+                "title": "Le Violon d'Ingres",
+                "artist": "Man Ray",
+                "position": 0
+            },
+            {
+                "id": "5jx37t2fgy",
+                "year": 1972,
+                "title": "Diving (Olympische Spiele München 1972)",
+                "artist": "David Hockney",
+                "position": 1
+            },
+            {
+                "id": "9hpbh2axx6",
+                "year": 1882,
+                "title": "A Bar at the Folies-Bergère",
+                "artist": "Édouard Manet",
+                "position": 2
+            },
+            {
+                "id": "theu3chqwk",
+                "year": 1438,
+                "title": "The Battle of San Romano",
+                "artist": "Paolo Uccello",
+                "position": 3
+            },
+            {
+                "id": "u45wge2ngc",
+                "year": 1892,
+                "title": "Tiger in a Tropical Storm",
+                "artist": "Henri Rousseau",
+                "position": 4
+            },
+            {
+                "id": "quav6rnnk4",
+                "year": 1857,
+                "title": "The Gleaners",
+                "artist": "Jean-François Millet",
+                "position": 5
+            },
+            {
+                "id": "s8pnye8kwy",
+                "year": 1886,
+                "title": "The Kiss",
+                "artist": "Auguste Rodin",
+                "position": 6
+            },
+            {
+                "id": "zupj35xk53",
+                "year": 1876,
+                "title": "L'Absinthe",
+                "artist": "Edgar Degas",
+                "position": 7
+            },
+            {
+                "id": "mhw7zzkreg",
+                "year": 2010,
+                "title": "The Artist Is Present",
+                "artist": "Marina Abramović",
+                "position": 8
+            },
+            {
+                "id": "6ybzwcaz9b",
+                "year": 1735,
+                "title": "A Rake's Progress VIII: The Madhouse",
+                "artist": "William Hogarth",
+                "position": 9
+            },
+            {
+                "id": "xy3zv6xkhx",
+                "year": 1978,
+                "title": "Untitled Film Still #21",
+                "artist": "Cindy Sherman",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
