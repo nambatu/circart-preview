@@ -2121,15 +2121,6 @@
   "page": "https://en.wikipedia.org/wiki/File:The_American_People_Series_20_Die,_1967,_Ringgold_at_MoMA.jpg"
  },
  {
-  "key": "w25fe3bmh5",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Joseph_Wright_of_Derby_-_Philosopher_giving_a_lecture_on_the_orrery_-_Google_Art_Project.jpg/1280px-Joseph_Wright_of_Derby_-_Philosopher_giving_a_lecture_on_the_orrery_-_Google_Art_Project.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Wright_of_Derby_-_Philosopher_giving_a_lecture_on_the_orrery_-_Google_Art_Project.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Wright_of_Derby_-_Philosopher_giving_a_lecture_on_the_orrery_-_Google_Art_Project.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_Philosopher_giving_a_lecture_on_the_orrery_-_Google_Art_Project.jpg"
- },
- {
   "key": "gkqg9x5rst",
   "urls": [
    "https://www.edwardhopper.net/assets/img/paintings/automat.jpg",
@@ -2182,5 +2173,14 @@
    "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1642-rembrandt-the-night-watch.jpg"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:La%20ronda%20de%20noche%2C%20por%20Rembrandt%20van%20Rijn.jpg"
+ },
+ {
+  "key": "w25fe3bmh5",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby%2C_The_Orrery.jpg"
  }
 ]
