@@ -2553,5 +2553,60 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-10",
+        "cards": [
+            {
+                "id": "8hbb82xwyc",
+                "year": 1942,
+                "title": "American Gothic, Washington, D.C.",
+                "artist": "Gordon Parks",
+                "position": 0
+            },
+            {
+                "id": "e936p97mzx",
+                "year": 2017,
+                "title": "Law of the Journey",
+                "artist": "Ai Weiwei",
+                "position": 1
+            },
+            {
+                "id": "y7mfrkkqgw",
+                "year": 1789,
+                "title": "Declaration of the Rights of Man and of the Citizen",
+                "artist": "Jean-Jacques-François Le Barbier",
+                "position": 2
+            },
+            {
+                "id": "dswvfr9nsd",
+                "year": 1964,
+                "title": "The Problem We All Live With",
+                "artist": "Norman Rockwell",
+                "position": 3
+            },
+            {
+                "id": "8bm7kb8c9n",
+                "year": 1909,
+                "title": "Votes for Women",
+                "artist": "Hilda Dallas",
+                "position": 4
+            },
+            {
+                "id": "c9k67xvbbh",
+                "year": 1988,
+                "title": "Untitled (I Am a Man)",
+                "artist": "Glenn Ligon",
+                "position": 5
+            },
+            {
+                "id": "xbz89ztnuy",
+                "year": 1967,
+                "title": "American People Series #20: Die",
+                "artist": "Faith Ringgold",
+                "position": 6
+            }
+        ],
+        "story": "equal-rights"
     }
 ]
