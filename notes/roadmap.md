@@ -392,3 +392,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-09 (17:57) · story-daily run · nothing to build (Thu 10 equal-rights live, Fri 11 free; D19 due in the Thu 10/Fri 11 run) · new draft "Who comes to the manger?" (nativities) for Thu 24 Dec, waiting for Admin
 - 2026-12-10 · Admin replied "va bene" to the story-daily report · "Who comes to the manger?" approved for Thu 24 Dec → D23 (Sat 19 or Tue 22 run)
 - 2026-12-10 · story-daily run · D19 "Light in the dark" built and live for Sun 13 Dec (8 photos checked on the contact sheet) · no new draft tonight (build run)
+- 2026-12-11 · story-daily run · nothing to build (Sat 12 free, Sun 13 Lucia live; D21 Kandinsky due in the Sat 12/Mon 14 run) · new draft "Every master was a pupil" (teachers and pupils) for Fri 18 Dec, waiting for Admin
