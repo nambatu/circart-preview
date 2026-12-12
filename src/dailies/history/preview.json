@@ -2608,5 +2608,88 @@
             }
         ],
         "story": "equal-rights"
+    },
+    {
+        "date": "2026-12-11",
+        "cards": [
+            {
+                "id": "4csg2edje8",
+                "year": 1800,
+                "title": "The Nude Maja",
+                "artist": "Francisco Goya",
+                "position": 0
+            },
+            {
+                "id": "y33j3qddxd",
+                "year": 1999,
+                "title": "My Bed",
+                "artist": "Tracey Emin",
+                "position": 1
+            },
+            {
+                "id": "uc9m3sdx2z",
+                "year": 1881,
+                "title": "Luncheon of the Boating Party",
+                "artist": "Pierre-Auguste Renoir",
+                "position": 2
+            },
+            {
+                "id": "358kcshwgs",
+                "year": 1650,
+                "title": "Portrait of Pope Innocent X",
+                "artist": "Diego Velázquez",
+                "position": 3
+            },
+            {
+                "id": "dn6bbz5592",
+                "year": 1460,
+                "title": "The Flagellation of Christ",
+                "artist": "Piero della Francesca",
+                "position": 4
+            },
+            {
+                "id": "9wkj2hb38d",
+                "year": 1511,
+                "title": "The School of Athens",
+                "artist": "Raphael",
+                "position": 5
+            },
+            {
+                "id": "b4aa257hjk",
+                "year": 1939,
+                "title": "The Two Fridas",
+                "artist": "Frida Kahlo",
+                "position": 6
+            },
+            {
+                "id": "njgjt6au5m",
+                "year": 1915,
+                "title": "Black Square",
+                "artist": "Kazimir Malevich",
+                "position": 7
+            },
+            {
+                "id": "m2x9ftqugj",
+                "year": 2010,
+                "title": "Sunflower Seeds",
+                "artist": "Ai Weiwei",
+                "position": 8
+            },
+            {
+                "id": "qq5p5jw4e6",
+                "year": 1953,
+                "title": "Relativity",
+                "artist": "M.C. Escher",
+                "position": 9
+            },
+            {
+                "id": "nyzu7ja3rx",
+                "year": 1989,
+                "title": "Do Women Have To Be Naked To Get Into the Met. Museum?",
+                "artist": "Guerrilla Girls",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
