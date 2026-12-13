@@ -394,3 +394,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-10 · story-daily run · D19 "Light in the dark" built and live for Sun 13 Dec (8 photos checked on the contact sheet) · no new draft tonight (build run)
 - 2026-12-11 · story-daily run · nothing to build (Sat 12 free, Sun 13 Lucia live; D21 Kandinsky due in the Sat 12/Mon 14 run) · new draft "Every master was a pupil" (teachers and pupils) for Fri 18 Dec, waiting for Admin
 - 2026-12-12 · story-daily run · D21 "Kandinsky: from blue riders to floating circles" built and live for Wed 16 Dec (8 cards, 0 errors, photos checked on the contact sheet) · no new draft tonight (build run)
+- 2026-12-13 · Admin: hints are fine on difficult days · Kandinsky (Wed 16) chapters got one gentle life hint each where missing; rule in WRITING.md
