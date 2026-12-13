@@ -2691,5 +2691,88 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-12",
+        "cards": [
+            {
+                "id": "vzqf4tt92j",
+                "year": 1600,
+                "title": "The Calling of Saint Matthew",
+                "artist": "Caravaggio",
+                "position": 0
+            },
+            {
+                "id": "3cu6msbkx9",
+                "year": 2014,
+                "title": "Untitled (Studio)",
+                "artist": "Kerry James Marshall",
+                "position": 1
+            },
+            {
+                "id": "6xap6n6j4e",
+                "year": 1948,
+                "title": "Drawing Hands",
+                "artist": "M.C. Escher",
+                "position": 2
+            },
+            {
+                "id": "gx8cehvfr2",
+                "year": 1888,
+                "title": "The Lady of Shalott",
+                "artist": "John William Waterhouse",
+                "position": 3
+            },
+            {
+                "id": "yqb28t9egh",
+                "year": 1635,
+                "title": "Agnus Dei",
+                "artist": "Francisco de Zurbarán",
+                "position": 4
+            },
+            {
+                "id": "9swk642d69",
+                "year": 1586,
+                "title": "The Burial of the Count of Orgaz",
+                "artist": "El Greco",
+                "position": 5
+            },
+            {
+                "id": "9ergdvf6gt",
+                "year": 1505,
+                "title": "The Tempest",
+                "artist": "Giorgione",
+                "position": 6
+            },
+            {
+                "id": "gccztcnvs3",
+                "year": 1948,
+                "title": "Number 5, 1948",
+                "artist": "Jackson Pollock",
+                "position": 7
+            },
+            {
+                "id": "zxbyc8cc3e",
+                "year": 1830,
+                "title": "Liberty Leading the People",
+                "artist": "Eugène Delacroix",
+                "position": 8
+            },
+            {
+                "id": "y7uw5sred4",
+                "year": 1953,
+                "title": "Study after Velázquez's Portrait of Pope Innocent X",
+                "artist": "Francis Bacon",
+                "position": 9
+            },
+            {
+                "id": "k6tt9v9yvp",
+                "year": 1930,
+                "title": "American Gothic",
+                "artist": "Grant Wood",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
