@@ -2774,5 +2774,67 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-13",
+        "cards": [
+            {
+                "id": "w25fe3bmh5",
+                "year": 1766,
+                "title": "A Philosopher Lecturing on the Orrery",
+                "artist": "Joseph Wright of Derby",
+                "position": 0
+            },
+            {
+                "id": "gkqg9x5rst",
+                "year": 1927,
+                "title": "Automat",
+                "artist": "Edward Hopper",
+                "position": 1
+            },
+            {
+                "id": "ks7nvmjc36",
+                "year": 1609,
+                "title": "The Flight into Egypt",
+                "artist": "Adam Elsheimer",
+                "position": 2
+            },
+            {
+                "id": "yd437s7xd5",
+                "year": 1875,
+                "title": "Nocturne in Black and Gold – The Falling Rocket",
+                "artist": "James McNeill Whistler",
+                "position": 3
+            },
+            {
+                "id": "vzqf4tt92j",
+                "year": 1600,
+                "title": "The Calling of Saint Matthew",
+                "artist": "Caravaggio",
+                "position": 4
+            },
+            {
+                "id": "6uq5ujcfm9",
+                "year": 1887,
+                "title": "Liverpool Quay by Moonlight",
+                "artist": "John Atkinson Grimshaw",
+                "position": 5
+            },
+            {
+                "id": "vu84tjf677",
+                "year": 1490,
+                "title": "The Nativity at Night",
+                "artist": "Geertgen tot Sint Jans",
+                "position": 6
+            },
+            {
+                "id": "kaxb6jvdbz",
+                "year": 1642,
+                "title": "The Night Watch",
+                "artist": "Rembrandt",
+                "position": 7
+            }
+        ],
+        "story": "lucia"
     }
 ]
