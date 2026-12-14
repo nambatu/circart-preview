@@ -4,7 +4,7 @@
 |---|---|
 | **Theme** | One more dance / Noch ein Tanz (idea 10 calendar days + idea 4 one subject through time: parties in art) |
 | **Red thread** | New Year's Eve: eight parties across the centuries, from fireworks over a river in Edo to a toast in a Danish garden, and the question of who gets to celebrate and how. |
-| **Suggested date** | **Thu 31 Dec** (New Year's Eve; Wed 30 and Fri 1 Jan stay normal days). Sat 26 Dec also works (Thu 24 is the manger story, Fri 25 normal). Eight different artists, years 1566–1943: a medium day. |
+| **Suggested date** | **Thu 31 Dec** (New Year's Eve; Wed 30 and Fri 1 Jan stay normal days). Sat 26 Dec also works (Thu 24 is the manger story, Fri 25 normal). Nine different artists, years 1566–1943: a medium day. |
 | **Works** | see below |
 | **Open questions** | see the end |
 
@@ -17,20 +17,21 @@
 | 3 | 1876 | Pierre-Auguste Renoir | Bal du moulin de la Galette (Musée d'Orsay) — **base-deck card** | yes (deck) |
 | 4 | 1636 | Nicolas Poussin | A Dance to the Music of Time (Wallace Collection), counts as 1636 (`date_note` about 1634–36) | not yet (Commons, at build) |
 | 5 | 1928 | Otto Dix | Metropolis triptych (Kunstmuseum Stuttgart), counts as 1928 (`date_note` 1927–28) | not yet (web photo, whole triptych, at build) |
-| 6 | 1717 | Antoine Watteau | The Embarkation for Cythera (Louvre) — **base-deck card** | yes (deck) |
-| 7 | 1888 | Peder Severin Krøyer | Hip, Hip, Hurrah! Artists' Party at Skagen (Gothenburg Museum of Art) | yes (Commons, Gothenburg Museum of Art file F 62) |
+| 6 | 1776 | Joseph Wright of Derby | The Annual Girandola at the Castel Sant'Angelo, Rome (Walker Art Gallery, Liverpool), counts as 1776 (`date_note` 1775–76) — **added 14 Dec (Admin)** | not yet (Commons / Art UK, at build) |
+| 7 | 1717 | Antoine Watteau | The Embarkation for Cythera (Louvre) — **base-deck card** | yes (deck) |
+| 8 | 1888 | Peder Severin Krøyer | Hip, Hip, Hurrah! Artists' Party at Skagen (Gothenburg Museum of Art) | yes (Commons, Gothenburg Museum of Art file F 62) |
 
-Order: 1858 → 1943 → 1566 → 1876 → 1636 → 1928 → 1717 → 1888 (up and down every step, no two rising in a row, no shared years, start card mid-range). Two deck cards, as Admin prefers.
+Order: 1858 → 1943 → 1566 → 1876 → 1636 → 1928 → 1776 → 1717 → 1888 (no two rising in a row, no shared years, start card mid-range). Two deck cards, as Admin prefers.
 
-**Years, two sources each:** Hiroshige 1858 (Brooklyn Museum, Art Institute of Chicago, Cleveland Museum of Art); Motley about 1943 (Art Institute of Chicago, Wikipedia; AIC says "1943", one auction site "c. 1943" → `date_note` if the AIC page says "about"); Bruegel 1566 (Detroit Institute of Arts, Wikipedia; signed and dated); Poussin about 1634–36 (Wallace Collection, Wikipedia; Artchive says about 1640 → `date_note` "according to the Wallace Collection"); Dix 1927–28 (Kunstmuseum Stuttgart, Wikipedia, German History in Documents); Krøyer 1888 (Gothenburg Museum of Art, Wikipedia; begun 1884 → `date_note`); Renoir and Watteau are deck cards. All to re-read on the museum pages at build.
+**Years, two sources each:** Hiroshige 1858 (Brooklyn Museum, Art Institute of Chicago, Cleveland Museum of Art); Motley about 1943 (Art Institute of Chicago, Wikipedia; AIC says "1943", one auction site "c. 1943" → `date_note` if the AIC page says "about"); Bruegel 1566 (Detroit Institute of Arts, Wikipedia; signed and dated); Poussin about 1634–36 (Wallace Collection, Wikipedia; Artchive says about 1640 → `date_note` "according to the Wallace Collection"); Dix 1927–28 (Kunstmuseum Stuttgart, Wikipedia, German History in Documents); Krøyer 1888 (Gothenburg Museum of Art, Wikipedia; begun 1884 → `date_note`); Wright 1775–76 (Art UK, Walker Art Gallery WAG 1428; Richard Stemp's blog) → 1776 with `date_note`, Walker page to read at build; Renoir and Watteau are deck cards. All to re-read on the museum pages at build.
 **Repeat check:** none of the eight has been in a story daily; the Renaissance pack's Bruegel is The Peasant Wedding (Vienna), a different picture.
 
 ## Intro
 **EN:** Tonight the old year ends, and people everywhere celebrate. Today's pictures are all parties, from a village wedding to a jazz club. Look at who is celebrating and how, and the clues will tell you when.
 **DE:** Heute Nacht endet das alte Jahr, und überall wird gefeiert. Die Bilder von heute zeigen lauter Feste, von der Dorfhochzeit bis zum Jazzclub. Schau, wer feiert und wie, dann verraten dir die Hinweise, wann.
 
-**Push EN:** One more dance before the year is over? Eight parties are waiting for you. 🎉
-**Push DE:** Noch ein Tanz, bevor das Jahr vorbei ist? Acht Feste warten auf dich. 🎉
+**Push EN:** One more dance before the year is over? Nine parties are waiting for you. 🎉
+**Push DE:** Noch ein Tanz, bevor das Jahr vorbei ist? Neun Feste warten auf dich. 🎉
 
 ## Chapters
 **0 · Hiroshige, Fireworks at Ryōgoku (start card)**
@@ -57,11 +58,15 @@ DE: Vier Tänzer halten sich im Kreis an den Händen, mit dem Blick nach außen.
 EN: This picture is built like a church altar, with three panels. In the middle a jazz band plays and couples dance in a glittering Berlin club. Now look at the sides: out on the street, women in furs walk past a war veteran on crutches. Otto Dix fought in the First World War himself, and he puts the party and its dark side next to each other.
 DE: Dieses Bild ist gebaut wie ein Altar in der Kirche, mit drei Tafeln. In der Mitte spielt eine Jazzband, und Paare tanzen in einem glitzernden Berliner Club. Schau jetzt auf die Seiten: Draußen auf der Straße gehen Frauen in Pelzen an einem Kriegsversehrten auf Krücken vorbei. Otto Dix hat selbst im Ersten Weltkrieg gekämpft, und er stellt das Fest und seine dunkle Seite direkt nebeneinander.
 
-**6 · Watteau, The Embarkation for Cythera (deck card)**
+**7 · Watteau, The Embarkation for Cythera (deck card)**
 EN: Read this picture like a little film, from right to left. Next to a statue of Venus hung with roses, one couple still sits close together. The next pair is getting up, and the woman glances back over her shoulder. Further down, the crowd heads for a golden boat while little cupids flutter over it. Cythera is the island of Venus, the goddess of love.
 DE: Lies dieses Bild wie einen kleinen Film, von rechts nach links. Neben einer Venusstatue mit Rosen sitzt ein Paar noch eng beieinander. Das nächste Paar steht gerade auf, und die Frau blickt über die Schulter zurück. Weiter unten zieht die Gesellschaft zu einem goldenen Boot, über dem kleine Amoretten flattern. Kythera ist die Insel der Venus, der Göttin der Liebe.
 
-**7 · Krøyer, Hip, Hip, Hurrah! (end card)**
+**6 · Wright of Derby, The Annual Girandola at the Castel Sant'Angelo (added 14 Dec)**
+EN: Find the round castle in the middle, wrapped in smoke, while rockets shoot up and burst over Rome. This is the Girandola, the Pope's own fireworks at the Castel Sant'Angelo, named after a spinning wheel of rockets. Rome lit it at Easter, on the eve of the feast of Saints Peter and Paul and whenever a new pope was elected. Joseph Wright watched it on his journey to Rome and painted it back home in England from sketches and memory. Now look at the skyline: he moved real buildings like St Peter's dome around to make the view even grander.
+DE: Such die runde Burg in der Mitte, eingehüllt in Rauch, während Raketen aufsteigen und über Rom zerplatzen. Das ist die Girandola, das päpstliche Feuerwerk an der Engelsburg, benannt nach einem sich drehenden Rad aus Raketen. Rom zündete es zu Ostern, am Vorabend des Festes Peter und Paul und immer dann, wenn ein neuer Papst gewählt war. Joseph Wright sah es auf seiner Reise nach Rom und malte es zu Hause in England nach Skizzen und aus dem Gedächtnis. Schau jetzt auf die Silhouette: Er hat echte Gebäude wie die Kuppel des Petersdoms verschoben, damit die Aussicht noch prächtiger wirkt.
+
+**8 · Krøyer, Hip, Hip, Hurrah! (end card)**
 EN: Glasses up! In a sunny garden in Skagen, at the very tip of Denmark, a table of artists rises for a toast. The garden belongs to the painters Michael and Anna Ancher, and their little daughter Helga sits at the table too. Krøyer started from a photograph of the party and worked on the picture for years. A Swedish collector in Gothenburg ordered it, which is why it hangs there today.
 DE: Gläser hoch! In einem sonnigen Garten in Skagen, ganz an der Nordspitze Dänemarks, stehen Künstler am Tisch zu einem Trinkspruch auf. Der Garten gehört den Malern Michael und Anna Ancher, und ihre kleine Tochter Helga sitzt mit am Tisch. Krøyer begann mit einem Foto des Festes und arbeitete jahrelang an dem Bild. Ein schwedischer Sammler in Göteborg hat es bestellt, darum hängt es heute dort.
 
@@ -70,7 +75,7 @@ DE: Gläser hoch! In einem sonnigen Garten in Skagen, ganz an der Nordspitze Dä
 **DE:** Die Musik verstummt, die Gläser sind leer, und die letzten Funken sind in den Fluss gefallen. Jedes dieser Feste ist längst vorbei, aber auf den Bildern hört das Tanzen nie auf.
 
 ## Read in year order (results screen)
-Bruegel's village wedding (1566) → Poussin's dance of time (1636) → Watteau's island of love (1717) → Hiroshige's fireworks (1858) → Renoir's Sunday dance (1876) → Krøyer's toast (1888) → Dix's Berlin club and the street outside (1928) → Motley's Bronzeville night (1943). From peasants and cardinals to the city and the jazz age; the outro closes the night.
+Bruegel's village wedding (1566) → Poussin's dance of time (1636) → Watteau's island of love (1717) → Wright's papal fireworks over Rome (1776) → Hiroshige's fireworks (1858) → Renoir's Sunday dance (1876) → Krøyer's toast (1888) → Dix's Berlin club and the street outside (1928) → Motley's Bronzeville night (1943). From peasants and cardinals to the city and the jazz age; the outro closes the night.
 
 ## To confirm at build (second source, else cut)
 - Bruegel: the over-painted trousers and their uncovering (DIA "Bruegel's Wedding Dance Revealed", Smithsonian 2019); "more than a hundred" figures (DIA count).
@@ -79,6 +84,7 @@ Bruegel's village wedding (1566) → Poussin's dance of time (1636) → Watteau'
 - Motley: red light and bartender as seen in the photo (contact sheet); Bronzeville (AIC).
 - Watteau: the right-to-left reading and the rose-hung Venus herm (Louvre, Wikipedia); check on the deck photo.
 - Dix: the war veteran on crutches and the women in furs on the side panels (Kunstmuseum Stuttgart, Wikipedia); the photo must show all three panels.
+- Wright: Easter / Saints Peter and Paul / new pope (the Met, Stemp), the spinning wheel of rockets, the rearranged skyline (Stemp; second source at build, e.g. the Walker or Wikipedia).
 - Hiroshige: the fireworks opening the river season (Brooklyn Museum, Edo Tokyo library page).
 
 ## Open questions
