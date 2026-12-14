@@ -1,95 +1,92 @@
-# Draft 2026-12-13 · "One more dance / Noch ein Tanz"
+# Draft 2026-12-13 (revised 14 Dec) · "Midnight / Mitternacht"
+
+**Admin, 14 Dec:** the Wedding Dance and the two deck cards don't fit New Year's Eve; the Girandola waits for a more fitting day (Easter or Saints Peter and Paul, see ideas.md); Dix stays for Thu 31 Dec, **only the middle panel**; rethink all the cards. → Every card below is now about New Year's Eve or the turn of the year itself: a New Year's feast, the eve, the midnight hour, champagne, a toast and time passing.
 
 | | |
 |---|---|
-| **Theme** | One more dance / Noch ein Tanz (idea 10 calendar days + idea 4 one subject through time: parties in art) |
-| **Red thread** | New Year's Eve: eight parties across the centuries, from fireworks over a river in Edo to a toast in a Danish garden, and the question of who gets to celebrate and how. |
-| **Suggested date** | **Thu 31 Dec** (New Year's Eve; Wed 30 and Fri 1 Jan stay normal days). Sat 26 Dec also works (Thu 24 is the manger story, Fri 25 normal). Nine different artists, years 1566–1943: a medium day. |
-| **Works** | see below |
+| **Theme** | Midnight / Mitternacht (idea 10 calendar days: New Year's Eve) |
+| **Red thread** | How people across six centuries say goodbye to the old year: a duke's New Year gifts, foxes on their way to a shrine, a punch bowl long after midnight, champagne, a toast, a Berlin club, and a city in fog. |
+| **Date** | **Thu 31 Dec** (Admin). Wed 30 Dec and Fri 1 Jan stay normal days. |
+| **Works** | see below; eight different artists, years about 1416–1990: a medium day |
 | **Open questions** | see the end |
 
 ## Works (game order)
 | Pos | Year | Artist | Title | Photo |
 |---|---|---|---|---|
-| 0 (start) | 1858 | Utagawa Hiroshige | Fireworks at Ryōgoku (One Hundred Famous Views of Edo, no. 98) | not yet (Commons / Brooklyn or Cleveland open access, at build) |
-| 1 | 1943 | Archibald J. Motley Jr. | Nightlife (Art Institute of Chicago) | not yet (AIC open access, at build) |
-| 2 | 1566 | Pieter Bruegel the Elder | The Wedding Dance (Detroit Institute of Arts) | yes (Commons `Pieter_Bruegel_de_Oude_-_De_bruiloft_dans_(Detroit).jpg`) |
-| 3 | 1876 | Pierre-Auguste Renoir | Bal du moulin de la Galette (Musée d'Orsay) — **base-deck card** | yes (deck) |
-| 4 | 1636 | Nicolas Poussin | A Dance to the Music of Time (Wallace Collection), counts as 1636 (`date_note` about 1634–36) | not yet (Commons, at build) |
-| 5 | 1928 | Otto Dix | Metropolis triptych (Kunstmuseum Stuttgart), counts as 1928 (`date_note` 1927–28) | not yet (web photo, whole triptych, at build) |
-| 6 | 1776 | Joseph Wright of Derby | The Annual Girandola at the Castel Sant'Angelo, Rome (Walker Art Gallery, Liverpool), counts as 1776 (`date_note` 1775–76) — **added 14 Dec (Admin)** | not yet (Commons / Art UK, at build) |
-| 7 | 1717 | Antoine Watteau | The Embarkation for Cythera (Louvre) — **base-deck card** | yes (deck) |
-| 8 | 1888 | Peder Severin Krøyer | Hip, Hip, Hurrah! Artists' Party at Skagen (Gothenburg Museum of Art) | yes (Commons, Gothenburg Museum of Art file F 62) |
+| 0 (start) | 1857 | Utagawa Hiroshige | New Year's Eve Foxfires at the Changing Tree, Ōji (One Hundred Famous Views of Edo, no. 118) | yes (Commons `Hiroshige,_New_Year's_Eve_foxfires_at_the_changing_tree,_Oji,_1857.jpg`) |
+| 1 | 1990 | Alex Katz | New Year's Eve (Denver Art Museum) | not yet (web photo, at build) |
+| 2 | 1416 | Limbourg brothers | Très Riches Heures du Duc de Berry: January (Musée Condé, Chantilly), counts as 1416 (`date_note` about 1412–16) | yes (Commons) |
+| 3 | 1899 | Alphonse Mucha | Moët & Chandon: Dry Imperial (poster) | not yet (Commons / Mucha Foundation, at build) |
+| 4 | 1733 | William Hogarth | A Midnight Modern Conversation (engraving) | not yet (Met open access, at build) |
+| 5 | 1928 | Otto Dix | Metropolis, **middle panel only** (Kunstmuseum Stuttgart), counts as 1928 (`date_note` 1927–28) | not yet (web photo of the middle panel, at build) |
+| 6 | 1636 | Nicolas Poussin | A Dance to the Music of Time (Wallace Collection), counts as 1636 (`date_note` about 1634–36) | not yet (Commons, at build) |
+| 7 | 1888 | Peder Severin Krøyer | Hip, Hip, Hurrah! Artists' Party at Skagen (Gothenburg Museum of Art) | yes (Commons, Gothenburg file F 62) |
 
-Order: 1858 → 1943 → 1566 → 1876 → 1636 → 1928 → 1776 → 1717 → 1888 (no two rising in a row, no shared years, start card mid-range). Two deck cards, as Admin prefers.
+Order: 1857 → 1990 → 1416 → 1899 → 1733 → 1928 → 1636 → 1888 (up and down every step, no shared years, start card mid-range). No deck cards.
+Out since the first version: Fireworks at Ryōgoku (a summer festival), Motley's Nightlife, Bruegel's Wedding Dance, Renoir's Moulin de la Galette, Watteau's Cythera, Wright's Girandola (saved for Easter or 29 June).
 
-**Years, two sources each:** Hiroshige 1858 (Brooklyn Museum, Art Institute of Chicago, Cleveland Museum of Art); Motley about 1943 (Art Institute of Chicago, Wikipedia; AIC says "1943", one auction site "c. 1943" → `date_note` if the AIC page says "about"); Bruegel 1566 (Detroit Institute of Arts, Wikipedia; signed and dated); Poussin about 1634–36 (Wallace Collection, Wikipedia; Artchive says about 1640 → `date_note` "according to the Wallace Collection"); Dix 1927–28 (Kunstmuseum Stuttgart, Wikipedia, German History in Documents); Krøyer 1888 (Gothenburg Museum of Art, Wikipedia; begun 1884 → `date_note`); Wright 1775–76 (Art UK, Walker Art Gallery WAG 1428; Richard Stemp's blog) → 1776 with `date_note`, Walker page to read at build; Renoir and Watteau are deck cards. All to re-read on the museum pages at build.
-**Repeat check:** none of the eight has been in a story daily; the Renaissance pack's Bruegel is The Peasant Wedding (Vienna), a different picture.
+**Years, two sources each:** Hiroshige 1857, 9th month (Brooklyn Museum, Minneapolis Institute of Art, Art Institute of Chicago); Katz 1990 (Denver Art Museum; second source at build); Limbourg about 1412–16 (Wikipedia, World History Encyclopedia; the base deck's February page uses 1416 too); Mucha 1899 (Mucha Foundation, Mucha store); Hogarth 1733 (the Met, London Museum shop record "1733"); Dix 1927–28 (Kunstmuseum Stuttgart, Wikipedia, German History in Documents); Poussin about 1634–36 (Wallace Collection, Wikipedia; Artchive says about 1640 → `date_note`); Krøyer 1888 (Gothenburg Museum of Art, Wikipedia; begun 1884 → `date_note`). All to re-read on the museum pages at build.
+**Repeat check:** none of the eight has been in a story daily or the deck. The snow story (Mon 21 Dec) uses the February page of the same Très Riches Heures; January is a different picture.
 
 ## Intro
-**EN:** Tonight the old year ends, and people everywhere celebrate. Today's pictures are all parties, from a village wedding to a jazz club. Look at who is celebrating and how, and the clues will tell you when.
-**DE:** Heute Nacht endet das alte Jahr, und überall wird gefeiert. Die Bilder von heute zeigen lauter Feste, von der Dorfhochzeit bis zum Jazzclub. Schau, wer feiert und wie, dann verraten dir die Hinweise, wann.
+**EN:** Tonight the old year ends. Today's pictures show how people have said goodbye to it, from a duke handing out New Year gifts to a city lost in fog. Look at who is celebrating and how, and the clues will tell you when.
+**DE:** Heute Nacht endet das alte Jahr. Die Bilder von heute zeigen, wie Menschen es verabschiedet haben, vom Herzog, der Neujahrsgeschenke verteilt, bis zur Stadt im Nebel. Schau, wer feiert und wie, dann verraten dir die Hinweise, wann.
 
-**Push EN:** One more dance before the year is over? Nine parties are waiting for you. 🎉
-**Push DE:** Noch ein Tanz, bevor das Jahr vorbei ist? Neun Feste warten auf dich. 🎉
+**Push EN:** The last night of the year: eight pictures, one midnight. 🥂
+**Push DE:** Die letzte Nacht des Jahres: acht Bilder, eine Mitternacht. 🥂
 
 ## Chapters
-**0 · Hiroshige, Fireworks at Ryōgoku (start card)**
-EN: Look up into the night sky over the river. A rocket has burst, and its sparks fall in thin trails toward the dark water. Below, boats crowd around Ryōgoku Bridge in Edo, the city we call Tokyo today. The fireworks here open the summer season on the Sumida River, when the whole city comes out to cool off on the water. Hiroshige shows it from high above, the way only a bird could see it.
-DE: Schau hinauf in den Nachthimmel über dem Fluss. Eine Rakete ist zerplatzt, und ihre Funken fallen in dünnen Bahnen aufs dunkle Wasser. Unten drängen sich Boote um die Ryōgoku-Brücke in Edo, der Stadt, die wir heute Tokio nennen. Das Feuerwerk eröffnet hier die Sommersaison am Sumida-Fluss, wenn die ganze Stadt aufs Wasser kommt, um sich abzukühlen. Hiroshige zeigt es von hoch oben, so wie nur ein Vogel es sehen könnte.
+**0 · Hiroshige, New Year's Eve Foxfires at the Changing Tree, Ōji (start card)**
+EN: Look for the little flames floating in the dark: each one hovers beside a fox. Legend says that on New Year's Eve foxes from all over the region gather under this great tree near Ōji, dress up and walk on to the Inari shrine. Farmers counted the fox fires to guess next year's harvest. Hiroshige makes the night deep blue and fills it with stars.
+DE: Such die kleinen Flammen, die im Dunkeln schweben: Jede gehört zu einem Fuchs. Der Legende nach versammeln sich an Silvester die Füchse der ganzen Gegend unter diesem großen Baum bei Ōji, machen sich fein und ziehen weiter zum Inari-Schrein. Die Bauern zählten die Fuchsfeuer, um die Ernte des neuen Jahres vorherzusagen. Hiroshige färbt die Nacht tiefblau und füllt sie mit Sternen.
 
-**1 · Motley, Nightlife**
-EN: Follow the dancers in the middle: they lean into the beat with their arms swinging. Behind them the bartender works under warm red light. This is a club in Bronzeville, the Black neighbourhood on Chicago's South Side, where jazz and blues fill the nights. Archibald Motley knew these places well and painted their energy so that the whole room seems to move.
-DE: Folge den Tänzern in der Mitte: Sie legen sich in den Takt, die Arme schwingen. Hinter ihnen arbeitet der Barkeeper in warmem rotem Licht. Das ist ein Club in Bronzeville, dem Schwarzen Viertel auf Chicagos South Side, wo Jazz und Blues die Nächte füllen. Archibald Motley kannte diese Orte gut und malte ihre Energie so, dass der ganze Raum zu tanzen scheint.
+**1 · Katz, New Year's Eve**
+EN: No fireworks here, no crowd. On New Year's Eve Alex Katz looks out over New York and sees a rosy fog swallowing the city. The buildings turn into flat silhouettes, and only the rows of lit windows are left. He wanted to hold on to that strange stillness and painted five or six versions in a few weeks, before the memory could fade.
+DE: Kein Feuerwerk, keine Menschenmenge. An Silvester schaut Alex Katz über New York und sieht, wie ein rosiger Nebel die Stadt verschluckt. Die Häuser werden zu flachen Umrissen, nur die Reihen erleuchteter Fenster bleiben. Er wollte diese seltsame Stille festhalten und malte in wenigen Wochen fünf oder sechs Fassungen, bevor die Erinnerung verblassen konnte.
 
-**2 · Bruegel, The Wedding Dance**
-EN: Try counting the dancers. More than a hundred villagers stamp and spin across the meadow, and on the right a bagpiper keeps them going. Bruegel paints ordinary country people at their own party, not saints or kings. Now look closer at the men in front: at some point a prudish hand painted over part of their trousers, and the museum only uncovered them again when the picture was cleaned.
-DE: Versuch mal, die Tänzer zu zählen. Über hundert Dorfleute stampfen und wirbeln über die Wiese, und rechts hält ein Dudelsackspieler sie in Schwung. Bruegel malt einfache Leute vom Land auf ihrem eigenen Fest, keine Heiligen und keine Könige. Schau jetzt genauer auf die Männer vorne: Irgendwann hat eine prüde Hand einen Teil ihrer Hosen übermalt, und erst bei einer Reinigung hat das Museum ihn wieder freigelegt.
+**2 · Limbourg brothers, January**
+EN: Find the man in blue with the big fur hat, sitting with his back to the fire. That's Jean, Duke of Berry, the man who ordered this book. It's the start of January and his court is visiting with New Year gifts. Above the guests someone calls out "Aproche, aproche", "come closer". Behind them a tapestry shows knights in battle, while at the table everyone just wants to eat.
+DE: Such den Mann in Blau mit der großen Pelzmütze, der mit dem Rücken zum Kamin sitzt. Das ist Johann, Herzog von Berry, der dieses Buch bestellt hat. Der Januar hat begonnen, und sein Hof kommt mit Neujahrsgeschenken. Über den Gästen ruft jemand „Aproche, aproche“, „Komm näher“. Hinter ihnen zeigt ein Wandteppich Ritter im Kampf, während am Tisch alle nur essen wollen.
 
-**3 · Renoir, Bal du moulin de la Galette (deck card)**
-EN: It's Sunday afternoon on Montmartre, and Paris has come up the hill to dance. The place takes its name from an old windmill and the galette, a flat little cake the owners served with the drinks. Look at the people: shop girls and working men in their best clothes, nobody posing, everyone chatting, drinking or turning to the music.
-DE: Es ist Sonntagnachmittag auf dem Montmartre, und Paris ist zum Tanzen den Hügel heraufgekommen. Der Ort hat seinen Namen von einer alten Windmühle und von der Galette, einem flachen kleinen Kuchen, den die Wirte zu den Getränken reichten. Schau dir die Leute an: Verkäuferinnen und Arbeiter in ihren besten Sachen, keiner posiert, alle plaudern, trinken oder drehen sich zur Musik.
+**3 · Mucha, Moët & Chandon: Dry Imperial**
+EN: Look at the woman with the flowing hair and the long, curving lines all around her. This is a champagne advert. Moët & Chandon asked Alphonse Mucha for a whole set of posters and menus, and he turned a wine label into a dreamy picture you'd hang on your wall. Paris loves this style so much that people tear his posters off the walls to take home.
+DE: Schau auf die Frau mit dem wallenden Haar und den langen, geschwungenen Linien um sie herum. Das ist Werbung für Champagner. Moët & Chandon bestellte bei Alphonse Mucha eine ganze Reihe Plakate und Menükarten, und er machte aus einem Weinetikett ein verträumtes Bild, das man sich an die Wand hängen möchte. Paris liebt diesen Stil so sehr, dass Leute seine Plakate von den Wänden reißen, um sie mitzunehmen.
 
-**4 · Poussin, A Dance to the Music of Time**
+**4 · Hogarth, A Midnight Modern Conversation**
+EN: Count the men around the punch bowl and then check the clock on the wall: the party has gone on far past midnight. One has fallen off his chair, one is being sick, one has set his own cuff alight with a candle. The verse underneath promises that Hogarth mocks the vices and spares the persons. The print sold so well that it was copied onto punch bowls and fans.
+DE: Zähl die Männer um die Punschschüssel und schau dann auf die Uhr an der Wand: Die Feier ist längst über Mitternacht hinaus. Einer ist vom Stuhl gefallen, einer muss sich übergeben, einer hat sich mit einer Kerze den eigenen Ärmel angezündet. Der Vers darunter verspricht, dass Hogarth die Laster verspottet und die Personen schont. Der Stich verkaufte sich so gut, dass man ihn auf Punschschüsseln und Fächer kopierte.
+
+**5 · Dix, Metropolis (middle panel)**
+EN: Listen with your eyes: a jazz band plays, the saxophone gleams, and a couple in the middle dance the Charleston. All around stand women in feathers and silk, the glitter of Berlin by night. This is only the middle of three panels, built like a church altar. On the side panels Dix shows the street outside, where war veterans beg. He had fought in the First World War himself.
+DE: Hör mit den Augen: Eine Jazzband spielt, das Saxofon glänzt, und in der Mitte tanzt ein Paar Charleston. Ringsum stehen Frauen in Federn und Seide, der Glanz des nächtlichen Berlin. Das ist nur die Mitte von drei Tafeln, gebaut wie ein Altar in der Kirche. Auf den Seitentafeln zeigt Dix die Straße draußen, wo Kriegsversehrte betteln. Er hatte selbst im Ersten Weltkrieg gekämpft.
+
+**6 · Poussin, A Dance to the Music of Time**
 EN: Four dancers hold hands in a ring, facing outwards. They are usually read as Poverty, Labour, Wealth and Pleasure, and the circle never stops: life turns from one to the next. Find who plays for them: old winged Father Time with his lyre. On the ground one child holds an hourglass and another blows a soap bubble that will burst in a moment. The idea came from the man who ordered the picture, Cardinal Giulio Rospigliosi, who later became Pope Clement IX.
 DE: Vier Tänzer halten sich im Kreis an den Händen, mit dem Blick nach außen. Meist deutet man sie als Armut, Arbeit, Reichtum und Vergnügen, und der Kreis hört nie auf: Das Leben dreht sich vom einen zum nächsten. Schau, wer für sie spielt: der alte geflügelte Vater Zeit mit seiner Leier. Am Boden hält ein Kind eine Sanduhr, ein anderes bläst eine Seifenblase, die gleich platzt. Die Idee stammt vom Auftraggeber, Kardinal Giulio Rospigliosi, der später Papst Clemens IX. wurde.
 
-**5 · Dix, Metropolis**
-EN: This picture is built like a church altar, with three panels. In the middle a jazz band plays and couples dance in a glittering Berlin club. Now look at the sides: out on the street, women in furs walk past a war veteran on crutches. Otto Dix fought in the First World War himself, and he puts the party and its dark side next to each other.
-DE: Dieses Bild ist gebaut wie ein Altar in der Kirche, mit drei Tafeln. In der Mitte spielt eine Jazzband, und Paare tanzen in einem glitzernden Berliner Club. Schau jetzt auf die Seiten: Draußen auf der Straße gehen Frauen in Pelzen an einem Kriegsversehrten auf Krücken vorbei. Otto Dix hat selbst im Ersten Weltkrieg gekämpft, und er stellt das Fest und seine dunkle Seite direkt nebeneinander.
-
-**7 · Watteau, The Embarkation for Cythera (deck card)**
-EN: Read this picture like a little film, from right to left. Next to a statue of Venus hung with roses, one couple still sits close together. The next pair is getting up, and the woman glances back over her shoulder. Further down, the crowd heads for a golden boat while little cupids flutter over it. Cythera is the island of Venus, the goddess of love.
-DE: Lies dieses Bild wie einen kleinen Film, von rechts nach links. Neben einer Venusstatue mit Rosen sitzt ein Paar noch eng beieinander. Das nächste Paar steht gerade auf, und die Frau blickt über die Schulter zurück. Weiter unten zieht die Gesellschaft zu einem goldenen Boot, über dem kleine Amoretten flattern. Kythera ist die Insel der Venus, der Göttin der Liebe.
-
-**6 · Wright of Derby, The Annual Girandola at the Castel Sant'Angelo (added 14 Dec)**
-EN: Find the round castle in the middle, wrapped in smoke, while rockets shoot up and burst over Rome. This is the Girandola, the Pope's own fireworks at the Castel Sant'Angelo, named after a spinning wheel of rockets. Rome lit it at Easter, on the eve of the feast of Saints Peter and Paul and whenever a new pope was elected. Joseph Wright watched it on his journey to Rome and painted it back home in England from sketches and memory. Now look at the skyline: he moved real buildings like St Peter's dome around to make the view even grander.
-DE: Such die runde Burg in der Mitte, eingehüllt in Rauch, während Raketen aufsteigen und über Rom zerplatzen. Das ist die Girandola, das päpstliche Feuerwerk an der Engelsburg, benannt nach einem sich drehenden Rad aus Raketen. Rom zündete es zu Ostern, am Vorabend des Festes Peter und Paul und immer dann, wenn ein neuer Papst gewählt war. Joseph Wright sah es auf seiner Reise nach Rom und malte es zu Hause in England nach Skizzen und aus dem Gedächtnis. Schau jetzt auf die Silhouette: Er hat echte Gebäude wie die Kuppel des Petersdoms verschoben, damit die Aussicht noch prächtiger wirkt.
-
-**8 · Krøyer, Hip, Hip, Hurrah! (end card)**
+**7 · Krøyer, Hip, Hip, Hurrah! (end card)**
 EN: Glasses up! In a sunny garden in Skagen, at the very tip of Denmark, a table of artists rises for a toast. The garden belongs to the painters Michael and Anna Ancher, and their little daughter Helga sits at the table too. Krøyer started from a photograph of the party and worked on the picture for years. A Swedish collector in Gothenburg ordered it, which is why it hangs there today.
 DE: Gläser hoch! In einem sonnigen Garten in Skagen, ganz an der Nordspitze Dänemarks, stehen Künstler am Tisch zu einem Trinkspruch auf. Der Garten gehört den Malern Michael und Anna Ancher, und ihre kleine Tochter Helga sitzt mit am Tisch. Krøyer begann mit einem Foto des Festes und arbeitete jahrelang an dem Bild. Ein schwedischer Sammler in Göteborg hat es bestellt, darum hängt es heute dort.
 
 ## Outro
-**EN:** The music stops, the glasses are empty and the last sparks have fallen into the river. Every one of these parties ended long ago, but in the pictures the dancing never does.
-**DE:** Die Musik verstummt, die Gläser sind leer, und die letzten Funken sind in den Fluss gefallen. Jedes dieser Feste ist längst vorbei, aber auf den Bildern hört das Tanzen nie auf.
+**EN:** The foxes have reached their shrine, the punch bowl is empty and the fog lies over the city. Every one of these nights ended long ago, but the turn of the year comes back every time, and so do the glasses.
+**DE:** Die Füchse sind am Schrein angekommen, die Punschschüssel ist leer, und der Nebel liegt über der Stadt. Jede dieser Nächte ist längst vorbei, aber der Jahreswechsel kommt jedes Mal wieder, und mit ihm die Gläser.
 
 ## Read in year order (results screen)
-Bruegel's village wedding (1566) → Poussin's dance of time (1636) → Watteau's island of love (1717) → Wright's papal fireworks over Rome (1776) → Hiroshige's fireworks (1858) → Renoir's Sunday dance (1876) → Krøyer's toast (1888) → Dix's Berlin club and the street outside (1928) → Motley's Bronzeville night (1943). From peasants and cardinals to the city and the jazz age; the outro closes the night.
+The duke's New Year gifts (1416) → Poussin's dance of time (1636) → Hogarth's punch bowl after midnight (1733) → Hiroshige's foxes on New Year's Eve (1857) → Krøyer's toast (1888) → Mucha's champagne (1899) → Dix's Berlin club (1928) → Katz's silent New York (1990). From a court feast to a city alone in the fog.
 
 ## To confirm at build (second source, else cut)
-- Bruegel: the over-painted trousers and their uncovering (DIA "Bruegel's Wedding Dance Revealed", Smithsonian 2019); "more than a hundred" figures (DIA count).
-- Poussin: Rospigliosi devised the subject (Wallace Collection, Wikipedia); the four figures' reading (Bellori via Wikipedia).
-- Krøyer: Helga Ancher at the table, the photograph as the starting point, Pontus Fürstenberg's commission (Gothenburg Museum of Art, Wikipedia).
-- Motley: red light and bartender as seen in the photo (contact sheet); Bronzeville (AIC).
-- Watteau: the right-to-left reading and the rose-hung Venus herm (Louvre, Wikipedia); check on the deck photo.
-- Dix: the war veteran on crutches and the women in furs on the side panels (Kunstmuseum Stuttgart, Wikipedia); the photo must show all three panels.
-- Wright: Easter / Saints Peter and Paul / new pope (the Met, Stemp), the spinning wheel of rockets, the rearranged skyline (Stemp; second source at build, e.g. the Walker or Wikipedia).
-- Hiroshige: the fireworks opening the river season (Brooklyn Museum, Edo Tokyo library page).
+- Hiroshige: the fox legend and the harvest counting (Brooklyn Museum, Penn Japanese prints site); stars and blue night on the photo.
+- Katz: rosy fog, lit windows, five or six versions (Denver Art Museum; a second source); web photo.
+- Limbourg: New Year gifts, the duke's place, "Aproche, aproche", the battle tapestry (Wikipedia, World History Encyclopedia, Getty caption "the month of giving New Year's gifts").
+- Mucha: the Moët commission of posters and menus, posters torn down by collectors (Mucha Foundation; cut if only one source); check which Moët poster has the best photo (Dry Imperial or White Star) and describe what it shows.
+- Hogarth: the clock's hour, the sick man and the burning cuff, the "no one in particular" verse, copies on punch bowls and fans (the Met, Yale, Wikipedia); check all on the photo.
+- Dix: jazz band, saxophone, Charleston couple, the side panels (Kunstmuseum Stuttgart, Wikipedia); the photo must show the middle panel only.
+- Poussin: Rospigliosi devised the subject, the four figures' reading (Wallace Collection, Wikipedia).
+- Krøyer: Helga Ancher at the table, the photograph, the Gothenburg collector (Gothenburg Museum of Art, Wikipedia).
 
 ## Open questions
-1. **Date:** Thu 31 Dec (New Year's Eve) as suggested, or Sat 26 Dec?
-2. **Dix:** the card is the whole triptych (three panels in one photo). OK, or only the centre panel (then the street chapter goes)?
-3. Two deck cards (Renoir, Watteau): fine?
+1. Krøyer stays from the first version (a summer lunch, but the toast fits the night). Keep, or swap for another fireworks or midnight picture?
+2. Katz is a living artist with no free photo, so it needs a web photo (that's fine under your standing rule, just so you know).
 
 Reply: approve / change … / drop

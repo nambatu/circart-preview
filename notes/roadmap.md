@@ -396,3 +396,4 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-12 · story-daily run · D21 "Kandinsky: from blue riders to floating circles" built and live for Wed 16 Dec (8 cards, 0 errors, photos checked on the contact sheet) · no new draft tonight (build run)
 - 2026-12-13 · Admin: hints are fine on difficult days · Kandinsky (Wed 16) chapters got one gentle life hint each where missing; rule in WRITING.md
 - 2026-12-13 · story-daily run · nothing to build (Mon 14 + Tue 15 free, Wed 16 Kandinsky live; D22 due in the Tue 15/Thu 17 run) · new draft "One more dance" (parties in art) for Thu 31 Dec (New Year's Eve), waiting for Admin
+- 2026-12-14 · Admin replied to the story-daily report · New Year's Eve draft reworked as "Midnight" (Dix middle panel stays, Thu 31 Dec; no deck cards; Girandola saved in ideas.md for Easter / 29 June), waiting for Admin
