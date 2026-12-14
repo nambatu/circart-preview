@@ -65,8 +65,8 @@ EN: Four dancers hold hands in a ring, facing outwards. They are usually read as
 DE: Vier Tänzer halten sich im Kreis an den Händen, mit dem Blick nach außen. Meist deutet man sie als Armut, Arbeit, Reichtum und Vergnügen, und der Kreis hört nie auf: Das Leben dreht sich vom einen zum nächsten. Schau, wer für sie spielt: der alte geflügelte Vater Zeit mit seiner Leier. Am Boden hält ein Kind eine Sanduhr, ein anderes bläst eine Seifenblase, die gleich platzt. Die Idee stammt vom Auftraggeber, Kardinal Giulio Rospigliosi, der später Papst Clemens IX. wurde.
 
 **7 · Krøyer, Hip, Hip, Hurrah! (end card)**
-EN: Glasses up! In a sunny garden in Skagen, at the very tip of Denmark, a table of artists rises for a toast. The garden belongs to the painters Michael and Anna Ancher, and their little daughter Helga sits at the table too. Krøyer started from a photograph of the party and worked on the picture for years. A Swedish collector in Gothenburg ordered it, which is why it hangs there today.
-DE: Gläser hoch! In einem sonnigen Garten in Skagen, ganz an der Nordspitze Dänemarks, stehen Künstler am Tisch zu einem Trinkspruch auf. Der Garten gehört den Malern Michael und Anna Ancher, und ihre kleine Tochter Helga sitzt mit am Tisch. Krøyer begann mit einem Foto des Festes und arbeitete jahrelang an dem Bild. Ein schwedischer Sammler in Göteborg hat es bestellt, darum hängt es heute dort.
+EN: Glasses up! In a sunny garden in Skagen, at the very tip of Denmark, a table of artists rises for a toast. The garden belongs to the painters Michael and Anna Ancher, and their little daughter Helga sits at the table too. Krøyer took his idea from photos that a German painter, Fritz Stoltenberg, took at the party, and worked on the picture for four years. A Swedish collector bought it before it was even finished and gave it to the museum in Gothenburg.
+DE: Gläser hoch! In einem sonnigen Garten in Skagen, ganz an der Nordspitze Dänemarks, stehen Künstler am Tisch zu einem Trinkspruch auf. Der Garten gehört den Malern Michael und Anna Ancher, und ihre kleine Tochter Helga sitzt mit am Tisch. Krøyer hatte die Idee von Fotos, die der deutsche Maler Fritz Stoltenberg auf dem Fest machte, und arbeitete vier Jahre an dem Bild. Ein schwedischer Sammler kaufte es, bevor es überhaupt fertig war, und schenkte es dem Museum in Göteborg.
 
 ## Outro
 **EN:** The foxes have reached their shrine, the punch bowl is empty and the fog lies over the city. Every one of these nights ended long ago, but the turn of the year comes back every time, and so do the glasses.
@@ -83,7 +83,7 @@ The duke's New Year gifts (1416) → Poussin's dance of time (1636) → Hogarth'
 - Hogarth: the clock's hour, the sick man and the burning cuff, the "no one in particular" verse, copies on punch bowls and fans (the Met, Yale, Wikipedia); check all on the photo.
 - Dix: jazz band, saxophone, Charleston couple, the side panels (Kunstmuseum Stuttgart, Wikipedia); the photo must show the middle panel only.
 - Poussin: Rospigliosi devised the subject, the four figures' reading (Wallace Collection, Wikipedia).
-- Krøyer: Helga Ancher at the table, the photograph, the Gothenburg collector (Gothenburg Museum of Art, Wikipedia).
+- Krøyer: Helga Ancher at the table, Stoltenberg's photos, four years' work, Fürstenberg bought it unfinished and donated it (Wikipedia, checked 14 Dec; second source at build: Gothenburg Museum of Art). Fixed 14 Dec: the first version said the collector "ordered" it, Wikipedia says he bought it.
 
 ## Open questions
 1. Krøyer stays from the first version (a summer lunch, but the toast fits the night). Keep, or swap for another fireworks or midnight picture?

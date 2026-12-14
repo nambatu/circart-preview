@@ -76,6 +76,7 @@ Pick from the idea bank below or in ideas.md (or a better idea). Save the full d
 - Budget: Admin is on Claude Pro and this run shares that limit. Keep each run to one story built or one draft written, plus the report.
 - What went live (date, title, number of cards) and that the checks passed — or what is missing.
 - Tonight's draft (the table above) and the line **"Reply: approve / change … / drop"**.
+- **Links must work (Admin, 14 Dec, standing rule).** Several links in a report led to 404s. Only list a link you opened yourself in this run with WebFetch and that showed the right work. Copy the URL exactly as it appears in the search result or page, never rebuilt from memory, and fix odd spellings from search results (`Www.Wikipedia.org`, `wikipedia.com` → `en.wikipedia.org`). If WebFetch says "stored copy", the page may have moved since: prefer Wikipedia, Wikimedia Commons and the museum's own collection page, and mark any link you couldn't confirm live as "(not checked)". Fewer correct links beat many broken ones.
 - Anything Admin must decide. Update ideas.md ("Drafts reviewed so far") with Admin's answers.
 
 ## Idea bank (Admin liked these; pick from here, add new ones to `src/dailies/ideas.md`)
