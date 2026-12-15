@@ -607,7 +607,7 @@
             {
                 "id": "tn7t6tjpp2",
                 "year": 1891,
-                "title": "Moulin Rouge – La Goulue",
+                "title": "Moulin Rouge: La Goulue",
                 "artist": "Henri de Toulouse-Lautrec",
                 "position": 9
             },
@@ -1400,7 +1400,7 @@
             {
                 "id": "tn7t6tjpp2",
                 "year": 1891,
-                "title": "Moulin Rouge – La Goulue",
+                "title": "Moulin Rouge: La Goulue",
                 "artist": "Henri de Toulouse-Lautrec",
                 "position": 0
             },
@@ -2836,5 +2836,88 @@
             }
         ],
         "story": "lucia"
+    },
+    {
+        "date": "2026-12-14",
+        "cards": [
+            {
+                "id": "vdswc6skcc",
+                "year": 1717,
+                "title": "The Embarkation for Cythera",
+                "artist": "Antoine Watteau",
+                "position": 0
+            },
+            {
+                "id": "s5k69s3cz7",
+                "year": 1514,
+                "title": "Melencolia I",
+                "artist": "Albrecht Dürer",
+                "position": 1
+            },
+            {
+                "id": "qhv488nc9u",
+                "year": 1877,
+                "title": "Paris Street, Rainy Day",
+                "artist": "Gustave Caillebotte",
+                "position": 2
+            },
+            {
+                "id": "yw7ze9jkbd",
+                "year": 1972,
+                "title": "Portrait of an Artist (Pool with Two Figures)",
+                "artist": "David Hockney",
+                "position": 3
+            },
+            {
+                "id": "cvwsh6n9sm",
+                "year": 1962,
+                "title": "Campbell's Soup Cans",
+                "artist": "Andy Warhol",
+                "position": 4
+            },
+            {
+                "id": "uufmujh2hx",
+                "year": 1956,
+                "title": "Just what is it that makes today's homes so different, so appealing?",
+                "artist": "Richard Hamilton",
+                "position": 5
+            },
+            {
+                "id": "k6tt9v9yvp",
+                "year": 1930,
+                "title": "American Gothic",
+                "artist": "Grant Wood",
+                "position": 6
+            },
+            {
+                "id": "f6cv64e37s",
+                "year": 1970,
+                "title": "Spiral Jetty",
+                "artist": "Robert Smithson",
+                "position": 7
+            },
+            {
+                "id": "y6khez2m9d",
+                "year": 1565,
+                "title": "Hunters in the Snow",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 8
+            },
+            {
+                "id": "6xs5w2ajd7",
+                "year": 1767,
+                "title": "The Swing",
+                "artist": "Jean-Honoré Fragonard",
+                "position": 9
+            },
+            {
+                "id": "2svw7g9q6z",
+                "year": 1658,
+                "title": "The Milkmaid",
+                "artist": "Johannes Vermeer",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
