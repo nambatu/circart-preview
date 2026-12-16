@@ -607,7 +607,7 @@
             {
                 "id": "tn7t6tjpp2",
                 "year": 1891,
-                "title": "Moulin Rouge: La Goulue",
+                "title": "Moulin Rouge – La Goulue",
                 "artist": "Henri de Toulouse-Lautrec",
                 "position": 9
             },
@@ -1400,7 +1400,7 @@
             {
                 "id": "tn7t6tjpp2",
                 "year": 1891,
-                "title": "Moulin Rouge: La Goulue",
+                "title": "Moulin Rouge – La Goulue",
                 "artist": "Henri de Toulouse-Lautrec",
                 "position": 0
             },
@@ -2915,6 +2915,89 @@
                 "year": 1658,
                 "title": "The Milkmaid",
                 "artist": "Johannes Vermeer",
+                "position": 10
+            }
+        ],
+        "story": null
+    },
+    {
+        "date": "2026-12-15",
+        "cards": [
+            {
+                "id": "ya9b2k3gt3",
+                "year": 1797,
+                "title": "The Sleep of Reason Produces Monsters",
+                "artist": "Francisco Goya",
+                "position": 0
+            },
+            {
+                "id": "89f3h7p5z8",
+                "year": 1601,
+                "title": "Supper at Emmaus",
+                "artist": "Caravaggio",
+                "position": 1
+            },
+            {
+                "id": "yqbres77m8",
+                "year": 1988,
+                "title": "Betty",
+                "artist": "Gerhard Richter",
+                "position": 2
+            },
+            {
+                "id": "z6jf8qy775",
+                "year": 1793,
+                "title": "The Death of Marat",
+                "artist": "Jacques-Louis David",
+                "position": 3
+            },
+            {
+                "id": "54czvugjdd",
+                "year": 1524,
+                "title": "Self-Portrait in a Convex Mirror",
+                "artist": "Parmigianino",
+                "position": 4
+            },
+            {
+                "id": "d3recxtpqx",
+                "year": 1655,
+                "title": "The Jewish Cemetery (Detroit version)",
+                "artist": "Jacob van Ruisdael",
+                "position": 5
+            },
+            {
+                "id": "y6khez2m9d",
+                "year": 1565,
+                "title": "Hunters in the Snow",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 6
+            },
+            {
+                "id": "wt2mpa29cb",
+                "year": 1927,
+                "title": "Oriental Poppies",
+                "artist": "Georgia O'Keeffe",
+                "position": 7
+            },
+            {
+                "id": "n9sjdrctfr",
+                "year": 1500,
+                "title": "The Garden of Earthly Delights",
+                "artist": "Hieronymus Bosch",
+                "position": 8
+            },
+            {
+                "id": "8rkjg2zf4h",
+                "year": 2002,
+                "title": "Girl with Balloon",
+                "artist": "Banksy",
+                "position": 9
+            },
+            {
+                "id": "uc9m3sdx2z",
+                "year": 1881,
+                "title": "Luncheon of the Boating Party",
+                "artist": "Pierre-Auguste Renoir",
                 "position": 10
             }
         ],
