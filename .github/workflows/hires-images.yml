@@ -3,7 +3,7 @@
 # check. Input: src/deck/hires_requests.json. Work: src/tools/fetch_images.py.
 #   mode=lookup: contact sheets (current picture next to Commons candidates)
 #   mode=deck:   the chosen files at 2000 px
-# Results go to the throwaway branch "hires-work" (replaced on every run),
+# Results go to the throwaway branch "hires-work-<mode>" (replaced every run),
 # never to main: only pictures that pass the check are copied into
 # src/deck/image_fixes/ by hand. Start it with:
 #   gh api -X POST repos/nambatu/circart-preview/actions/workflows/hires-images.yml/dispatches -f ref=main -f "inputs[mode]=lookup"
@@ -20,7 +20,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: hires-images
+  group: hires-images-${{ inputs.mode }}
   cancel-in-progress: false
 jobs:
   images:
@@ -52,4 +52,4 @@ jobs:
           cp -r /tmp/hires-work/. .
           git add -A
           git commit -q -m "hires-work: $MODE (to check, not for main)"
-          git push -q -f origin HEAD:hires-work
+          git push -q -f origin "HEAD:hires-work-$MODE"

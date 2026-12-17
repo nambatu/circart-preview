@@ -34,6 +34,7 @@ CIRCArt is "Hitster for art": a phone web app (PWA) where you place artworks on 
 | `notes/architecture.md` | How the app, server, build and GitHub Actions fit together; sign-in flow; push pipeline. |
 | `notes/security-privacy.md` | Security + GDPR checklist for every change (from the Nov 2026 reviews). |
 | `notes/multiplayer-design.md`, `notes/streak-concept.md` | Game design decisions. |
+| `notes/picture-quality.md` | **Picture rule** (Admin, 17 Dec): every in-game card picture (base deck + packs, not story-daily pictures) 2000 px long side (JPEG ~85, never upscaled), at least 1600 px; exceptions only for copyrighted modern works, listed with the reason in `src/deck/picture_exceptions.json`. `src/tools/check_pictures.py` (part of `test_all.sh`) fails for any other card under 1600 px. How to replace a picture is in the note. |
 | `src/app/` | App files on top of Admin's original game: `shell.js` (tabs, home, ranks, profile, gallery, zoom), `game.js` (games with friends, daily, run, stories), `solo.js`, `dealer.js`, `packs.js`, `onboarding.js`, `strings.js` + `strings-de.js` (all texts EN/DE), `index.html`, CSS, `vendor/` (self-hosted fonts + libraries), `tests/` (Playwright e2e). |
 | `src/web/online.js` | The app's connection to the server (Supabase RPCs, sign-in, push). |
 | `src/supabase/migrations/` | Server: tables, RLS, game engine as SQL functions (001–026). `functions/send-push/` is the Edge Function. |
@@ -65,7 +66,7 @@ CIRCArt is "Hitster for art": a phone web app (PWA) where you place artworks on 
 Cloud machines often can't reach Wikimedia directly; GitHub Actions can. To find artwork photos use the `commons-lookup` workflow (see `src/dailies/SKILL.md`, step 4).
 
 ## Things that run on their own
-- **GitHub Actions** (sources in `src/preview/*.yml`): `preview-db` (applies migrations, deck, packs, dailies), `pack-images` (downloads card photos), `daily-history` (saves finished dailies nightly to `src/dailies/history/`), `commons-lookup` (Wikimedia search, by hand), `pages-unstick`.
+- **GitHub Actions** (sources in `src/preview/*.yml`): `preview-db` (applies migrations, deck, packs, dailies), `pack-images` (downloads card photos; pack cards at 2000 px), `hires-images` (by hand: Commons lookups and 2000 px base-deck pictures, results on the throwaway branches `hires-work-lookup` and `hires-work-deck`), `daily-history` (saves finished dailies nightly to `src/dailies/history/`), `commons-lookup` (Wikimedia search, by hand), `pages-unstick`.
 - **Claude scheduled tasks** (see `CLAUDE.md`): "CIRCArt story daily" (17:52 Vienna, pushes to `main`); the "CIRCArt evening build" is switched off since 19 Nov.
 - **Database cron jobs** (preview: `src/preview/zz_preview_*.sql`, production: `src/ship/prod_cron.sql`): close turns, send pushes, turn reminders, nightly privacy clean-up.
 - **Every daily is kept, none repeats** (Admin, 10 Nov): `check_story.py` refuses a story that repeats an earlier daily unless it says `"reuse_of"`. The server's random daily skips cards used in the last 60 days.

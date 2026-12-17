@@ -15,7 +15,7 @@ imageinfo API, so we get the original or a big rendition instead of the 1280 px 
 
 lookup/deck: src/deck/hires_requests.json = [{"id": card id, "search": "words", "files": [...]} or
 {"id", "file": "Commons file name"} or {"id", "url"}]. Results land in hires-work/, which the hires-images
-Action pushes to the throwaway branch "hires-work" (never main), for a person to look at; only the
+Action pushes to the throwaway branch "hires-work-<mode>" (never main), for a person to look at; only the
 pictures that pass move to src/deck/image_fixes/ (deck_fixes.IMAGE_FIX).
 """
 

@@ -16,7 +16,7 @@ Players zoom into the cards, so every in-game card picture must be sharp.
 
 ## How to replace a base-deck picture
 1. Find the work on Wikimedia Commons (Wikidata's "image" of the work is a good start). It must be the **same work and the whole work**: no detail, no frame or room around it, no other version, no watermark, no white border.
-2. Add `{"id": "<card id>", "file": "<Commons file name>"}` to `src/deck/hires_requests.json` and push. The `hires-images` Action (`src/preview/hires-images.yml`) downloads it at 2000 px into `hires-incoming/<card id>.jpg`. (The Claude cloud machine gets HTTP 429 from Wikimedia for big files; GitHub Actions don't.)
-3. `git pull` and **look at every picture** next to the old one.
-4. Move the good ones to `src/deck/image_fixes/<card id>.jpg`, add them to `fixes.json` with today's date as the version, delete the rest from `hires-incoming/`.
+2. Not sure which file? Add `{"id": "<card id>", "search": "<a few words>"}` to `src/deck/hires_requests.json`, push, and start the `hires-images` Action (`src/preview/hires-images.yml`) with `mode=lookup`: it draws a contact sheet per card (the current picture next to the Commons candidates with their sizes) on the branch `hires-work-lookup` (`git fetch origin hires-work-lookup`, then `git archive` it into a scratch folder). Short searches work best; Wikimedia rate-limits the search, so the run can take a while.
+3. Put the chosen file in as `{"id": "<card id>", "file": "<Commons file name>"}` and run the Action with `mode=deck`: it downloads each at 2000 px to the branch `hires-work-deck`. (The Claude cloud machine gets HTTP 429 from Wikimedia for big files; GitHub Actions don't.)
+4. **Look at every picture** next to the old one. Copy the good ones to `src/deck/image_fixes/<card id>.jpg` and add them to `fixes.json` with today's date as the version. The `hires-work-*` branches are never merged; delete them when done.
 5. `check_pictures.py`, tests, deploy.
