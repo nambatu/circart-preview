@@ -1952,7 +1952,7 @@
                 };
             }
             return {
-                sourceId: null,
+                sourceId: sid && !sid.startsWith('price:') ? sid : null,   // sent along, never shown before the reveal
                 title: c.title,
                 artist: c.artist || c.artistDisplayName || '',
                 year: c.year,
@@ -1979,7 +1979,7 @@
                 };
             }
             return {
-                sourceId: null,
+                sourceId: soloSourceId(raw, G.local.packId),   // sent along, never shown before the reveal
                 revealed: false,
                 round: G.card ? G.card.position : null,
                 total: G.st.card_count,
@@ -1997,6 +1997,7 @@
                 revealed: true,
                 round: G.rev.position || (G.card && G.card.position) || null,
                 total: G.st.card_count,
+                game: G.id, kind: G.st.kind, position: G.rev.position || (G.card && G.card.position) || null,
             };
         }
         if (G.card) {
@@ -2005,9 +2006,10 @@
                 revealed: false,
                 round: G.card.position,
                 total: G.st.card_count,
+                game: G.id, kind: G.st.kind, position: G.card.position,
             };
         }
-        return null;
+        return G.id ? { revealed: false, game: G.id, kind: G.st.kind } : null;
     }
 
     // the ✕ in the game header (no inline onclick: the Content-Security-Policy forbids it)
