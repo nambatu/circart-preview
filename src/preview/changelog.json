@@ -1,5 +1,13 @@
 [
  {
+  "label": "Thu 17 Dec, 18:00",
+  "date": "2026-12-17",
+  "changes": [
+   "Reports now always say which card they are about, also in the daily, the monthly challenge and games with friends, and also before the card is revealed (nothing is shown to you before the reveal).",
+   "The enlarged picture has a new button: 'Report a problem with this picture'. The picture is attached automatically."
+  ]
+ },
+ {
   "label": "Tue 1 Dec, 12:30",
   "date": "2026-12-01",
   "changes": [

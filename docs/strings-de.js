@@ -445,6 +445,7 @@
         'gallery.back': 'Zurück',
         'gallery.loading': 'Galerie lädt…',
         'gallery.failed': 'Die Galerie konnte gerade nicht geladen werden.',
+        'feedback.reportPicture': 'Problem mit diesem Bild melden',
         'feedback.title': 'Melden oder Feedback',
         'feedback.intro': 'Einen Fehler entdeckt oder eine Idee? Sag uns Bescheid.',
         'feedback.aboutCard': 'Zu dieser Karte',

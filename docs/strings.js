@@ -448,6 +448,7 @@
             'gallery.back': 'Back to Menu',
             'gallery.loading': 'Loading gallery…',
             'gallery.failed': 'Could not load the gallery right now.',
+            'feedback.reportPicture': 'Report a problem with this picture',
             'feedback.title': 'Report or feedback',
             'feedback.intro': 'Spotted a wrong fact or have an idea? Let us know.',
             'feedback.aboutCard': 'About this card',

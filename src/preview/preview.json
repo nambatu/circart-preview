@@ -2,12 +2,14 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Tue 1 Dec, 12:30",
+  "label": "Thu 17 Dec, 18:00",
   "changes": [
-    "Fixed: after asking for a sign-in code by email, the field to type the code disappeared right away. It now stays, and it's still there for an hour when you come back from your mail app."
+    "Reports now always say which card they are about, also in the daily, the monthly challenge and games with friends, and also before the card is revealed (nothing is shown to you before the reveal).",
+    "The enlarged picture has a new button: 'Report a problem with this picture'. The picture is attached automatically."
   ],
   "test": [
-    "Profile → Sign in with email → send → switch to your mail app → come back: the code field is still there, type the code."
+    "Tap a card picture to enlarge it, then 'Report a problem with this picture' and send a test report.",
+    "In the daily, report a card with the flag before placing it."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

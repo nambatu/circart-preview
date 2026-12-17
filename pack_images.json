@@ -2005,6 +2005,15 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Camille_Claudel_08092019_Camille_Claudel_La_Valse_1893_Pl%C3%A2tre_sign%C3%A9%2C_titr%C3%A9%2C_patin%C3%A9_et_retouch%C3%A9_avant_1896_1_8646.jpg"
  },
  {
+  "key": "bqujzgyhb3",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Claudel-2014-05.jpg/1280px-Claudel-2014-05.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Claudel-2014-05.jpg"
+ },
+ {
   "key": "j94kwux75f",
   "urls": [
    "https://lh3.googleusercontent.com/ci/AL18g_QzYH4ydfA6IO09CtHsKmhUwqXXJrVUXFXYA9yDnM-29j8Hm2Dkhl5PrMRfZXQlBjuQdkWwdQ=s1600",
@@ -2048,15 +2057,6 @@
    "https://commons.wikimedia.org/wiki/Special:FilePath/Buste_de_Rodin%2C_PPS1268%281%29.jpg?width=1280"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:Buste_de_Rodin%2C_PPS1268%281%29.jpg"
- },
- {
-  "key": "bqujzgyhb3",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Claudel-2014-05.jpg/1280px-Claudel-2014-05.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Claudel-2014-05.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Claudel-2014-05.jpg"
  },
  {
   "key": "8hbb82xwyc",
@@ -2121,6 +2121,15 @@
   "page": "https://en.wikipedia.org/wiki/File:The_American_People_Series_20_Die,_1967,_Ringgold_at_MoMA.jpg"
  },
  {
+  "key": "w25fe3bmh5",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby%2C_The_Orrery.jpg"
+ },
+ {
   "key": "gkqg9x5rst",
   "urls": [
    "https://www.edwardhopper.net/assets/img/paintings/automat.jpg",
@@ -2173,15 +2182,6 @@
    "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1642-rembrandt-the-night-watch.jpg"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:La%20ronda%20de%20noche%2C%20por%20Rembrandt%20van%20Rijn.jpg"
- },
- {
-  "key": "w25fe3bmh5",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_The_Orrery.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby%2C_The_Orrery.jpg"
  },
  {
   "key": "spbkkhy43a",
@@ -2256,6 +2256,76 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky%2C_1936_-_Courbe_dominante.jpg"
  },
  {
+  "key": "8d3txy4jev",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg/1280px-Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg"
+ },
+ {
+  "key": "xpy7s8tb9j",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg/1280px-Jean-Leon_Gerome_Pollice_Verso.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon_Gerome_Pollice_Verso.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon_Gerome_Pollice_Verso.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg"
+ },
+ {
+  "key": "hz8ysujs6d",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg/1280px-Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg"
+ },
+ {
+  "key": "3t7cgm4kug",
+  "urls": [
+   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1959-robert-rauschenberg-monogram.jpg",
+   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1959-robert-rauschenberg-monogram.jpg"
+  ],
+  "page": "https://en.wikipedia.org/wiki/Monogram_(Rauschenberg)"
+ },
+ {
+  "key": "2vtjnewwfh",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg/1280px-Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg"
+ },
+ {
+  "key": "s9ktetuzgy",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Eakins%2C%20American%20-%20Portrait%20of%20Dr.%20Samuel%20D.%20Gross%20%28The%20Gross%20Clinic%29%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1875-thomas-eakins-the-gross-clinic.jpg"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins,_American_-_Portrait_of_Dr._Samuel_D._Gross_(The_Gross_Clinic)_-_Google_Art_Project.jpg"
+ },
+ {
+  "key": "nxwsnx2h3z",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg/1280px-Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg"
+ },
+ {
+  "key": "8w7najgmfe",
+  "urls": [
+   "https://uploads3.wikiart.org/00305/images/josef-albers/study-for-homage-to-the-square-departing-in-yellow.jpg",
+   "https://uploads3.wikiart.org/00305/images/josef-albers/study-for-homage-to-the-square-departing-in-yellow.jpg",
+   "https://media.tate.org.uk/art/images/work/T/T00/T00783_7.jpg"
+  ],
+  "page": "https://www.tate.org.uk/art/artworks/albers-study-for-homage-to-the-square-departing-in-yellow-t00783"
+ },
+ {
   "key": "jvsj72tfa9",
   "urls": [
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Caspar_David_Friedrich_-_Winterlandschaft_%28London%29.jpg/1280px-Caspar_David_Friedrich_-_Winterlandschaft_%28London%29.jpg",
@@ -2326,75 +2396,5 @@
    "https://commons.wikimedia.org/wiki/Special:FilePath/La_nevada%2C_Francisco_de_Goya.jpg?width=1280"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:La_nevada%2C_Francisco_de_Goya.jpg"
- },
- {
-  "key": "8d3txy4jev",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg/1280px-Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Balaam_and_his_Ass%2C_Pieter_Lastman%2C_1622%2C_oil_on_panel%2C_41.3_by_60.3_cm%2C_Israel_Museum%2C_Jerusalem.jpg"
- },
- {
-  "key": "xpy7s8tb9j",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg/1280px-Jean-Leon_Gerome_Pollice_Verso.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon_Gerome_Pollice_Verso.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon_Gerome_Pollice_Verso.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg"
- },
- {
-  "key": "hz8ysujs6d",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg/1280px-Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Pietro_Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_Roma%2C_1481-82%29.jpg"
- },
- {
-  "key": "3t7cgm4kug",
-  "urls": [
-   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1959-robert-rauschenberg-monogram.jpg",
-   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1959-robert-rauschenberg-monogram.jpg"
-  ],
-  "page": "https://en.wikipedia.org/wiki/Monogram_(Rauschenberg)"
- },
- {
-  "key": "2vtjnewwfh",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg/1280px-Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_L%27%C3%82nesse_du_proph%C3%A8te_Balaam_-_J_95_-_Mus%C3%A9e_Cognacq-Jay.jpg"
- },
- {
-  "key": "s9ktetuzgy",
-  "urls": [
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Eakins%2C%20American%20-%20Portrait%20of%20Dr.%20Samuel%20D.%20Gross%20%28The%20Gross%20Clinic%29%20-%20Google%20Art%20Project.jpg?width=1600",
-   "https://raw.githubusercontent.com/nambatu/circart-preview/main/docs/images/1875-thomas-eakins-the-gross-clinic.jpg"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins,_American_-_Portrait_of_Dr._Samuel_D._Gross_(The_Gross_Clinic)_-_Google_Art_Project.jpg"
- },
- {
-  "key": "nxwsnx2h3z",
-  "urls": [
-   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg/1280px-Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Spozalizio_-_Web_Gallery_of_Art.jpg"
- },
- {
-  "key": "8w7najgmfe",
-  "urls": [
-   "https://uploads3.wikiart.org/00305/images/josef-albers/study-for-homage-to-the-square-departing-in-yellow.jpg",
-   "https://uploads3.wikiart.org/00305/images/josef-albers/study-for-homage-to-the-square-departing-in-yellow.jpg",
-   "https://media.tate.org.uk/art/images/work/T/T00/T00783_7.jpg"
-  ],
-  "page": "https://www.tate.org.uk/art/artworks/albers-study-for-homage-to-the-square-departing-in-yellow-t00783"
  }
 ]

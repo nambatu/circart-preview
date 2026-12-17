@@ -737,3 +737,5 @@ body.tabs-on #install-hint { bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .solo-packs .chips, .go-packs .chips { flex-wrap: wrap; justify-content: flex-start; }
 .go-packs { padding: 14px; display: flex; flex-direction: column; gap: 4px; }
 .go-packs .chips { margin-top: 8px; }
+
+.zoom-report { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 3; background: rgba(0,0,0,0.55); color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; padding: 8px 16px; font: 500 13px var(--font-body); cursor: pointer; }
