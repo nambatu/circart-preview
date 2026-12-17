@@ -2,12 +2,12 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Thu 17 Dec, 12:34",
+  "label": "Thu 17 Dec, 12:46",
   "changes": [
-    "Sharper pictures: 36 base-deck paintings that were blurry when you zoomed in now come in 2000 pixels (The Scream, the Raft of the Medusa, Olympia, the Ghent Altarpiece and many more), and the card-pack paintings are being downloaded again at 2000 pixels too. The Tower of Babel card now shows the right painting, the one in Vienna."
+    "Sharper pictures: 36 base-deck paintings that were blurry when you zoomed in now come in 2000 pixels (The Scream, the Raft of the Medusa, Olympia, the Ghent Altarpiece and many more), famous cards like the Mona Lisa and the Night Watch no longer show a smaller copy, and the card-pack paintings come in 2000 pixels too. The Tower of Babel card now shows the right painting, the one in Vienna."
   ],
   "test": [
-    "Open the Gallery, enlarge The Scream or Hunters in the Snow and zoom right in.",
+    "Open the Gallery, enlarge The Scream, the Mona Lisa or Hunters in the Snow and zoom right in.",
     "Open a pack painting in Gallery → Packs and zoom in: it should stay sharp."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
