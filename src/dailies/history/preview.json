@@ -3002,5 +3002,67 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-16",
+        "cards": [
+            {
+                "id": "spbkkhy43a",
+                "year": 1913,
+                "title": "Composition VII",
+                "artist": "Wassily Kandinsky",
+                "position": 0
+            },
+            {
+                "id": "rd2yn823av",
+                "year": 1926,
+                "title": "Several Circles",
+                "artist": "Wassily Kandinsky",
+                "position": 1
+            },
+            {
+                "id": "4vsdxjuz6v",
+                "year": 1903,
+                "title": "The Blue Rider",
+                "artist": "Wassily Kandinsky",
+                "position": 2
+            },
+            {
+                "id": "ym3rehvswa",
+                "year": 1923,
+                "title": "Composition VIII",
+                "artist": "Wassily Kandinsky",
+                "position": 3
+            },
+            {
+                "id": "2vxft2xmqk",
+                "year": 1907,
+                "title": "Couple Riding",
+                "artist": "Wassily Kandinsky",
+                "position": 4
+            },
+            {
+                "id": "3sa5hce9de",
+                "year": 1940,
+                "title": "Sky Blue",
+                "artist": "Wassily Kandinsky",
+                "position": 5
+            },
+            {
+                "id": "6gchcsem2e",
+                "year": 1916,
+                "title": "Moscow I (Red Square)",
+                "artist": "Wassily Kandinsky",
+                "position": 6
+            },
+            {
+                "id": "29qzvuyacx",
+                "year": 1936,
+                "title": "Dominant Curve",
+                "artist": "Wassily Kandinsky",
+                "position": 7
+            }
+        ],
+        "story": "kandinsky"
     }
 ]
