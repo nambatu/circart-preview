@@ -12,7 +12,7 @@ Everything lives in the GitHub repo **nambatu/circart-preview** (public): storie
 ## 0. What to do this run (in this order)
 1. `git pull --rebase`, then read `src/dailies/ideas.md` (drafts and Admin's answers) and the `D…` items in `notes/roadmap.md`.
 2. **Next 1–2 days first.** If a draft is approved for tomorrow or the day after and is not live yet → build, verify and publish it (steps 1–6). This always beats writing new drafts.
-3. With time left: write ONE new draft (step 7) for a date in the next few days (not weeks ahead). Not every day needs a story.
+3. With time left: write ONE new draft (step 7) for a date in the next few days (not weeks ahead). Not every day needs a story. **Exception 22 Dec 2026 – 6 Jan 2027:** build every approved story due in the next days and write up to 3–4 drafts per run from the holiday calendar in `ideas.md` (see the spacing rule in step 3).
 4. Report to Admin (step 8). If Admin answers in this session ("approve", "change …"), do it right away: for an approval whose date is tomorrow, build and publish it before midnight.
 
 ## 1. Set up
@@ -34,6 +34,7 @@ Everything lives in the GitHub repo **nambatu/circart-preview** (public): storie
 - **The chapter is the only text players read after a card (Admin, 13 Nov):** story dailies hide the card trivia (roadmap task 53), so each chapter carries the story on its own. Make it interesting: what happens in the picture, why it mattered, a surprising turn. No lead into the next card (Admin, 22 Nov). Leave out mundane facts (sizes, materials, which room it hangs in) unless they are part of the story. Still fill `trivia`/`trivia_de` (the Gallery and other modes show them), but never repeat it in the chapter.
 - **Push teaser (Admin, 29 Nov):** on a story day the daily reminder names the story ("Today's story: <title> 🎨"). Give every story a fitting teaser in the theme: `"push"` and `"push_de"`, one or two short sentences (under 140 characters), same rules as the intro (no years, no order). Without it the push uses the first sentence of the intro.
 - **One normal day in between (Admin, 30 Nov, standing rule):** never put two story days back to back; always leave at least one normal random daily between them. Suggest dates that way.
+- **Holiday exception (Admin, 17 Dec 2026):** from **Tue 22 Dec 2026 to Wed 6 Jan 2027** there is a story **every day** (the spacing rule pauses). Write drafts in batches of 3–4 per run for Admin to approve together, and build the next approved days in the same run (soonest date first). Plan and status: the holiday calendar in `ideas.md`.
 - At least six cards to place (Admin, 12 Nov): fewer is generally not much fun.
 - **Questions after each card (Admin, 14 Nov):** normally the player is asked who painted the card and which style it is. When every card is by the same painter (an artist's life), set `"artist_bonus": false` and `"movement_bonus": false` in the theme; when all cards share one style, set `"movement_bonus": false`. `check_story.py` stops a one-painter story without it.
 - Length: whatever the story needs, 3–30 cards ("sometimes shortness is the sweetest").
