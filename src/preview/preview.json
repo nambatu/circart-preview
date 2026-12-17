@@ -2,14 +2,13 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Thu 17 Dec, 18:00",
+  "label": "Thu 17 Dec, 21:00",
   "changes": [
-    "Reports now always say which card they are about, also in the daily, the monthly challenge and games with friends, and also before the card is revealed (nothing is shown to you before the reveal).",
-    "The enlarged picture has a new button: 'Report a problem with this picture'. The picture is attached automatically."
+    "New: tap the heart on any painting you love: after placing it, on the enlarged picture, or in the Gallery. Everything you liked is collected in Gallery → Favourites."
   ],
   "test": [
-    "Tap a card picture to enlarge it, then 'Report a problem with this picture' and send a test report.",
-    "In the daily, report a card with the flag before placing it."
+    "Play a card, tap the heart next to the year, then open Gallery → Favourites.",
+    "Enlarge a picture in the Gallery and like it with the heart at the top left."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

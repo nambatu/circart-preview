@@ -221,7 +221,9 @@ try {
       await ana.waitForTimeout(1000); await shot(ana, '7b-async-bonus');
     } else await ana.click('[data-act="skip"]');
     await waitText(ana, 'Next');
-    if (k === 0) { ok(/\d{4}/.test(await text(ana)), "then the card's year and story"); await shot(ana, '7-async-result'); }
+    if (k === 0) { ok(/\d{4}/.test(await text(ana)), "then the card's year and story"); await shot(ana, '7-async-result');
+      await ana.click('.go-like'); await ana.waitForTimeout(800);
+      ok((await ana.getAttribute('.go-like', 'aria-pressed')) === 'true', "044: the heart on the revealed card likes it"); }
     if (k === 1) { const tx = await text(ana); ok(tx.includes('Back to the drawing board') && tx.includes('Your guess') && /cards? off/.test(tx), "wrong placement shown, with where I put it");
       ok(/(\d+ years|one year) away/.test(tx), "FB #7: how many years my spot was away");
       await ana.waitForTimeout(1000); await shot(ana, '7c-async-wrong'); }
@@ -231,6 +233,13 @@ try {
   ok((await text(ana)).includes('not yet'), "after 3 cards: turn done, Ben hasn't played");
   await shot(ana, '8-async-waiting');
   await ana.click('.go-close'); await ana.waitForTimeout(600);
+  await ana.click('.tabbar [data-tab="gallery"]'); await ana.waitForTimeout(600);
+  await ana.click('#gallery-seg [data-gview="likes"]'); await ana.waitForTimeout(1500);
+  ok((await ana.locator('#gallery-likes .gallery-card').count()) === 1, "044: Gallery → Favourites shows the liked card");
+  await shot(ana, '9b-favourites-light');
+  await ana.emulateMedia({ colorScheme: 'dark' }); await ana.waitForTimeout(200); await shot(ana, '9b-favourites-dark');
+  await ana.emulateMedia({ colorScheme: 'light' });
+  await ana.click('.tabbar [data-tab="play"]').catch(() => {}); await ana.waitForTimeout(400);
   await ben.goto('http://localhost:8772/'); await ben.waitForTimeout(800);
   ok((await ben.textContent('#home-games')).includes('Your turn'), "Ben's home shows 'Your turn'");
   await shot(ben, '9-home-yourturn-dark');

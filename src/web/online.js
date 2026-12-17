@@ -440,6 +440,10 @@
 
     // Works signed in or not. Throws if it couldn't be sent, so the caller
     // can fall back to the email link.
+    // likes (044): the card by id, game + position, or picture
+    const likeCard = (sourceId, context, on) => rpc('like_card', { p_source_id: sourceId || null, p_context: context || {}, p_on: on !== false });
+    const myLikes = () => rpc('my_likes');
+
     const sendFeedback = (topic, message, cardId, context) =>
         rpc('submit_feedback', {
             p_topic: topic, p_message: message,
@@ -616,7 +620,7 @@
         googleExistsPending: () => googleExistsPending, continueWithGoogle: () => handleGoogleLinkFallback(),
         getProfile, updateProfile, usernameAvailable, deleteAccount,
         saveSoloGame, flushQueue, recentlySeen, soloStats,
-        sendFeedback,
+        sendFeedback, likeCard, myLikes,
         serverNow, createGame, joinGame, startGame, leaveGame, getGame, nextCard,
         answer, reveal, myGames, watchGame,
         playDaily, dailySummary, dailyLeaderboard, monthlyLeaderboard, alltimeLeaderboard, myStats,

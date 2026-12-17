@@ -362,7 +362,7 @@
 
     // ─── card packs: unlock check on home, the collection in the Gallery ──
     let packsCache = null;          // my_packs() result
-    let galleryView = 'works';      // 'works' | 'packs' | 'styles'
+    let galleryView = 'works';      // 'works' | 'packs' | 'styles' | 'likes'
     let openPack = null;            // pack id shown in detail, or null
 
     async function checkPacks(o, u) {
@@ -378,6 +378,89 @@
     const packText = (p, k) => de(p, k);
     const packImg = c => (c.image_local || c.image || c.image_source || '').replace(/\\/g, '/');
 
+
+    // ─── likes and the Favourites gallery (044, Admin 17 Dec) ─────────────
+    // A card is liked by its id, by game + position, or by its picture; the server finds it.
+    const likes = { ids: new Set(), imgs: new Set(), list: [], loading: null };
+    const likeImgKey = src => String(src || '').split('?')[0].split('/').slice(-2).join('/');
+    function loadLikes(force) {
+        const o = online();
+        if (!o || !o.myLikes) return Promise.resolve([]);
+        if (likes.loading && !force) return likes.loading;
+        likes.loading = (async () => {
+            if (!(await safeUser(o)) && o.ensureGuest) { try { await o.ensureGuest(); } catch (e) { return []; } }
+            const list = await o.myLikes();
+            likes.list = Array.isArray(list) ? list : [];
+            likes.ids = new Set(likes.list.map(x => x.source_id));
+            likes.imgs = new Set(likes.list.map(x => likeImgKey(x.image_url)));
+            refreshLikeButtons();
+            return likes.list;
+        })().catch(() => { likes.loading = null; return []; });
+        return likes.loading;
+    }
+    const isLiked = tg => !!((tg.sid && likes.ids.has(tg.sid)) || (tg.img && likes.imgs.has(likeImgKey(tg.img))));
+    function likeButton(tg, extraCls) {
+        const on = isLiked(tg);
+        return `<button type="button" class="like-btn${extraCls ? ' ' + extraCls : ''}" data-like
+            ${tg.sid ? `data-like-sid="${esc(tg.sid)}"` : ''} ${tg.img ? `data-like-img="${esc(likeImgKey(tg.img))}"` : ''}
+            ${tg.game ? `data-like-game="${esc(tg.game)}"` : ''} ${tg.position != null ? `data-like-pos="${esc(tg.position)}"` : ''}
+            aria-pressed="${on}" aria-label="${esc(t('likes.label'))}">${on ? '♥' : '♡'}</button>`;
+    }
+    function refreshLikeButtons() {
+        document.querySelectorAll('[data-like]').forEach(b => {
+            const on = isLiked({ sid: b.dataset.likeSid, img: b.dataset.likeImg });
+            b.setAttribute('aria-pressed', String(on));
+            b.textContent = on ? '♥' : '♡';
+        });
+    }
+    async function toggleLike(b) {
+        const o = online();
+        if (!o || !o.likeCard || b.dataset.busy) return;
+        b.dataset.busy = '1';
+        const on = b.getAttribute('aria-pressed') !== 'true';
+        b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '♥' : '♡';
+        try {
+            if (!(await safeUser(o)) && o.ensureGuest) await o.ensureGuest();
+            const ctx = { image: b.dataset.likeImg || null };
+            if (b.dataset.likeGame) { ctx.game = b.dataset.likeGame; ctx.position = Number(b.dataset.likePos); }
+            const r = await o.likeCard(b.dataset.likeSid || null, ctx, on);
+            const img = b.dataset.likeImg;
+            if (on) { likes.ids.add(r.source_id); if (img) likes.imgs.add(img); }
+            else {
+                likes.ids.delete(r.source_id);
+                const hit = likes.list.find(x => x.source_id === r.source_id);
+                if (hit) likes.imgs.delete(likeImgKey(hit.image_url));
+                if (img) likes.imgs.delete(img);
+            }
+            likes.loading = null;                 // the Favourites list reloads next time
+            refreshLikeButtons();
+            toast(t(on ? 'likes.added' : 'likes.removed'));
+        } catch (e) {
+            b.setAttribute('aria-pressed', String(!on)); b.textContent = !on ? '♥' : '♡';
+            toast(errText(e));
+        } finally { delete b.dataset.busy; }
+    }
+    document.addEventListener('click', e => {
+        const b = e.target.closest && e.target.closest('[data-like]');
+        if (!b) return;
+        e.preventDefault(); e.stopPropagation();
+        toggleLike(b);
+    }, true);
+
+    async function renderLikes() {
+        const box = $('gallery-likes');
+        if (!box) return;
+        box.innerHTML = `<p class="muted" style="padding:1rem;text-align:center">${esc(t('gallery.loading'))}</p>`;
+        const list = await loadLikes(true);
+        if (galleryView !== 'likes') return;
+        if (!list.length) { box.innerHTML = `<p class="muted" style="padding:1rem 0;text-align:center">${esc(t('likes.empty'))}</p>`; return; }
+        box.innerHTML = `<p class="note gallery-count">${esc(list.length === 1 ? t('likes.countOne') : t('likes.count', { n: list.length }))}</p>
+          <div class="gallery-grid">${list.map(c => `<div class="gallery-card">
+            <img src="${esc(c.image_url || '')}" class="zoomable-img" alt="${esc(c.title)}" loading="lazy">
+            <div class="gallery-details"><h3>${esc(c.title)}</h3><p>${esc(c.artist)}</p><p class="year">${esc(c.year)}</p></div>
+            ${likeButton({ sid: c.source_id, img: c.image_url }, 'gc-like')}</div>`).join('')}</div>`;
+    }
+
     function setGalleryView(v) {
         galleryView = v;
         document.querySelectorAll('#gallery-seg [data-gview]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.gview === v)));
@@ -385,6 +468,8 @@
         if ($('gallery-count')) $('gallery-count').classList.toggle('hidden', v !== 'works');
         $('gallery-packs').classList.toggle('hidden', v !== 'packs');
         if ($('gallery-styles')) $('gallery-styles').classList.toggle('hidden', v !== 'styles');
+        if ($('gallery-likes')) $('gallery-likes').classList.toggle('hidden', v !== 'likes');
+        if (v === 'likes') renderLikes();
         if (v === 'works' && window.CircCollection) window.CircCollection.renderGallery($('gallery-grid'));
         if (v === 'packs') renderGalleryPacks();
         if (v === 'styles' && window.CircStyles) window.CircStyles.renderGuide($('gallery-styles'));
@@ -1943,6 +2028,17 @@
             ['pointerdown', 'pointerup', 'touchstart', 'touchend'].forEach(ev => rb.addEventListener(ev, e => e.stopPropagation()));
             modal.appendChild(rb);
         }
+        if (!$('zoom-like-wrap')) {
+            const lw = document.createElement('div');
+            lw.id = 'zoom-like-wrap'; lw.className = 'zoom-like';
+            ['pointerdown', 'pointerup', 'touchstart', 'touchend'].forEach(ev => lw.addEventListener(ev, e => e.stopPropagation()));
+            modal.appendChild(lw);
+            new MutationObserver(() => {
+                if (modal.classList.contains('hidden')) return;
+                lw.innerHTML = likeButton({ img: img.currentSrc || img.src });
+                loadLikes();
+            }).observe(modal, { attributes: true, attributeFilter: ['class'] });
+        }
         const Z = { s: 1, x: 0, y: 0 };
         const pts = new Map();
         let pinch = null, pan = null, down = null, lastTap = null, tapTimer = 0;
@@ -2202,6 +2298,8 @@
         });
     }
 
+    window.CircLikes = { button: likeButton, load: loadLikes, isLiked };
+
     window.CircShell = {
         askDailyReminder, askGamePush,
         // Finished solo/price game → saved locally + queued for signed-in players.
@@ -2295,6 +2393,7 @@
             if (ev === 'USER_UPDATED' || ev === 'TOKEN_REFRESHED') return;
             cachedProfile = null;
             packsCache = null;
+            likes.loading = null; likes.ids = new Set(); likes.imgs = new Set(); likes.list = [];
             if (window.CircPacks) { window.CircPacks.setUnlocked([]); renderSoloPacks(); }
             openPack = null;
             serverSeen = new Set();

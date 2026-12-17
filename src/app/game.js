@@ -1072,12 +1072,25 @@
         return ch && ch.credit ? `<p class="note go-credit">${esc(ch.credit)}</p>` : '';
     }
 
+    // ♡ on the revealed card (044): solo by card id, online by game + position, always the picture too
+    function likeHere(rev) {
+        if (!window.CircLikes || !rev || !rev.card) return '';
+        const solo = G.st.kind === 'solo' && G.local && G.local.currentRaw;
+        const pos = rev.position || (G.answer && G.answer.position) || (G.card && G.card.position) || null;
+        return window.CircLikes.button({
+            sid: solo ? soloSourceId(G.local.currentRaw, G.local.packId) : null,
+            img: rev.card.image_url || null,
+            game: solo || !G.id || G.st.kind === 'price' ? null : G.id,
+            position: solo ? null : pos,
+        }, 'go-like');
+    }
+
     function cardStory(rev) {
         const c = rev.card;
         const meta = [c.medium, c.location].filter(Boolean).join(' · ');
         return `<section class="panel go-story">
           ${c.image_url ? `<img src="${esc(c.image_url)}" alt="${esc(c.title)}">` : ''}
-          <div><b class="serif" style="font-size:26px">${esc(c.year)}</b>
+          <div><b class="serif" style="font-size:26px">${esc(c.year)}</b>${likeHere(rev)}
             <div class="serif"><i>${esc(c.title)}</i></div>
             <div class="muted">${esc(c.artist)}${c.movement_group ? ' · ' + esc(c.movement_group) : ''}</div>
             ${meta ? `<div class="note" style="margin-top:4px">${esc(meta)}</div>` : ''}

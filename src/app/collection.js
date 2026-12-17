@@ -54,7 +54,7 @@
         const seq = ++renderSeq;
         gridEl.innerHTML = `<p class="muted" style="padding:1rem;text-align:center">${esc(tr('gallery.loading'))}</p>`;
         try {
-            const [deck, col] = await Promise.all([window.CircShell.loadDeck(), merged()]);
+            const [deck, col] = await Promise.all([window.CircShell.loadDeck(), merged(), window.CircLikes ? window.CircLikes.load() : null]);
             if (seq !== renderSeq) return;
             const list = (deck || [])
                 .filter(c => c && (c.image_local || c.image))
@@ -76,6 +76,7 @@
                         + `<img src="${esc(imgSrc)}" class="zoomable-img" alt="${esc(c.title)}" loading="lazy">`
                         + `<div class="gallery-details"><h3>${esc(c.title)}</h3><p>${esc(c.artist)}</p><p class="year">${esc(c.year)}</p></div>`
                         + `${mastered ? `<span class="gc-gold" title="${esc(tr('gallery.mastered'))}">★</span>` : ''}`
+                        + (window.CircLikes ? window.CircLikes.button({ sid: c.id, img: imgSrc }, 'gc-like') : '')
                         + `</div>`;
                 }
                 return `<div class="gallery-card undiscovered" data-cid="${esc(c.id)}" aria-label="${esc(tr('gallery.undiscovered'))}">`
