@@ -65,8 +65,8 @@ except ImportError as e:
     sys.exit(f"Missing required build helper next to build_deploy.py: {e}")
 
 # --- settings ---------------------------------------------------------------
-MAX_EDGE = 1600      # longest side, in pixels
-QUALITY = 82         # JPEG quality (82 is visually lossless for photos)
+MAX_EDGE = 2000      # longest side, in pixels (picture rule, notes/picture-quality.md)
+QUALITY = 85         # JPEG quality (picture rule: ~85)
 # GitHub Pages serves the site at this hostname. The CNAME file is what makes
 # the custom domain survive a rebuild, and this script recreates docs/ from
 # scratch each run, so the file has to be written here rather than committed by

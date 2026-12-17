@@ -1,11 +1,14 @@
 # CIRCArt Preview — downloads card-pack images (public domain, Wikimedia
-# Commons) once, resizes them, and stores them under year-free names:
+# Commons), resizes them, and stores them under year-free names:
 # pack-art/<key>.jpg (kept between builds) and docs/art/<key>.jpg (live).
+# Pack cards: 2000 px (picture rule, notes/picture-quality.md), fetched again
+# when pack-art/sizes.json says they are smaller. Story pictures: once, 1000 px.
+# The work is done by src/tools/fetch_images.py.
 name: pack-images
 on:
   push:
     branches: [main]
-    paths: ["pack_images.json", ".github/workflows/pack-images.yml"]
+    paths: ["pack_images.json", ".github/workflows/pack-images.yml", "src/tools/fetch_images.py"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,62 +18,15 @@ concurrency:
 jobs:
   images:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Install Pillow
         run: pip install --quiet pillow
-      - name: Download missing images
-        run: |
-          set -euo pipefail
-          mkdir -p pack-art docs/art
-          python3 - <<'PY'
-          import json, os, re, shutil, subprocess, tempfile, time
-          with open("pack_images.json", encoding="utf-8") as fh:
-              items = json.load(fh)
-          ua = "CIRCArtPreview/1.0 (https://github.com/nambatu/circart-preview; art quiz game)"
-          ok = fail = 0
-          for it in items:
-              key, urls = it["key"], it.get("urls") or [it.get("url")]
-              if not re.fullmatch(r"[a-z0-9_-]+", key or ""):
-                  print("SKIP invalid key", repr(key)); fail += 1; continue
-              dst = f"pack-art/{key}.jpg"
-              if os.path.exists(dst) or not any(urls):
-                  continue
-              fd, tmp = tempfile.mkstemp(prefix=f"{key}-")
-              os.close(fd)
-              try:
-                  got = False
-                  for url in [u for u in urls if isinstance(u, str) and u.startswith("https://")]:
-                      r = subprocess.run([
-                          "curl", "--fail", "--show-error", "--silent", "--location",
-                          "--proto", "=https", "--proto-redir", "=https", "--tlsv1.2",
-                          "--max-time", "30", "--connect-timeout", "10", "--retry", "2",
-                          "-A", ua, "-o", tmp, url,
-                      ])
-                      if r.returncode == 0:
-                          got = True; break
-                      time.sleep(1)
-                  if not got:
-                      print("FAILED", key, urls); fail += 1; continue
-                  try:
-                      from PIL import Image, ImageOps
-                      with Image.open(tmp) as raw_im:
-                          im = ImageOps.exif_transpose(raw_im).convert("RGB")
-                          im.thumbnail((1000, 1000))
-                          im.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
-                  except Exception as e:
-                      print("CONVERT FAILED", key, e); fail += 1; continue
-                  shutil.copy2(dst, f"docs/art/{key}.jpg")
-                  ok += 1
-                  time.sleep(0.5)          # be polite to Wikimedia
-              finally:
-                  if os.path.exists(tmp):
-                      os.unlink(tmp)
-          print(f"downloaded {ok}, failed {fail}")
-          PY
+      - name: Download missing or too small images
+        run: python3 src/tools/fetch_images.py packs
       - name: Commit
         run: |
           set -euo pipefail
@@ -79,5 +35,5 @@ jobs:
           git add pack-art docs/art
           if ! git diff --cached --quiet; then
             git commit -q -m "Pack images"
-            git pull -q --rebase && git push -q
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           fi

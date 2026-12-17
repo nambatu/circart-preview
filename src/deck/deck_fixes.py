@@ -52,13 +52,20 @@ _DE_FILE = Path(__file__).with_name("trivia_de.json")
 TRIVIA_DE = json.loads(_DE_FILE.read_text(encoding="utf-8")) if _DE_FILE.exists() else {}
 
 
-# Wrong pictures in the base deck: card id -> (replacement file in image_fixes/, version).
+# Replacement pictures for the base deck: card id -> (file in image_fixes/, version).
 # The version goes into the image links so phones load the new picture instead of a cached one.
 # Bacon 1944 (FB #6, 30 Nov 2026): the game showed the 1988 "Second Version of Triptych 1944"
 # (deep red); replaced with the 1944 original (orange), low-res copy from English Wikipedia.
+# Picture rule (17 Dec 2026, notes/picture-quality.md): better pictures (2000 px) for the cards whose
+# deck picture was under 1600 px are listed in image_fixes/fixes.json (card id -> [file, version, source]).
 IMAGE_FIX = {
     "1944-francis-bacon-three-studies-for-figures-at-the": ("1944-francis-bacon-three-studies-for-figures-at-the.jpg", "20261130"),
 }
+_FIX_FILE = Path(__file__).with_name("image_fixes") / "fixes.json"
+if _FIX_FILE.exists():
+    for _id, _v in json.loads(_FIX_FILE.read_text(encoding="utf-8")).items():
+        if not _id.startswith("_"):
+            IMAGE_FIX[_id] = (_v[0], _v[1])
 
 
 def copy_fixed_images(cards, images_dir):

@@ -2,13 +2,12 @@
   "site": "https://circart.langschwerts.de",
   "supabase_url": "https://rzptvdlejmdeaanhbbtd.supabase.co",
   "anon_key": "sb_publishable_ZlORPJZKDJHOVLP6xcqHnQ_ZD7Hfduu",
-  "label": "Thu 17 Dec, 21:00",
+  "label": "Thu 17 Dec, 11:45",
   "changes": [
-    "New: tap the heart on any painting you love: after placing it, on the enlarged picture, or in the Gallery. Everything you liked is collected in Gallery → Favourites."
+    "Sharper pictures: the card-pack paintings are downloaded again at 2000 pixels instead of 1000, so you can zoom much further in. The base deck follows next."
   ],
   "test": [
-    "Play a card, tap the heart next to the year, then open Gallery → Favourites.",
-    "Enlarge a picture in the Gallery and like it with the heart at the top left."
+    "Open Gallery → Packs, enlarge a pack painting and zoom in: the brushwork should stay sharp."
   ],
   "vapid_public": "BD8Pd5ZQsl8C0QvBD6uCAscd4oiv5yokIQ_1glIZa44eF7bzg6QQlZldEM19yP85RgeEtT-rucF79basv4y6k4c"
 }

@@ -311,7 +311,7 @@ def main():
     wf = out / ".github" / "workflows"
     wf.mkdir(parents=True, exist_ok=True)
     shutil.copy2(claude / "preview" / "preview-db.yml", wf / "preview-db.yml")
-    for name in ("pack-images.yml", "commons-lookup.yml", "daily-history.yml"):
+    for name in ("pack-images.yml", "hires-images.yml", "commons-lookup.yml", "daily-history.yml"):
         if (claude / "preview" / name).exists():
             shutil.copy2(claude / "preview" / name, wf / name)
     print(f"\nPreview built in {docs}. Commit and push {out} to deploy.")
@@ -377,7 +377,8 @@ def build_packs(claude, out, docs, card_keys, site):
                 shutil.copy2(art_cache / f"{key}.jpg", docs / "art" / f"{key}.jpg")
                 have += 1
             urls = [u for u in (c.get("image_source"), c.get("image_source_original"), c.get("image_source_fallback")) if u]
-            images.append({"key": key, "urls": urls, "page": c.get("commons_page") or ""})
+            # pack cards follow the picture rule (2000 px, notes/picture-quality.md); story pictures don't
+            images.append({"key": key, "urls": urls, "page": c.get("commons_page") or "", "max": 2000})
             app_cards.append({
                 "id": c["_id"], "title": c["title"], "artist": c["artist"], "year": c["year"],
                 "date_note": c.get("date_note"), "movement": c.get("movement"), "medium": c.get("medium"),

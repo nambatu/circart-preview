@@ -1,0 +1,55 @@
+# CIRCArt Preview — better base-deck pictures (picture rule: 2000 px long
+# side, notes/picture-quality.md) from Wikimedia Commons, for a person to
+# check. Input: src/deck/hires_requests.json. Work: src/tools/fetch_images.py.
+#   mode=lookup: contact sheets (current picture next to Commons candidates)
+#   mode=deck:   the chosen files at 2000 px
+# Results go to the throwaway branch "hires-work" (replaced on every run),
+# never to main: only pictures that pass the check are copied into
+# src/deck/image_fixes/ by hand. Start it with:
+#   gh api -X POST repos/nambatu/circart-preview/actions/workflows/hires-images.yml/dispatches -f ref=main -f "inputs[mode]=lookup"
+name: hires-images
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "lookup or deck"
+        required: true
+        default: lookup
+        type: choice
+        options: [lookup, deck]
+permissions:
+  contents: read
+concurrency:
+  group: hires-images
+  cancel-in-progress: false
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pillow
+        run: pip install --quiet pillow
+      - name: Run
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          case "$MODE" in lookup|deck) ;; *) echo "bad mode"; exit 1 ;; esac
+          python3 src/tools/fetch_images.py "$MODE"
+      - name: Push to the hires-work branch
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          cp -r hires-work /tmp/hires-work
+          git config user.name "circart-preview-bot"
+          git config user.email "circart-preview-bot@users.noreply.github.com"
+          git checkout -q --orphan hires-work-new
+          git rm -rq --cached . && git clean -fdxq -e .git
+          cp -r /tmp/hires-work/. .
+          git add -A
+          git commit -q -m "hires-work: $MODE (to check, not for main)"
+          git push -q -f origin HEAD:hires-work

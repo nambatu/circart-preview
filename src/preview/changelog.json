@@ -1,5 +1,12 @@
 [
  {
+  "label": "Thu 17 Dec, 11:45",
+  "date": "2026-12-17",
+  "changes": [
+   "Sharper pictures: the card-pack paintings are downloaded again at 2000 pixels instead of 1000, so you can zoom much further in. The base deck follows next."
+  ]
+ },
+ {
   "label": "Thu 17 Dec, 21:00",
   "date": "2026-12-17",
   "changes": [
