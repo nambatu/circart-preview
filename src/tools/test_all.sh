@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# CIRCArt — run every test: all server suites (PGlite) + the browser test (Playwright).
+# CIRCArt — run every test: all server suites (PGlite), the picture check + the browser test (Playwright).
 #   src/tools/test_all.sh [--no-e2e]
 # $WORK is a scratch folder with node_modules (@electric-sql/pglite@0.5.15 + playwright);
 # it is created and filled on the first run. DECK defaults to the repo's supabase/deck.sql.
@@ -24,6 +24,10 @@ for t in "$BE"/tests/*.test.mjs; do
   printf "%-12s %s\n" "$name" "$res"
   case "$res" in *"all checks passed"*) ;; *) [ "$name" = foundation ] || fail=1 ;; esac
 done
+# picture rule (notes/picture-quality.md): no card picture under 1600 px unless on the exception list
+res=$(python3 "$BE/tools/check_pictures.py" 2>&1 | grep -E "all checks passed|FAILED|Error" | head -3 | tr '\n' ' ')
+printf "%-12s %s\n" "pictures" "$res"
+case "$res" in *"all checks passed"*) ;; *) fail=1 ;; esac
 if [ "${1:-}" != "--no-e2e" ]; then
   S="$WORK/e2e"; rm -rf "$S"; mkdir -p "$S/site"
   # base game (images, app.js, artline.json) from Admin's game repo, read-only, like deploy_preview.sh

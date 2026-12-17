@@ -145,7 +145,10 @@ def packs():
             print("SKIP invalid key", repr(key)); fail += 1; continue
         want = int(it.get("max") or 1000)
         dst = f"pack-art/{key}.jpg"
-        if os.path.exists(dst) and sizes.get(key, 1000) >= want:
+        source = it.get("page") or (urls[0] if urls else "")
+        done = sizes.get(key, 1000)                  # old entries: just the size; new: {"max", "src"}
+        if os.path.exists(dst) and (done >= want if isinstance(done, int)
+                                    else done.get("max", 0) >= want and done.get("src") == source):
             continue
         if not any(urls):
             continue
@@ -158,12 +161,12 @@ def packs():
         os.replace(dst + ".new", dst)
         shutil.copy2(dst, f"docs/art/{key}.jpg")
         if want > 1000:
-            sizes[key] = want
+            sizes[key] = {"max": want, "src": source}     # a new source (pack JSON edited) is fetched again
         print(f"  {key} {got[0]}x{got[1]}")
         ok += 1
         time.sleep(1)                                           # be polite to Wikimedia
     with open(sizes_file, "w") as fh:
-        json.dump(dict(sorted(sizes.items())), fh, indent=0)
+        json.dump(dict(sorted(sizes.items())), fh, indent=0, ensure_ascii=False)
     print(f"downloaded {ok}, failed {fail}")
 
 
@@ -216,7 +219,10 @@ def lookup(out="hires-work"):
                     cands.append({"file": t[5:], "w": ii["width"], "h": ii["height"], "thumb": ii.get("thumburl")})
         found[cid] = cands
         cell, pics = 330, []
-        cur = "docs/images/" + (card_keys.image_name(deck_cards[cid]) or "") if cid in deck_cards else ""
+        if cid in deck_cards:
+            cur = "docs/images/" + (card_keys.image_name(deck_cards[cid]) or "")
+        else:                                                   # a pack card: its picture in pack-art/
+            cur = "pack-art/" + json.load(open("card_keys.json", encoding="utf-8")).get(cid, "x") + ".jpg"
         try:
             pics.append(("0 now", Image.open(cur).convert("RGB")))
         except Exception:                                       # noqa: BLE001

@@ -1,40 +1,222 @@
 [
- {"id": "1893-edvard-munch-the-scream", "search": "Munch The Scream 1893 National Gallery Norway", "files": ["Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg"]},
- {"id": "1819-theodore-gericault-the-raft-of-the-medusa", "search": "Géricault Raft of the Medusa Louvre"},
- {"id": "1863-edouard-manet-olympia", "search": "Manet Olympia 1863 Orsay"},
- {"id": "1895-paul-cezanne-the-card-players", "search": "Cézanne Joueurs de cartes Orsay"},
- {"id": "1668-jan-steen-the-merry-family", "search": "Jan Steen merry family Rijksmuseum"},
- {"id": "1830-eugene-delacroix-liberty-leading-the-people", "search": "Delacroix Liberté guidant le peuple"},
- {"id": "1882-edouard-manet-a-bar-at-the-folies-bergere", "search": "Manet Bar at the Folies-Bergère Courtauld"},
- {"id": "1906-paul-cezanne-the-large-bathers", "search": "Cézanne Large Bathers Philadelphia"},
- {"id": "1305-giotto-the-lamentation-of-christ", "search": "Giotto Lamentation Scrovegni"},
- {"id": "1594-tintoretto-the-last-supper", "search": "Tintoretto Last Supper San Giorgio Maggiore"},
- {"id": "1728-jean-simeon-chardin-the-ray", "search": "Chardin La Raie Louvre"},
- {"id": "1857-jean-francois-millet-the-gleaners", "search": "Millet Gleaners Orsay"},
- {"id": "1500-albrecht-durer-self-portrait-at-twenty-eight", "search": "Dürer Selbstbildnis im Pelzrock 1500"},
- {"id": "1474-piero-della-francesca-montefeltro-sforza-diptych", "search": "Piero della Francesca Duke Duchess Urbino diptych Uffizi"},
- {"id": "1886-auguste-rodin-the-kiss", "search": "Rodin Le Baiser marble", "files": ["Rodin - Le Baiser 06.jpg"]},
- {"id": "1623-gian-lorenzo-bernini-apollo-and-daphne", "search": "Bernini Apollo and Daphne Borghese", "files": ["Apollo and Daphne (Bernini) (cropped).jpg"]},
- {"id": "1910-egon-schiele-seated-male-nude", "search": "Schiele Seated Male Nude Self-Portrait 1910"},
- {"id": "1884-john-singer-sargent-portrait-of-madame-x", "search": "Sargent Madame X Gautreau"},
- {"id": "1922-paul-klee-senecio", "search": "Paul Klee Senecio 1922"},
- {"id": "1861-ferdinand-georg-waldmuller-early-spring-in-the-vienna-woods", "search": "Waldmüller Vorfrühling im Wienerwald"},
- {"id": "1563-pieter-bruegel-the-elder-the-tower-of-babel", "search": "Bruegel Tower of Babel Vienna Kunsthistorisches"},
- {"id": "1425-masaccio-the-tribute-money", "search": "Masaccio Tribute Money Brancacci"},
- {"id": "1559-pieter-bruegel-the-elder-netherlandish-proverbs", "search": "Bruegel Netherlandish Proverbs Berlin"},
- {"id": "1565-pieter-bruegel-the-elder-hunters-in-the-snow", "search": "Bruegel Hunters in the Snow"},
- {"id": "1755-canaletto-the-bucintoro-returning-to-the-m", "search": "Canaletto Bucintoro Molo Ascension Day"},
- {"id": "1844-j-m-w-turner-rain-steam-and-speed", "search": "Turner Rain Steam and Speed Great Western Railway"},
- {"id": "1432-jan-van-eyck-the-ghent-altarpiece", "search": "Ghent Altarpiece open", "files": ["Ghent Altarpiece by Jan van Eyck ALL.jpg"]},
- {"id": "1735-william-hogarth-a-rakes-progress-viii", "search": "Hogarth Rake's Progress Bedlam Soane"},
- {"id": "1443-fra-angelico-the-annunciation", "search": "Fra Angelico Annunciation San Marco north corridor", "files": ["Angelico - Annunciation - San Marco north corridor.jpg"]},
- {"id": "1930-elias-garcia-martinez-ecce-homo-borja", "search": "Ecce Homo Borja restoration", "files": ["Elias Garcia Martinez - Ecce Homo.jpg"]},
- {"id": "1915-kazimir-malevich-black-square", "search": "Malevich Black Square 1915 Tretyakov"},
- {"id": "1787-elisabeth-vigee-le-brun-self-portrait-with-her-daughter", "search": "Vigée Le Brun et sa fille 1786 Louvre"},
- {"id": "1514-albrecht-durer-melencolia-i", "search": "Dürer Melencolia I"},
- {"id": "1515-matthias-grunewald-the-isenheim-altarpiece", "search": "Isenheim Altarpiece crucifixion closed Grünewald"},
- {"id": "1655-jacob-van-ruisdael-jewish-cemetery-detroit", "search": "Ruisdael Jewish Cemetery Detroit", "files": ["Jacob Isaackszoon van Ruisdael - The Jewish Cemetery (1654 or 1655).jpg"]},
- {"id": "1339-ambrogio-lorenzetti-the-allegory-of-good-and-bad-gov", "search": "Sala dei Nove Lorenzetti Palazzo Pubblico", "files": ["Sala amb frescos d'Ambrogio Lorenzetti, Palazzo Pubblico de Siena.JPG"]},
- {"id": "1612-artemisia-gentileschi-judith-slaying-holofernes", "search": "Artemisia Gentileschi Judith Holofernes Capodimonte Naples", "files": ["Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg"]},
- {"id": "1416-limbourg-brothers-tres-riches-heures-february", "search": "Très Riches Heures février", "files": ["Les Très Riches Heures du duc de Berry février.jpg"]}
+ {
+"id": "1893-edvard-munch-the-scream",
+"file": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg"
+},
+ {
+"id": "1819-theodore-gericault-the-raft-of-the-medusa",
+"search": "Raft of the Medusa"
+},
+ {
+"id": "1863-edouard-manet-olympia",
+"file": "Edouard Manet - Olympia - Google Art ProjectFXD.jpg"
+},
+ {
+"id": "1895-paul-cezanne-the-card-players",
+"search": "Cézanne card players"
+},
+ {
+"id": "1668-jan-steen-the-merry-family",
+"search": "Steen merry family"
+},
+ {
+"id": "1830-eugene-delacroix-liberty-leading-the-people",
+"file": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg"
+},
+ {
+"id": "1882-edouard-manet-a-bar-at-the-folies-bergere",
+"search": "Manet Folies-Bergère"
+},
+ {
+"id": "1906-paul-cezanne-the-large-bathers",
+"search": "Cézanne Large Bathers"
+},
+ {
+"id": "1305-giotto-the-lamentation-of-christ",
+"file": "Compianto sul Cristo morto.jpg"
+},
+ {
+"id": "1594-tintoretto-the-last-supper",
+"search": "Tintoretto Ultima Cena 1594"
+},
+ {
+"id": "1728-jean-simeon-chardin-the-ray",
+"search": "Chardin raie"
+},
+ {
+"id": "1857-jean-francois-millet-the-gleaners",
+"search": "Millet glaneuses"
+},
+ {
+"id": "1500-albrecht-durer-self-portrait-at-twenty-eight",
+"search": "Dürer self-portrait 1500"
+},
+ {
+"id": "1474-piero-della-francesca-montefeltro-sforza-diptych",
+"search": "Piero della Francesca Montefeltro"
+},
+ {
+"id": "1886-auguste-rodin-the-kiss",
+"file": "Rodin - Le Baiser 06.jpg"
+},
+ {
+"id": "1623-gian-lorenzo-bernini-apollo-and-daphne",
+"file": "Apollo and Daphne (Bernini) (cropped).jpg"
+},
+ {
+"id": "1910-egon-schiele-seated-male-nude",
+"file": "Egon Schiele - Seated Male Nude (Self-Portrait) - Google Art Project.jpg"
+},
+ {
+"id": "1884-john-singer-sargent-portrait-of-madame-x",
+"search": "Madame X Sargent"
+},
+ {
+"id": "1922-paul-klee-senecio",
+"file": "Paul Klee, 1922, Senecio, oil on gauze, 40.3 × 37.4 cm, Kunstmuseum Basel.jpg"
+},
+ {
+"id": "1861-ferdinand-georg-waldmuller-early-spring-in-the-vienna-woods",
+"file": "Waldmüller - Vorfrühling im Wienerwald.jpeg"
+},
+ {
+"id": "1563-pieter-bruegel-the-elder-the-tower-of-babel",
+"file": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg"
+},
+ {
+"id": "1425-masaccio-the-tribute-money",
+"file": "The Tribute Money by Masaccio.jpg"
+},
+ {
+"id": "1559-pieter-bruegel-the-elder-netherlandish-proverbs",
+"search": "Netherlandish Proverbs"
+},
+ {
+"id": "1565-pieter-bruegel-the-elder-hunters-in-the-snow",
+"file": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg"
+},
+ {
+"id": "1755-canaletto-the-bucintoro-returning-to-the-m",
+"search": "Canaletto Bucintoro"
+},
+ {
+"id": "1844-j-m-w-turner-rain-steam-and-speed",
+"search": "Rain Steam and Speed"
+},
+ {
+"id": "1432-jan-van-eyck-the-ghent-altarpiece",
+"search": "Ghent Altarpiece"
+},
+ {
+"id": "1735-william-hogarth-a-rakes-progress-viii",
+"search": "Rake's Progress Bedlam"
+},
+ {
+"id": "1443-fra-angelico-the-annunciation",
+"file": "Fra Angelico - Annunciation.jpg"
+},
+ {
+"id": "1915-kazimir-malevich-black-square",
+"search": "Malevich Black Square"
+},
+ {
+"id": "1787-elisabeth-vigee-le-brun-self-portrait-with-her-daughter",
+"file": "Madame Vigee-Lebrun and her daughter, Jeanne Lucia (Julie).jpg"
+},
+ {
+"id": "1514-albrecht-durer-melencolia-i",
+"search": "Melencolia"
+},
+ {
+"id": "1515-matthias-grunewald-the-isenheim-altarpiece",
+"search": "Isenheimer Altar"
+},
+ {
+"id": "1655-jacob-van-ruisdael-jewish-cemetery-detroit",
+"file": "Jacob Isaackszoon van Ruisdael - The Jewish Cemetery (1654 or 1655).jpg"
+},
+ {
+"id": "1339-ambrogio-lorenzetti-the-allegory-of-good-and-bad-gov",
+"file": "Sala amb frescos d'Ambrogio Lorenzetti, Palazzo Pubblico de Siena.JPG"
+},
+ {
+"id": "1612-artemisia-gentileschi-judith-slaying-holofernes",
+"file": "Artemisia Gentileschi - Judith and Holofernes.jpg"
+},
+ {
+"id": "1416-limbourg-brothers-tres-riches-heures-february",
+"file": "Les Très Riches Heures du duc de Berry février.jpg"
+},
+ {
+"id": "1611-peter-paul-rubens-the-elevation-of-the-cross",
+"search": "Rubens Elevation of the Cross Antwerp triptych"
+},
+ {
+"id": "1622-diego-vel-zquez-the-waterseller-of-seville",
+"search": "Velázquez Waterseller of Seville Apsley"
+},
+ {
+"id": "1635-anthony-van-dyck-charles-i-at-the-hunt",
+"search": "Van Dyck Charles I at the Hunt Louvre"
+},
+ {
+"id": "1642-le-nain-brothers-peasant-family-in-an-interior",
+"search": "Le Nain Peasant Family in an Interior Louvre"
+},
+ {
+"id": "1672-juan-de-vald-s-leal-in-ictu-oculi",
+"search": "Valdés Leal In Ictu Oculi"
+},
+ {
+"id": "1806-philipp-otto-runge-the-h-lsenbeck-children",
+"search": "Runge Hülsenbeckschen Kinder"
+},
+ {
+"id": "1903-k-the-kollwitz-woman-with-dead-child",
+"search": "Kollwitz Frau mit totem Kind"
+},
+ {
+"id": "1911-franz-marc-yellow-cow",
+"search": "Franz Marc Gelbe Kuh 1911"
+},
+ {
+"id": "1915-ernst-ludwig-kirchner-self-portrait-as-a-soldier",
+"search": "Kirchner Selbstbildnis als Soldat"
+},
+ {
+"id": "1919-max-beckmann-the-night",
+"search": "Beckmann Die Nacht 1919"
+},
+ {
+"id": "1874-eva-gonzal-s-a-box-at-the-th-tre-des-italiens",
+"search": "Eva Gonzalès Une loge aux Théâtre des Italiens"
+},
+ {
+"id": "1880-marie-bracquemond-on-the-terrace-at-s-vres",
+"search": "Marie Bracquemond terrasse Sèvres"
+},
+ {
+"id": "1888-paul-gauguin-vision-after-the-sermon",
+"search": "Gauguin Vision after the Sermon"
+},
+ {
+"id": "1895-paul-signac-the-red-buoy",
+"search": "Signac La bouée rouge"
+},
+ {
+"id": "1459-benozzo-gozzoli-procession-of-the-magi",
+"search": "Benozzo Gozzoli Procession Magi Magi Chapel east wall"
+},
+ {
+"id": "1487-hans-memling-diptych-of-maarten-van-nieuwenhove",
+"search": "Memling Diptych Maarten van Nieuwenhove"
+},
+ {
+"id": "1528-pontormo-deposition-from-the-cross",
+"search": "Pontormo Deposition Santa Felicita"
+},
+ {
+"id": "1555-sofonisba-anguissola-the-chess-game",
+"search": "Sofonisba Anguissola chess game Poznań"
+}
 ]
