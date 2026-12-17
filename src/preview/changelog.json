@@ -1,5 +1,12 @@
 [
  {
+  "label": "Thu 17 Dec, 12:34",
+  "date": "2026-12-17",
+  "changes": [
+   "Sharper pictures: 36 base-deck paintings that were blurry when you zoomed in now come in 2000 pixels (The Scream, the Raft of the Medusa, Olympia, the Ghent Altarpiece and many more), and the card-pack paintings are being downloaded again at 2000 pixels too. The Tower of Babel card now shows the right painting, the one in Vienna."
+  ]
+ },
+ {
   "label": "Thu 17 Dec, 11:45",
   "date": "2026-12-17",
   "changes": [

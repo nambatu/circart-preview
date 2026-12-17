@@ -318,6 +318,9 @@ def main():
 
 
 TIER_LABEL = {1: "icon", 2: "recognisable", 3: "obscure"}
+# Goes into the pack pictures' links so phones load the 2000 px pictures (picture rule, 17 Dec 2026)
+# instead of the 1000 px ones they cached. Raise it when pack pictures are replaced again.
+PACK_ART_VERSION = "20261217"
 
 
 def slug(s):
@@ -384,14 +387,14 @@ def build_packs(claude, out, docs, card_keys, site):
                 "date_note": c.get("date_note"), "movement": c.get("movement"), "medium": c.get("medium"),
                 "location": c.get("location"), "tier": c.get("tier", 2), "tier_label": TIER_LABEL.get(c.get("tier", 2), "recognisable"),
                 "visual_type": "object", "trivia": c.get("trivia"), "trivia_de": c.get("trivia_de"),
-                "image_local": f"art/{key}.jpg", "license": c.get("license"), "commons_page": c.get("commons_page"),
+                "image_local": f"art/{key}.jpg?v={PACK_ART_VERSION}", "license": c.get("license"), "commons_page": c.get("commons_page"),
                 "pack": pid,
             })
             sql.append("insert into public.cards (id, source_id, title, artist, year, date_note, movement, medium, location, tier, "
                        "visual_type, image_url, trivia, pack_id, active) values ("
                        + ", ".join(sql_q(v) for v in [key, "pack:" + pid + ":" + c["_id"], c["title"], c["artist"], c["year"],
                                                       c.get("date_note"), c.get("movement"), c.get("medium"), c.get("location"),
-                                                      int(c.get("tier", 2)), "object", f"{site}/art/{key}.jpg", c.get("trivia"), pid, False])
+                                                      int(c.get("tier", 2)), "object", f"{site}/art/{key}.jpg?v={PACK_ART_VERSION}", c.get("trivia"), pid, False])
                        + ") on conflict (id) do update set title = excluded.title, artist = excluded.artist, year = excluded.year, "
                          "date_note = excluded.date_note, movement = excluded.movement, medium = excluded.medium, "
                          "location = excluded.location, tier = excluded.tier, image_url = excluded.image_url, "
