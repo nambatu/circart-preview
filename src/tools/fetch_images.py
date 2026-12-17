@@ -61,12 +61,16 @@ def commons_name(*refs):
 def api(params):
     q = urllib.parse.urlencode(dict(params, format="json", formatversion=2))
     req = urllib.request.Request(API + "?" + q, headers={"User-Agent": UA})
-    for i in range(5):
+    for i in range(6):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
+                d = json.load(r)
+            if "error" not in d:
+                return d
+            print("  api error:", str(d["error"])[:160])      # e.g. ratelimited: wait and try again
         except Exception as e:                                  # noqa: BLE001
-            print("  api retry:", repr(e)[:120]); time.sleep(5 * (i + 1))
+            print("  api retry:", repr(e)[:120])
+        time.sleep(15 * (i + 1))
     return {}
 
 
@@ -248,7 +252,7 @@ def lookup(out="hires-work"):
             dr.text((x + 4, y + cell + 2), label[:52], fill="black")
         sheet.save(f"{out}/sheets/{cid}.jpg", quality=80)
         print(cid, len(cands), "candidates")
-        time.sleep(1)
+        time.sleep(4)
     with open(f"{out}/candidates.json", "w") as fh:
         json.dump(found, fh, indent=1, ensure_ascii=False)
 
