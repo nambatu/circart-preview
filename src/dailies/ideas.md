@@ -102,10 +102,10 @@ Themes below are Claude's proposal of 17 Dec (status "proposed" until Admin appr
 | Date | Theme (proposal) | Status |
 |---|---|---|
 | Mon 21 Dec | White as snow? | live |
-| Tue 22 Dec | The whole family / Die ganze Familie (family portraits) | draft 17 Dec, waiting |
-| Wed 23 Dec | The art of waiting / Die Kunst des Wartens | draft 17 Dec, waiting |
+| Tue 22 Dec | The whole family / Die ganze Familie (family portraits) | approved 17 Dec (D28) |
+| Wed 23 Dec | The art of waiting / Die Kunst des Wartens | approved 17 Dec (D29) |
 | Thu 24 Dec | Who comes to the manger? | approved (D23) |
-| Fri 25 Dec | Come to the table / Alle an den Tisch (feasts) | draft 17 Dec, waiting |
+| Fri 25 Dec | Come to the table / Alle an den Tisch (feasts) | approved 17 Dec (D30) |
 | Sat 26 Dec | The first stone (St Stephen) | approved (D26) |
 | Sun 27 Dec | Cats in art / Katzen in der Kunst | proposed |
 | Mon 28 Dec | On the run / Auf der Flucht (Flight into Egypt, Holy Innocents' Day) | proposed |
@@ -158,4 +158,5 @@ Order of drafting: 22 + 23 + 25 first (22 must be live before midnight Mon 21), 
   - "The art of waiting / Die Kunst des Wartens" (start card + 6, seven artists, **Wed 23 Dec**; `drafts/draft-2026-12-17-waiting.md`): Friedrich's Woman at a Window (start), Pintoricchio's Penelope, Caillebotte's Young Man at His Window, Rembrandt's Simeon, Hopper's New York Movie, Millais's Mariana, Fildes's The Doctor.
   - "Come to the table / Alle an den Tisch" (feasts, start card + 6, seven artists, **Fri 25 Dec**; `drafts/draft-2026-12-17-feast.md`): Tiepolo's Banquet of Cleopatra (start), Veronese's Levi, Rockwell's Freedom from Want, Botticelli's Nastagio banquet, Renoir's Boating Party, Hals's St George banquet, Judy Chicago's Dinner Party.
   Years checked with two sources each; photos all to pick at build (Kahlo, Picasso, Hopper, Rockwell, Chicago probably from the web). Facts marked in each draft need a second source at build, else cut.
+  **Admin 17 Dec: all three approved; one deck + one pack card on the family day is fine; "add a seventh if it is a good one, if not don't bother"** → George Tooker's The Waiting Room (SAAM, 1959) added as card 2 of waiting, the Bayeux Tapestry feast scene (about 1070) added as card 7 of the feast. Build plan: Fri 18 run → D28 family (Tue 22); Sat 19 → D23 manger; Sun 20 → D29 waiting; Mon 21 → D30 feast; then D26 Stephen by Thu 24.
 - Thu 3 + Sat 5 Dec: no story, normal random daily (spacing rule). St Nicholas (Sun 6) built in the Thu 3 run ✅. Next build: "Who counts as all?" (Thu 10) in the Sat 5 or Mon 7 run. No new draft on 30 Nov (the run built the nudes story instead).
