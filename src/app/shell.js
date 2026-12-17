@@ -1782,13 +1782,17 @@
         if (parts.length > 1) hint.appendChild(document.createTextNode(parts.slice(1).join('')));
     }
 
-    function openFeedback() {
+    // opts.image: the picture the report is about (from the enlarged view), opts.topic: preselected topic
+    function openFeedback(opts) {
         resetFeedback();
         renderReportHint();
+        opts = (opts && !(opts instanceof Event)) ? opts : {};
         const inGame = $('game-online-screen') && $('game-online-screen').classList.contains('active');
         reportCtx = (inGame && window.CircGame && window.CircGame.reportContext) ? window.CircGame.reportContext() : null;
+        if (opts.image) reportCtx = Object.assign({ revealed: false }, reportCtx || {}, { image: opts.image });
+        if (opts.topic && $('report-topic')) $('report-topic').value = opts.topic;
         const ctxBox = $('report-card-context'), ctxSum = $('report-card-summary');
-        if (reportCtx && ctxBox && ctxSum) {
+        if (reportCtx && (reportCtx.revealed || reportCtx.round != null || reportCtx.image) && ctxBox && ctxSum) {
             ctxSum.textContent = reportCtx.revealed
                 ? ([reportCtx.title, reportCtx.artist, reportCtx.year].filter(Boolean).join(' · ') || t('feedback.currentCard'))
                 : t('feedback.currentCard');
@@ -1845,8 +1849,16 @@
                     busy = true;
                     send.disabled = true;
                     try {
-                        await o.sendFeedback(topic, text, (reportCtx && reportCtx.revealed) ? reportCtx.sourceId : null, {
+                        // everything that identifies the card goes along (the server resolves game + position
+                        // or the picture to the card); nothing is shown to the player before the reveal
+                        const imgName = reportCtx && reportCtx.image ? String(reportCtx.image).split('?')[0].split('/').slice(-2).join('/') : null;
+                        await o.sendFeedback(topic, text, (reportCtx && reportCtx.sourceId) || null, {
                             round: reportCtx ? reportCtx.round : null,
+                            game: reportCtx ? reportCtx.game || null : null,
+                            position: reportCtx ? reportCtx.position || null : null,
+                            kind: reportCtx ? reportCtx.kind || null : null,
+                            image: imgName,
+                            screen: document.querySelector('.screen.active') ? document.querySelector('.screen.active').id : null,
                             page: location.pathname,
                             ua: navigator.userAgent.slice(0, 200),
                         });
@@ -1917,6 +1929,20 @@
         }
         modal.setAttribute('role', 'dialog');
         modal.setAttribute('aria-modal', 'true');
+        // report a problem with this picture: the picture goes along with the report (Admin, 17 Dec)
+        if (!$('zoom-report-btn')) {
+            const rb = document.createElement('button');
+            rb.id = 'zoom-report-btn'; rb.type = 'button'; rb.className = 'zoom-report';
+            rb.textContent = t('feedback.reportPicture');
+            rb.addEventListener('click', e => {
+                e.stopPropagation();
+                const src = img.currentSrc || img.src;
+                if (x) x.click(); else modal.classList.add('hidden');
+                openFeedback({ image: src, topic: 'Image problem' });
+            });
+            ['pointerdown', 'pointerup', 'touchstart', 'touchend'].forEach(ev => rb.addEventListener(ev, e => e.stopPropagation()));
+            modal.appendChild(rb);
+        }
         const Z = { s: 1, x: 0, y: 0 };
         const pts = new Map();
         let pinch = null, pan = null, down = null, lastTap = null, tapTimer = 0;
