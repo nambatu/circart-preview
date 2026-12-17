@@ -412,6 +412,7 @@ Ideas Admin wants kept but not built. Don't start them unless Admin asks.
 - 2026-12-15 (18:00) · story-daily run · D24 "Every master was a pupil" built and live for Fri 18 Dec (9 cards incl. Albers, 0 errors, photos checked on the contact sheet) · no new draft tonight (build run) · next: D23 manger (Thu 24) in the Sat 19 or Tue 22 run
 - 2026-12-16 (18:00) · story-daily run · nothing to build (Thu 17 free, Fri 18 teachers live; D23 manger due in the Sat 19/Tue 22 run) · new draft "The first stone" (St Stephen) for Sat 26 Dec, waiting for Admin
 - 2026-12-17 · Admin replied to the story-daily report · "The first stone" approved for Sat 26 Dec → D26; new: a story every day 22 Dec – 6 Jan with batch drafts → D27 (calendar in ideas.md)
+- 2026-12-17 (18:00) · story-daily run · nothing to build (Fri 18 teachers live, Sat 19 free; D23 manger due in the Sat 19/Tue 22 run) · D27 holiday batch 1: three drafts (Tue 22 family portraits, Wed 23 waiting, Fri 25 feasts), waiting for Admin
 - 2026-12-17 · Claude · feedback card context (043) + report button on enlarged pictures · deployed. Proposed next: picture rule (2000 px target, 1600 min) and likes/Favourites gallery, waiting for Admin
 - 2026-12-17 · Claude · likes + Favourites (044) · deployed · next: picture quality rule
 - 2026-12-17 · Claude · picture quality (task 70): rule + check, 36 base-deck pictures and 92 pack pictures at 1600–2000 px, 64 exceptions, 4 pending → 70b · deployed
