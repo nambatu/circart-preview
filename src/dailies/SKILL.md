@@ -36,6 +36,7 @@ Everything lives in the GitHub repo **nambatu/circart-preview** (public): storie
 - **One normal day in between (Admin, 30 Nov, standing rule):** never put two story days back to back; always leave at least one normal random daily between them. Suggest dates that way.
 - **Holiday exception (Admin, 17 Dec 2026):** from **Tue 22 Dec 2026 to Wed 6 Jan 2027** there is a story **every day** (the spacing rule pauses). Write drafts in batches of 3–4 per run for Admin to approve together, and build the next approved days in the same run (soonest date first). Plan and status: the holiday calendar in `ideas.md`.
 - At least six cards to place (Admin, 12 Nov): fewer is generally not much fun.
+- **A seventh when it's good (Admin, 17 Dec, standing rule):** if a draft has only six cards to place and a really good extra work fits the theme, the years and the order rules, add it (two sources for its year as always). If nothing good turns up, leave it at six; don't add a weak card just to fill the slot.
 - **Questions after each card (Admin, 14 Nov):** normally the player is asked who painted the card and which style it is. When every card is by the same painter (an artist's life), set `"artist_bonus": false` and `"movement_bonus": false` in the theme; when all cards share one style, set `"movement_bonus": false`. `check_story.py` stops a one-painter story without it.
 - Length: whatever the story needs, 3–30 cards ("sometimes shortness is the sweetest").
 

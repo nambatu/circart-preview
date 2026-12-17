@@ -10,6 +10,7 @@ Admin (6 Nov 2026, later): "if you have the time you can plan days ahead but the
 - **Outro** on the results screen: how the story ends.
 - **The order must not be chronological** (otherwise every card goes to the right end of the timeline): the red thread is a walk, a story or a theme, and the years jump. At most two rising years in a row.
 - **At least six cards to place (Admin, 12 Nov):** fewer than six is generally not much fun.
+- **A seventh when it's good (Admin, 17 Dec, standing rule):** at six cards, add a seventh if a really good one fits; otherwise don't bother.
 - **The chapter is the only text players read after a card (Admin, 13 Nov):** story dailies hide the card trivia (roadmap task 53), so each chapter carries the story on its own. Make it red-lined and interesting: what happened, why it mattered, a surprising turn, and a lead into the next card. Leave out mundane facts (sizes, materials, which room it hangs in) unless they are part of the story. Still fill `trivia`/`trivia_de` (the Gallery and other modes show them), but never repeat it in the chapter.
 - **Nude art is not explicit (Admin, 15 Nov):** "It's art." **Sexual scenes and titles are fine too (Admin, 24 Nov): never swap, leave out or flag a work for that.** Only mark `explicit: true` for what Admin calls explicit (like the Bacon cards).
 - **Photos from the web are fine (Admin, 15 Nov):** if Commons has no photo of a work, use a good photo from another site (museum, auction house, a reliable art site) as `image_source`; the pack-images Action downloads any URL. Credit honestly.
