@@ -2498,24 +2498,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:La_nevada%2C_Francisco_de_Goya.jpg"
  },
  {
-  "key": "h3k5qgjbhy",
-  "urls": [
-   "https://commons.wikimedia.org/wiki/Special:FilePath/William_hogarth%2C_i_bambini_graham%2C_1742%2C_01.jpg?width=1280",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/William_hogarth%2C_i_bambini_graham%2C_1742%2C_01.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/William_hogarth%2C_i_bambini_graham%2C_1742%2C_01.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:William_hogarth%2C_i_bambini_graham%2C_1742%2C_01.jpg"
- },
- {
-  "key": "2ebtwjjnmg",
-  "urls": [
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna%2C_Camera_degli_Sposi%2C_1465-74%2C_parete_della_Corte.jpg?width=1280",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna%2C_Camera_degli_Sposi%2C_1465-74%2C_parete_della_Corte.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna%2C_Camera_degli_Sposi%2C_1465-74%2C_parete_della_Corte.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna%2C_Camera_degli_Sposi%2C_1465-74%2C_parete_della_Corte.jpg"
- },
- {
   "key": "et65v3382z",
   "urls": [
    "https://en.wikipedia.org/wiki/Special:FilePath/Family_of_Saltimbanques.JPG",
@@ -2559,5 +2541,23 @@
    "https://www.arthistoryproject.com/site/assets/files/19969/frida-kahlo-my-grandparents-my-parents-and-i-family-tree-1936-trivium-art-history.800x0.jpg"
   ],
   "page": "https://www.moma.org/collection/works/78784"
+ },
+ {
+  "key": "h3k5qgjbhy",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_047.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_047.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William_Hogarth_047.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:William_Hogarth_047.jpg"
+ },
+ {
+  "key": "2ebtwjjnmg",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna_-_Camera_picta%2C_la_corte_01.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna_-_Camera_picta%2C_la_corte_01.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_Mantegna_-_Camera_picta%2C_la_corte_01.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_Camera_picta%2C_la_corte_01.jpg"
  }
 ]
