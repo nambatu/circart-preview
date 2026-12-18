@@ -3064,5 +3064,88 @@
             }
         ],
         "story": "kandinsky"
+    },
+    {
+        "date": "2026-12-17",
+        "cards": [
+            {
+                "id": "2sekd8bwhn",
+                "year": 1669,
+                "title": "The Return of the Prodigal Son",
+                "artist": "Rembrandt",
+                "position": 0
+            },
+            {
+                "id": "aa4sbjjjav",
+                "year": 1427,
+                "title": "Holy Trinity",
+                "artist": "Masaccio",
+                "position": 1
+            },
+            {
+                "id": "zxbyc8cc3e",
+                "year": 1830,
+                "title": "Liberty Leading the People",
+                "artist": "Eugène Delacroix",
+                "position": 2
+            },
+            {
+                "id": "njshsg2ruj",
+                "year": 1947,
+                "title": "Man Pointing",
+                "artist": "Alberto Giacometti",
+                "position": 3
+            },
+            {
+                "id": "4jk73maxda",
+                "year": 1965,
+                "title": "Infinity Mirror Room - Phalli's Field",
+                "artist": "Yayoi Kusama",
+                "position": 4
+            },
+            {
+                "id": "xs8xx9jzr9",
+                "year": 1533,
+                "title": "The Ambassadors",
+                "artist": "Hans Holbein the Younger",
+                "position": 5
+            },
+            {
+                "id": "srvtypj2uq",
+                "year": 1927,
+                "title": "Portrait of the Journalist Sylvia von Harden",
+                "artist": "Otto Dix",
+                "position": 6
+            },
+            {
+                "id": "znkdn2d4s7",
+                "year": 1943,
+                "title": "Freedom from Want",
+                "artist": "Norman Rockwell",
+                "position": 7
+            },
+            {
+                "id": "q2shkr92nx",
+                "year": 1490,
+                "title": "An Old Man and His Grandson",
+                "artist": "Domenico Ghirlandaio",
+                "position": 8
+            },
+            {
+                "id": "krk2gcpyer",
+                "year": 1926,
+                "title": "Bird in Space",
+                "artist": "Constantin Brâncuși",
+                "position": 9
+            },
+            {
+                "id": "sne9z8b57s",
+                "year": 1624,
+                "title": "The Laughing Cavalier",
+                "artist": "Frans Hals",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
