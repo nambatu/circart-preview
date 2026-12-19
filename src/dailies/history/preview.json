@@ -3147,5 +3147,74 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-18",
+        "cards": [
+            {
+                "id": "8d3txy4jev",
+                "year": 1622,
+                "title": "The Prophet Balaam and the Ass",
+                "artist": "Pieter Lastman",
+                "position": 0
+            },
+            {
+                "id": "xpy7s8tb9j",
+                "year": 1872,
+                "title": "Pollice Verso",
+                "artist": "Jean-Léon Gérôme",
+                "position": 1
+            },
+            {
+                "id": "hz8ysujs6d",
+                "year": 1482,
+                "title": "The Delivery of the Keys",
+                "artist": "Pietro Perugino",
+                "position": 2
+            },
+            {
+                "id": "3t7cgm4kug",
+                "year": 1959,
+                "title": "Monogram",
+                "artist": "Robert Rauschenberg",
+                "position": 3
+            },
+            {
+                "id": "2vtjnewwfh",
+                "year": 1626,
+                "title": "Balaam and the Ass",
+                "artist": "Rembrandt",
+                "position": 4
+            },
+            {
+                "id": "s9ktetuzgy",
+                "year": 1875,
+                "title": "The Gross Clinic",
+                "artist": "Thomas Eakins",
+                "position": 5
+            },
+            {
+                "id": "nxwsnx2h3z",
+                "year": 1504,
+                "title": "The Marriage of the Virgin",
+                "artist": "Raphael",
+                "position": 6
+            },
+            {
+                "id": "8w7najgmfe",
+                "year": 1964,
+                "title": "Study for Homage to the Square: Departing in Yellow",
+                "artist": "Josef Albers",
+                "position": 7
+            },
+            {
+                "id": "fjm76rws6e",
+                "year": 1654,
+                "title": "The Goldfinch",
+                "artist": "Carel Fabritius",
+                "position": 8
+            }
+        ],
+        "story": "teachers"
     }
 ]
