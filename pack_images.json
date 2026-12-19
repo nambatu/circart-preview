@@ -2606,15 +2606,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Mystische_Geburt_1500.jpg"
  },
  {
-  "key": "dudfkzre2b",
-  "urls": [
-   "https://dams.birminghammuseums.org.uk/asset-bank/servlet/file?contentDispositionFilename=abt_1961964306268023295MjY3MjEx.jpg&signature=44792b61583461744970343932736d4d48303657426d53376e5a6b756a74496c64666f32486e4d71596a534a48544b48476d4651386f683379443632456e4746714b757938456d77736165482f4d412f6442327954646c75326e4b664444717a63553367654b4853566c303d&contentDisposition=inline&lastModified=2024-03-20T13:37:39.600Z&contentIdentifier=c48/gcrVvtP7PVSZ6go64cuPyaX4Jk9w.jpg&contentStoreIdentifier=3",
-   "https://dams.birminghammuseums.org.uk/asset-bank/action/viewAsset?id=35373",
-   "https://dams.birminghammuseums.org.uk/asset-bank/servlet/file?contentDispositionFilename=abt_1961964306268023295MjY3MjEx.jpg&signature=44792b61583461744970343932736d4d48303657426d53376e5a6b756a74496c64666f32486e4d71596a534a48544b48476d4651386f683379443632456e4746714b757938456d77736165482f4d412f6442327954646c75326e4b664444717a63553367654b4853566c303d&contentDisposition=inline&lastModified=2024-03-20T13:37:39.600Z&contentIdentifier=c48/gcrVvtP7PVSZ6go64cuPyaX4Jk9w.jpg&contentStoreIdentifier=3"
-  ],
-  "page": "https://dams.birminghammuseums.org.uk/asset-bank/action/viewAsset?id=35373"
- },
- {
   "key": "t4k4x4zuya",
   "urls": [
    "https://commons.wikimedia.org/wiki/Special:FilePath/Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg?width=1280",
@@ -2622,5 +2613,14 @@
    "https://commons.wikimedia.org/wiki/Special:FilePath/Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg?width=1280"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg"
+ },
+ {
+  "key": "dudfkzre2b",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Burne-Jones_Star_of_Bethlehem.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Burne-Jones_Star_of_Bethlehem.jpg",
+   "https://victorianweb.org/victorian/painting/bj/wc/8b.jpg"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_Star_of_Bethlehem.jpg"
  }
 ]
