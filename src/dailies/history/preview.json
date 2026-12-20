@@ -3216,5 +3216,88 @@
             }
         ],
         "story": "teachers"
+    },
+    {
+        "date": "2026-12-19",
+        "cards": [
+            {
+                "id": "gccztcnvs3",
+                "year": 1948,
+                "title": "Number 5, 1948",
+                "artist": "Jackson Pollock",
+                "position": 0
+            },
+            {
+                "id": "srapcupy3s",
+                "year": 1339,
+                "title": "The Allegory of Good and Bad Government",
+                "artist": "Ambrogio Lorenzetti",
+                "position": 1
+            },
+            {
+                "id": "4jk73maxda",
+                "year": 1965,
+                "title": "Infinity Mirror Room - Phalli's Field",
+                "artist": "Yayoi Kusama",
+                "position": 2
+            },
+            {
+                "id": "xmmx5sq9ua",
+                "year": 1823,
+                "title": "Saturn Devouring His Son",
+                "artist": "Francisco Goya",
+                "position": 3
+            },
+            {
+                "id": "2fa6jjjb5v",
+                "year": 1873,
+                "title": "Barge Haulers on the Volga",
+                "artist": "Ilya Repin",
+                "position": 4
+            },
+            {
+                "id": "7n4cevm34h",
+                "year": 1929,
+                "title": "The Treachery of Images",
+                "artist": "René Magritte",
+                "position": 5
+            },
+            {
+                "id": "zacxuhytdt",
+                "year": 1863,
+                "title": "Olympia",
+                "artist": "Édouard Manet",
+                "position": 6
+            },
+            {
+                "id": "x9qzfzfcgs",
+                "year": 1912,
+                "title": "Nude Descending a Staircase, No. 2",
+                "artist": "Marcel Duchamp",
+                "position": 7
+            },
+            {
+                "id": "42a8tgqmmq",
+                "year": 1937,
+                "title": "Guernica",
+                "artist": "Pablo Picasso",
+                "position": 8
+            },
+            {
+                "id": "428zyfpvkh",
+                "year": 1963,
+                "title": "Whaam!",
+                "artist": "Roy Lichtenstein",
+                "position": 9
+            },
+            {
+                "id": "f6cv64e37s",
+                "year": 1970,
+                "title": "Spiral Jetty",
+                "artist": "Robert Smithson",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
