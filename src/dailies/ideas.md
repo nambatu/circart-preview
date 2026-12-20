@@ -104,12 +104,12 @@ Themes below are Claude's proposal of 17 Dec (status "proposed" until Admin appr
 |---|---|---|
 | Mon 21 Dec | White as snow? | live |
 | Tue 22 Dec | The whole family / Die ganze Familie (family portraits) | approved 17 Dec (D28) · **built and live 18 Dec** |
-| Wed 23 Dec | The art of waiting / Die Kunst des Wartens | approved 17 Dec (D29) |
+| Wed 23 Dec | The art of waiting / Die Kunst des Wartens | approved 17 Dec (D29) · **built and live 20 Dec** |
 | Thu 24 Dec | Who comes to the manger? | approved (D23) · **built and live 19 Dec** |
 | Fri 25 Dec | Come to the table / Alle an den Tisch (feasts) | approved 17 Dec (D30) |
 | Sat 26 Dec | The first stone (St Stephen) | approved (D26) |
 | Sun 27 Dec | Cats in art / Katzen in der Kunst | drafted 19 Dec, waiting (`drafts/draft-2026-12-19-cats.md`) |
-| Mon 28 Dec | On the run / Auf der Flucht (Flight into Egypt, Holy Innocents' Day) | proposed |
+| Mon 28 Dec | On the run / Auf der Flucht (Flight into Egypt, Holy Innocents' Day) | drafted 20 Dec, waiting (`drafts/draft-2026-12-20-flight.md`) |
 | Tue 29 Dec | On the ice / Aufs Eis (skating: Avercamp, Raeburn's skating minister) | proposed |
 | Wed 30 Dec | Child's play / Kinderspiele (games and toys: Bruegel's Children's Games, Chardin) | proposed |
 | Thu 31 Dec | Midnight | approved (D25) |
@@ -163,4 +163,6 @@ Order of drafting: 22 + 23 + 25 first (22 must be live before midnight Mon 21), 
   **Admin 17 Dec: all three approved; one deck + one pack card on the family day is fine; "add a seventh if it is a good one, if not don't bother"** → George Tooker's The Waiting Room (SAAM, 1959) added as card 2 of waiting, the Bayeux Tapestry feast scene (about 1070) added as card 7 of the feast. Build plan: Fri 18 run → D28 family (Tue 22); Sat 19 → D23 manger; Sun 20 → D29 waiting; Mon 21 → D30 feast; then D26 Stephen by Thu 24.
 - 2026-12-19 (story-daily run) · "Cats in art / Katzen in der Kunst" (holiday batch 2, start card + 6, seven artists, **Sun 27 Dec**; full draft in `drafts/draft-2026-12-19-cats.md`) · **waiting for Admin**. Goya's Manuel Osorio (start), Hiroshige's Asakusa cat, Ghirlandaio's San Marco Last Supper (cat behind Judas), Marc's Two Cats, Chardin's The Ray (deck), Picasso's Cat Catching a Bird, Renoir's Julie Manet with Cat. Years checked with two sources each; marked chapter facts need a second source at build. Only one draft this run (the run built D23); Mon 28 – Wed 30 still to draft.
   - D23 manger → **built and live 19 Dec** (`2026-12-24-manger.json`).
+  - D29 waiting → **built and live 20 Dec** (`2026-12-23-waiting.json`, start card + 7 incl. Tooker; Tooker 1959 from SAAM + Artchive; Caillebotte trivia keeps only Getty-sourced facts).
+- 2026-12-20 (story-daily run) · "On the run / Auf der Flucht" (holiday batch 2, Flight into Egypt for Holy Innocents' Day, start card + 6, seven artists, **Mon 28 Dec**; full draft in `drafts/draft-2026-12-20-flight.md`) · **waiting for Admin**. Elsheimer's night flight (start), Giotto (Scrovegni), Tanner (the Met, 1923), Gentile da Fabriano's Strozzi predella, Runge's Rest on the Flight, Bruegel (Courtauld), Domenico Tiepolo's Würzburg etching. Runge chapter facts and his second year source to confirm at build.
 - Thu 3 + Sat 5 Dec: no story, normal random daily (spacing rule). St Nicholas (Sun 6) built in the Thu 3 run ✅. Next build: "Who counts as all?" (Thu 10) in the Sat 5 or Mon 7 run. No new draft on 30 Nov (the run built the nudes story instead).
