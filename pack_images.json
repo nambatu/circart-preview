@@ -2651,15 +2651,6 @@
   "page": "https://americanart.si.edu/node/33765"
  },
  {
-  "key": "9s87fdje7d",
-  "urls": [
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_in_the_Temple_DSC6899.jpg?width=1280",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_in_the_Temple_DSC6899.jpg",
-   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_in_the_Temple_DSC6899.jpg?width=1280"
-  ],
-  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Simeon_in_the_Temple_DSC6899.jpg"
- },
- {
   "key": "ys962rbrmr",
   "urls": [
    "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Caillebotte_-_Jeune_homme_%C3%A0_sa_fen%C3%AAtre_%28B_32%29.jpg?width=1280",
@@ -2694,5 +2685,14 @@
    "https://commons.wikimedia.org/wiki/Special:FilePath/The_Doctor_Luke_Fildes_crop.jpg?width=1280"
   ],
   "page": "https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg"
+ },
+ {
+  "key": "9s87fdje7d",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_und_das_Jesuskind.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_und_das_Jesuskind.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Simeon_und_das_Jesuskind.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Simeon_und_das_Jesuskind.jpg"
  }
 ]
