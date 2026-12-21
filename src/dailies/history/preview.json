@@ -3299,5 +3299,88 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-20",
+        "cards": [
+            {
+                "id": "uvmtxxutgk",
+                "year": 1781,
+                "title": "The Nightmare",
+                "artist": "Henry Fuseli",
+                "position": 0
+            },
+            {
+                "id": "t4apnjmvss",
+                "year": 1899,
+                "title": "Nuda Veritas",
+                "artist": "Gustav Klimt",
+                "position": 1
+            },
+            {
+                "id": "q2jjd9pacq",
+                "year": 1951,
+                "title": "Christ of Saint John of the Cross",
+                "artist": "Salvador Dalí",
+                "position": 2
+            },
+            {
+                "id": "8rkjg2zf4h",
+                "year": 2002,
+                "title": "Girl with Balloon",
+                "artist": "Banksy",
+                "position": 3
+            },
+            {
+                "id": "vzqf4tt92j",
+                "year": 1600,
+                "title": "The Calling of Saint Matthew",
+                "artist": "Caravaggio",
+                "position": 4
+            },
+            {
+                "id": "sne9z8b57s",
+                "year": 1624,
+                "title": "The Laughing Cavalier",
+                "artist": "Frans Hals",
+                "position": 5
+            },
+            {
+                "id": "ystbdcxdmc",
+                "year": 1850,
+                "title": "A Burial at Ornans",
+                "artist": "Gustave Courbet",
+                "position": 6
+            },
+            {
+                "id": "xs8xx9jzr9",
+                "year": 1533,
+                "title": "The Ambassadors",
+                "artist": "Hans Holbein the Younger",
+                "position": 7
+            },
+            {
+                "id": "g6vx5k7rdm",
+                "year": 1893,
+                "title": "The Scream",
+                "artist": "Edvard Munch",
+                "position": 8
+            },
+            {
+                "id": "awwyrhgtu6",
+                "year": 2007,
+                "title": "For the Love of God",
+                "artist": "Damien Hirst",
+                "position": 9
+            },
+            {
+                "id": "k6tt9v9yvp",
+                "year": 1930,
+                "title": "American Gothic",
+                "artist": "Grant Wood",
+                "position": 10
+            }
+        ],
+        "story": null
     }
 ]
