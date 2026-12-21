@@ -108,8 +108,8 @@ Themes below are Claude's proposal of 17 Dec (status "proposed" until Admin appr
 | Thu 24 Dec | Who comes to the manger? | approved (D23) · **built and live 19 Dec** |
 | Fri 25 Dec | Come to the table / Alle an den Tisch (feasts) | approved 17 Dec (D30) |
 | Sat 26 Dec | The first stone (St Stephen) | approved (D26) |
-| Sun 27 Dec | Cats in art / Katzen in der Kunst | drafted 19 Dec, waiting (`drafts/draft-2026-12-19-cats.md`) |
-| Mon 28 Dec | On the run / Auf der Flucht (Flight into Egypt, Holy Innocents' Day) | drafted 20 Dec, waiting (`drafts/draft-2026-12-20-flight.md`) |
+| Sun 27 Dec | Cats in art / Katzen in der Kunst | approved 21 Dec (D31) |
+| Mon 28 Dec | On the run / Auf der Flucht (Flight into Egypt, Holy Innocents' Day) | approved 21 Dec (D32) |
 | Tue 29 Dec | On the ice / Aufs Eis (skating: Avercamp, Raeburn's skating minister) | proposed |
 | Wed 30 Dec | Child's play / Kinderspiele (games and toys: Bruegel's Children's Games, Chardin) | proposed |
 | Thu 31 Dec | Midnight | approved (D25) |
@@ -165,4 +165,5 @@ Order of drafting: 22 + 23 + 25 first (22 must be live before midnight Mon 21), 
   - D23 manger → **built and live 19 Dec** (`2026-12-24-manger.json`).
   - D29 waiting → **built and live 20 Dec** (`2026-12-23-waiting.json`, start card + 7 incl. Tooker; Tooker 1959 from SAAM + Artchive; Caillebotte trivia keeps only Getty-sourced facts).
 - 2026-12-20 (story-daily run) · "On the run / Auf der Flucht" (holiday batch 2, Flight into Egypt for Holy Innocents' Day, start card + 6, seven artists, **Mon 28 Dec**; full draft in `drafts/draft-2026-12-20-flight.md`) · **waiting for Admin**. Elsheimer's night flight (start), Giotto (Scrovegni), Tanner (the Met, 1923), Gentile da Fabriano's Strozzi predella, Runge's Rest on the Flight, Bruegel (Courtauld), Domenico Tiepolo's Würzburg etching. Runge chapter facts and his second year source to confirm at build.
+  **Admin 21 Dec: "All approved"** → "Cats in art" approved as drafted for **Sun 27** (Chardin's chapter as drafted, Picasso from a web photo) → D31; "On the run" approved for **Mon 28** (six cards, a seventh only if a really good one turns up; Tanner's Met sketch fine) → D32. Build plan: Mon 21 → D30 feast (Fri 25); Tue 22 → D26 Stephen (Sat 26); Wed 23 → D31 cats (Sun 27); Thu 24 → D32 flight (Mon 28). Drafts still needed: Tue 29, Wed 30, Fri 1 – Wed 6 Jan.
 - Thu 3 + Sat 5 Dec: no story, normal random daily (spacing rule). St Nicholas (Sun 6) built in the Thu 3 run ✅. Next build: "Who counts as all?" (Thu 10) in the Sat 5 or Mon 7 run. No new draft on 30 Nov (the run built the nudes story instead).
