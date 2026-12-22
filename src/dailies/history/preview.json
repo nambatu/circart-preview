@@ -3382,5 +3382,67 @@
             }
         ],
         "story": null
+    },
+    {
+        "date": "2026-12-21",
+        "cards": [
+            {
+                "id": "jvsj72tfa9",
+                "year": 1811,
+                "title": "Winter Landscape",
+                "artist": "Caspar David Friedrich",
+                "position": 0
+            },
+            {
+                "id": "y6khez2m9d",
+                "year": 1565,
+                "title": "Hunters in the Snow",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 1
+            },
+            {
+                "id": "98nkh5jn8e",
+                "year": 1869,
+                "title": "The Magpie",
+                "artist": "Claude Monet",
+                "position": 2
+            },
+            {
+                "id": "ndb7f33zww",
+                "year": 1416,
+                "title": "Très Riches Heures: February",
+                "artist": "Limbourg Brothers",
+                "position": 3
+            },
+            {
+                "id": "ztqr4xbkan",
+                "year": 1946,
+                "title": "Winter 1946",
+                "artist": "Andrew Wyeth",
+                "position": 4
+            },
+            {
+                "id": "ndumhhefft",
+                "year": 1833,
+                "title": "Evening Snow at Kanbara",
+                "artist": "Utagawa Hiroshige",
+                "position": 5
+            },
+            {
+                "id": "74mahaw8pa",
+                "year": 1888,
+                "title": "Landscape with Snow",
+                "artist": "Vincent van Gogh",
+                "position": 6
+            },
+            {
+                "id": "e4w56326d6",
+                "year": 1786,
+                "title": "The Snowstorm (Winter)",
+                "artist": "Francisco de Goya",
+                "position": 7
+            }
+        ],
+        "story": "snow"
     }
 ]
