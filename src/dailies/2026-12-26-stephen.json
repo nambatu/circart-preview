@@ -31,12 +31,12 @@
    "tier": 2,
    "tier_label": "known",
    "artist_died": 1669,
-   "trivia": "Rembrandt painted it in Leiden, where he had just set up on his own after training with Pieter Lastman in Amsterdam.",
-   "trivia_de": "Rembrandt malte es in Leiden, wo er sich gerade selbstständig gemacht hatte, nach seiner Lehre bei Pieter Lastman in Amsterdam.",
+   "trivia": "The strong contrast of light and shadow shows the influence of Caravaggio and Adam Elsheimer.",
+   "trivia_de": "Der starke Gegensatz von Licht und Schatten zeigt den Einfluss von Caravaggio und Adam Elsheimer.",
    "license": "Public domain",
-   "wiki": "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen_(Rembrandt)",
+   "wiki": "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen",
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen_(Rembrandt)",
+    "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen",
     "https://rembrandtdatabase.org"
    ],
    "credit": "Rembrandt, Musée des Beaux-Arts de Lyon, via Wikimedia Commons, public domain",
@@ -44,8 +44,8 @@
    "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_150.jpg",
    "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_150.jpg?width=1280",
    "commons_page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_150.jpg",
-   "chapter": "Find Stephen kneeling in the middle in his red robe, hands raised, eyes lifted to the sky. All around him men heave heavy stones over their heads, and on the left a rider in red on a dark horse simply watches. Now look just above Stephen's head. The face there is very likely the painter himself, slipped into the crowd. This is the first picture Rembrandt signed and dated.",
-   "chapter_de": "Such Stephanus, der in der Mitte in seinem roten Gewand kniet, die Hände erhoben, den Blick zum Himmel. Rundherum stemmen Männer schwere Steine über ihre Köpfe, und links schaut ein Reiter in Rot auf einem dunklen Pferd einfach zu. Jetzt schau knapp über Stephanus’ Kopf. Das Gesicht dort ist sehr wahrscheinlich der Maler selbst, mitten in die Menge geschmuggelt. Es ist das erste Bild, das Rembrandt signiert und datiert hat."
+   "chapter": "Find Stephen kneeling in his red robe, one hand raised, eyes lifted to the sky. All around him men heave heavy stones over their heads. Now look up to the little hill behind them: the seated man has their coats in his lap. That's Saul, who will one day become the apostle Paul. Then look for the face just above Stephen's head. It seems to be the painter himself, slipped into the crowd. This is the first picture Rembrandt signed and dated.",
+   "chapter_de": "Such Stephanus, der in seinem roten Gewand kniet, eine Hand erhoben, den Blick zum Himmel. Rundherum stemmen Männer schwere Steine über ihre Köpfe. Jetzt schau hinauf zu dem kleinen Hügel dahinter: Der sitzende Mann hat ihre Mäntel auf dem Schoß. Das ist Saulus, der eines Tages der Apostel Paulus wird. Dann such das Gesicht knapp über Stephanus’ Kopf. Es ist wohl der Maler selbst, mitten in die Menge geschmuggelt. Es ist das erste Bild, das Rembrandt signiert und datiert hat."
   },
   {
    "explicit": false,
@@ -99,13 +99,14 @@
    "tier": 3,
    "tier_label": "obscure",
    "artist_died": 1863,
-   "trivia": "Delacroix also painted the same scene as a big altarpiece, which hangs in Arras in northern France.",
-   "trivia_de": "Delacroix malte dieselbe Szene auch als großes Altarbild, das in Arras in Nordfrankreich hängt.",
+   "trivia": "Delacroix also painted the same scene in another picture, which hangs in Arras in northern France.",
+   "trivia_de": "Delacroix malte dieselbe Szene auch in einem anderen Bild, das in Arras in Nordfrankreich hängt.",
    "license": "CC BY-SA 4.0",
    "wiki": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix",
    "sources": [
     "https://barber.org.uk/eugene-delacroix-1798-1863/",
-    "https://batch.artuk.org/discover/artworks/saint-stephen-borne-away-by-his-disciples-33112"
+    "https://batch.artuk.org/discover/artworks/saint-stephen-borne-away-by-his-disciples-33112",
+    "https://www.pubhist.com/w21575"
    ],
    "credit": "Eugène Delacroix, Barber Institute of Fine Arts, via Wikimedia Commons, CC BY-SA 4.0",
    "image_source": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Delacroix_-_Saint_Stephen_Borne_Away_by_his_Disciples%2C_1862.jpg",
@@ -133,21 +134,22 @@
    "tier": 3,
    "tier_label": "obscure",
    "artist_died": 1337,
-   "trivia": "The English art historian Herbert Horne bought the panel and left it, with his whole house and collection, to the city of Florence.",
-   "trivia_de": "Der englische Kunsthistoriker Herbert Horne kaufte die Tafel und vermachte sie mit seinem ganzen Haus und seiner Sammlung der Stadt Florenz.",
+   "trivia": "The English art historian Herbert Horne bought the panel at an auction in London and recognised it as a Giotto. His house in Florence is now the Museo Horne.",
+   "trivia_de": "Der englische Kunsthistoriker Herbert Horne kaufte die Tafel bei einer Auktion in London und erkannte sie als Giotto. Sein Haus in Florenz ist heute das Museo Horne.",
    "license": "Public domain",
    "wiki": "https://en.wikipedia.org/wiki/Saint_Stephen_(Giotto)",
    "sources": [
     "https://en.wikipedia.org/wiki/Saint_Stephen_(Giotto)",
-    "https://www.bridgemanimages.com"
+    "https://www.thehistoryofart.org/giotto/saint-stephen/",
+    "https://en.wikipedia.org/wiki/Museo_Horne"
    ],
    "credit": "Giotto, Museo Horne, Florence, via Wikimedia Commons, public domain",
    "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Giotto_di_Bondone_082.jpg/1280px-Giotto_di_Bondone_082.jpg",
    "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone_082.jpg",
    "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone_082.jpg?width=1280",
    "commons_page": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_082.jpg",
-   "chapter": "Look for the two pale stones resting on his head, small and neat like part of his hairstyle. Stephen wears a deacon's robe and holds a big red book in his hands. There is no story here, just gold all around him and a face you can almost touch. This panel was once one part of a larger altarpiece, and its other pieces are scattered across several museums.",
-   "chapter_de": "Such die zwei hellen Steine auf seinem Kopf, klein und ordentlich, fast wie ein Teil der Frisur. Stephanus trägt das Gewand eines Diakons und hält ein großes rotes Buch in den Händen. Hier wird keine Geschichte erzählt, nur Gold rundherum und ein Gesicht, das man fast berühren könnte. Die Tafel war einmal Teil eines größeren Altars, und seine anderen Teile sind heute auf mehrere Museen verstreut."
+   "chapter": "Look for the pale stones resting on his head, small and neat like part of his hairstyle. Stephen wears a deacon's robe and holds a big red book in his hands. There is no story here, just gold all around him and a face you can almost touch. This panel was once part of a larger altarpiece. Its companions may be hanging in Washington and in the French abbey of Chaalis today, but nobody has proved it.",
+   "chapter_de": "Such die hellen Steine auf seinem Kopf, klein und ordentlich, fast wie ein Teil der Frisur. Stephanus trägt das Gewand eines Diakons und hält ein großes rotes Buch in den Händen. Hier wird keine Geschichte erzählt, nur Gold rundherum und ein Gesicht, das man fast berühren könnte. Die Tafel war einmal Teil eines größeren Altars. Die Gegenstücke hängen heute vielleicht in Washington und in der französischen Abtei Chaalis, aber bewiesen hat das noch niemand."
   },
   {
    "explicit": false,
@@ -195,21 +197,22 @@
    "title": "The Stoning of Saint Stephen",
    "artist": "Vittore Carpaccio",
    "year": 1520,
-   "date_note": "1520 according to the Staatsgalerie Stuttgart and the Visual Commentary on Scripture; some older accounts date the whole cycle 1511–14.",
+   "date_note": "1520 according to the Visual Commentary on Scripture (King's College London) and the Web Gallery of Art.",
    "movement": "Venetian Renaissance",
    "medium": "oil on canvas",
    "location": "Staatsgalerie Stuttgart",
    "tier": 3,
    "tier_label": "obscure",
    "artist_died": 1526,
-   "trivia": "Stuttgart bought the canvas in 1852 together with the Barbini-Breganze collection from Venice.",
-   "trivia_de": "Stuttgart kaufte die Leinwand 1852 zusammen mit der Sammlung Barbini-Breganze aus Venedig.",
+   "trivia": "The canvas came to Stuttgart in 1852 together with the Barbini-Breganze collection.",
+   "trivia_de": "Die Leinwand kam 1852 zusammen mit der Sammlung Barbini-Breganze nach Stuttgart.",
    "license": "Public domain",
    "wiki": "https://en.wikipedia.org/wiki/Vittore_Carpaccio",
    "sources": [
     "https://thevcs.org/stoning-stephen",
     "https://4enoch.org/wiki5/index.php/Stories_from_the_Life_of_St._Stephen_(1511-1520_Carpaccio),_art",
-    "https://pinacotecabrera.org/en/?p=493"
+    "https://pinacotecabrera.org/en/?p=493",
+    "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_084.jpg"
    ],
    "credit": "Vittore Carpaccio, Staatsgalerie Stuttgart, via Wikimedia Commons, public domain",
    "image_source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Carpaccio_-_Die_Steinigung_des_heiligen_Stephanus%2C_1520%2C_311.jpg",
@@ -237,8 +240,8 @@
    "tier": 3,
    "tier_label": "obscure",
    "artist_died": 1690,
-   "trivia": "For almost a hundred years the Paris goldsmiths gave Notre-Dame a large painting every May; these pictures are called the \"Mays\".",
-   "trivia_de": "Fast hundert Jahre lang schenkten die Pariser Goldschmiede Notre-Dame jeden Mai ein großes Gemälde; diese Bilder heißen die „Mays“.",
+   "trivia": "The Paris goldsmiths paid for a whole series of large paintings for Notre-Dame. They are called the \"Mays\".",
+   "trivia_de": "Die Pariser Goldschmiede bezahlten eine ganze Reihe großer Gemälde für Notre-Dame. Man nennt sie die „Mays“.",
    "license": "Public domain",
    "wiki": "https://en.wikipedia.org/wiki/May_(painting)",
    "sources": [
