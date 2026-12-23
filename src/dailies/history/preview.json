@@ -3444,5 +3444,67 @@
             }
         ],
         "story": "snow"
+    },
+    {
+        "date": "2026-12-22",
+        "cards": [
+            {
+                "id": "h3k5qgjbhy",
+                "year": 1742,
+                "title": "The Graham Children",
+                "artist": "William Hogarth",
+                "position": 0
+            },
+            {
+                "id": "2ebtwjjnmg",
+                "year": 1474,
+                "title": "Camera degli Sposi: the Court Scene",
+                "artist": "Andrea Mantegna",
+                "position": 1
+            },
+            {
+                "id": "et65v3382z",
+                "year": 1905,
+                "title": "Family of Saltimbanques",
+                "artist": "Pablo Picasso",
+                "position": 2
+            },
+            {
+                "id": "75gxvmx6kt",
+                "year": 1656,
+                "title": "Las Meninas",
+                "artist": "Diego Velázquez",
+                "position": 3
+            },
+            {
+                "id": "sx8deg92xz",
+                "year": 1800,
+                "title": "Charles IV of Spain and His Family",
+                "artist": "Francisco de Goya",
+                "position": 4
+            },
+            {
+                "id": "cprmuvs2qj",
+                "year": 1528,
+                "title": "Portrait of the Artist's Family",
+                "artist": "Hans Holbein the Younger",
+                "position": 5
+            },
+            {
+                "id": "26paec8p4r",
+                "year": 1936,
+                "title": "My Grandparents, My Parents, and I (Family Tree)",
+                "artist": "Frida Kahlo",
+                "position": 6
+            },
+            {
+                "id": "9vvsxkeu7e",
+                "year": 1867,
+                "title": "The Family Reunion",
+                "artist": "Frédéric Bazille",
+                "position": 7
+            }
+        ],
+        "story": "family"
     }
 ]
