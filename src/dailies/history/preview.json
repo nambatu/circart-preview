@@ -3506,5 +3506,67 @@
             }
         ],
         "story": "family"
+    },
+    {
+        "date": "2026-12-23",
+        "cards": [
+            {
+                "id": "uefkhre9hj",
+                "year": 1822,
+                "title": "Woman at a Window",
+                "artist": "Caspar David Friedrich",
+                "position": 0
+            },
+            {
+                "id": "pdfwqqztev",
+                "year": 1509,
+                "title": "Penelope with the Suitors",
+                "artist": "Pintoricchio",
+                "position": 1
+            },
+            {
+                "id": "rezhmd5gaa",
+                "year": 1959,
+                "title": "The Waiting Room",
+                "artist": "George Tooker",
+                "position": 2
+            },
+            {
+                "id": "9s87fdje7d",
+                "year": 1669,
+                "title": "Simeon in the Temple",
+                "artist": "Rembrandt",
+                "position": 3
+            },
+            {
+                "id": "ys962rbrmr",
+                "year": 1876,
+                "title": "Young Man at His Window",
+                "artist": "Gustave Caillebotte",
+                "position": 4
+            },
+            {
+                "id": "5uua874dgp",
+                "year": 1851,
+                "title": "Mariana",
+                "artist": "John Everett Millais",
+                "position": 5
+            },
+            {
+                "id": "ecqejj9fz7",
+                "year": 1939,
+                "title": "New York Movie",
+                "artist": "Edward Hopper",
+                "position": 6
+            },
+            {
+                "id": "9ze837yhw9",
+                "year": 1891,
+                "title": "The Doctor",
+                "artist": "Luke Fildes",
+                "position": 7
+            }
+        ],
+        "story": "waiting"
     }
 ]
