@@ -6,7 +6,7 @@
 | **Red thread** | New Year's morning, and everyone in today's pictures is asleep: after a feast, after too much wine, in the desert, in a dream. Around each sleeper something is happening that they don't notice. |
 | **Suggested date** | **Fri 1 Jan 2027** (holiday series, slot "The morning after" in the holiday calendar in `ideas.md`). |
 | **Works** | start card + 6, seven different artists. Two base-deck cards (Fuseli's The Nightmare, Rousseau's The Sleeping Gypsy). No pack cards. |
-| **Open questions** | (1) Fri 1 Jan OK? (2) Courbet's The Sleepers shows two naked women asleep in each other's arms; it fits "the night before" and stays in (standing rule), just so you know it's there. (3) Dalí: Wikipedia and the Dalí Foundation say 1944 (the Foundation "c. 1944"), the Thyssen page seems to show 1947 → counts as 1944 with a `date_note`, unless you say otherwise. |
+| **Open questions** | (1) Fri 1 Jan OK? (2) Courbet's The Sleepers shows two naked women asleep in each other's arms; it fits "the night before" and stays in (standing rule), just so you know it's there. **Admin 24 Dec: approved; Dalí counts as 1944, no other date mentioned.** |
 
 Different painters and styles → the normal artist and style questions stay on.
 
@@ -19,7 +19,7 @@ Different painters and styles → the normal artist and style questions stay on.
 | 3 | 1665 | Jan Steen, The Effects of Intemperance (National Gallery, London); `date_note`: about 1663–65 | National Gallery (about 1663–5); Wikipedia (c. 1663–1665) | not yet (Commons, pick at build) |
 | 4 | 1866 | Gustave Courbet, The Sleepers / Le Sommeil (Petit Palais, Paris) | Wikipedia (1866); the Met, Courbet exhibition 2008 ("Sleep, 1866, Petit Palais") | not yet (Commons, pick at build) |
 | 5 | 1510 | Giorgione, Sleeping Venus (Gemäldegalerie Alte Meister, Dresden); `date_note`: about 1508–10 | Wikipedia (c. 1510); Dresden via Google Arts & Culture (1508–1510) | not yet (Commons, pick at build) |
-| 6 | 1944 | Salvador Dalí, Dream Caused by the Flight of a Bee around a Pomegranate a Second Before Awakening (Thyssen-Bornemisza, Madrid) | Wikipedia (1944); Fundació Gala-Salvador Dalí catalogue (c. 1944); see open question 3 | not yet (web photo) |
+| 6 | 1944 | Salvador Dalí, Dream Caused by the Flight of a Bee around a Pomegranate a Second Before Awakening (Thyssen-Bornemisza, Madrid) | Wikipedia (1944); Fundació Gala-Salvador Dalí catalogue (c. 1944) | not yet (web photo) |
 
 Order check: 1781 ↓ 1567 ↑ 1897 ↓ 1665 ↑ 1866 ↓ 1510 ↑ 1944. Rising and falling always alternate, no two cards in the same year, nearest pair 31 years apart (1866/1897, not next to each other). The start card sits in the middle of the range.
 
