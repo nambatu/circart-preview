@@ -46,8 +46,8 @@
     "https://rijksmuseum.nl/en/stories/dutch-masters/story/hendrick-avercamp-10"
    ],
    "credit": "Hendrick Avercamp, Rijksmuseum, via Wikimedia Commons, public domain",
-   "chapter": "A whole village is out on the ice. Start in the middle with the skaters gliding past, then go hunting for the small stories. Find the couple getting cosy on a haystack, and the bare bottom poking out of the outdoor toilet on the left. The painter cannot speak, and people simply call him \"the mute\". So he watches, and everything he sees ends up in his pictures.",
-   "chapter_de": "Ein ganzes Dorf ist auf dem Eis. Fang in der Mitte bei den Schlittschuhläufern an, die vorbeigleiten, und geh dann auf die Jagd nach den kleinen Geschichten. Such das Liebespaar, das es sich auf einem Heuhaufen gemütlich macht, und den nackten Hintern, der links aus dem Abort schaut. Der Maler kann nicht sprechen, die Leute nennen ihn einfach „den Stummen“. Also schaut er hin, und alles, was er sieht, landet in seinen Bildern."
+   "chapter": "A whole village is out on the ice. Start in the middle with the skaters gliding past, then go hunting for the small stories. Find the skater who has just fallen flat on his back, and the red sleigh pulled by a horse. The painter cannot speak, and people simply call him \"the mute\". So he watches, and everything he sees ends up in his pictures.",
+   "chapter_de": "Ein ganzes Dorf ist auf dem Eis. Fang in der Mitte bei den Schlittschuhläufern an, die vorbeigleiten, und geh dann auf die Jagd nach den kleinen Geschichten. Such den Läufer, der gerade flach auf dem Rücken gelandet ist, und den roten Schlitten, den ein Pferd zieht. Der Maler kann nicht sprechen, die Leute nennen ihn einfach „den Stummen“. Also schaut er hin, und alles, was er sieht, landet in seinen Bildern."
   },
   {
    "explicit": false,
@@ -104,10 +104,10 @@
    "artist_died": null,
    "trivia": "The book was printed in Schiedam by Otgier Nachtegael, a local priest.",
    "trivia_de": "Gedruckt hat das Buch Otgier Nachtegael, ein Priester aus Schiedam.",
-   "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg?width=1280",
-   "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg",
-   "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg?width=1280",
-   "commons_page": "https://commons.wikimedia.org/wiki/File:Heilige_Liduina_van_Schiedam_1.jpg",
+   "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Heilige_Liduina_van_Schiedam.jpg/1280px-Heilige_Liduina_van_Schiedam.jpg",
+   "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam.jpg",
+   "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam.jpg?width=1280",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Heilige_Liduina_van_Schiedam.jpg",
    "license": "Public domain",
    "wiki": "https://en.wikipedia.org/wiki/Lidwina",
    "sources": [
