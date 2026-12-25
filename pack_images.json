@@ -2946,5 +2946,59 @@
    "https://api.nga.gov/iiif/47292d5d-fab3-4b26-8b30-fba0fccb3080/full/!1280,1280/0/default.jpg"
   ],
   "page": "https://www.nga.gov/artworks/978-episode-falling-idol"
+ },
+ {
+  "key": "h6ab9ftbv4",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Agnes_Tait%2C_Skating_in_Central_Park%2C_1934%2C_Smithsonian_American_Art_Museum.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Agnes_Tait%2C_Skating_in_Central_Park%2C_1934%2C_Smithsonian_American_Art_Museum.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Agnes_Tait%2C_Skating_in_Central_Park%2C_1934%2C_Smithsonian_American_Art_Museum.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Agnes_Tait%2C_Skating_in_Central_Park%2C_1934%2C_Smithsonian_American_Art_Museum.jpg"
+ },
+ {
+  "key": "7qeq6wu3m9",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Heilige_Liduina_van_Schiedam_1.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Heilige_Liduina_van_Schiedam_1.jpg"
+ },
+ {
+  "key": "zkb4g45g6w",
+  "urls": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Reverend_Robert_Walker_%281755_-_1808%29_Skating_on_Duddingston_Loch.jpg/1280px-Reverend_Robert_Walker_%281755_-_1808%29_Skating_on_Duddingston_Loch.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Reverend_Robert_Walker_(1755_-_1808)_Skating_on_Duddingston_Loch.jpg"
+ },
+ {
+  "key": "r8ebm6fhhp",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Bruegel%2C_Pieter_%28I%29_-_Winterlandschap_met_schaatsers_en_vogelknip%2C_1565.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Bruegel%2C_Pieter_%28I%29_-_Winterlandschap_met_schaatsers_en_vogelknip%2C_1565.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Bruegel%2C_Pieter_%28I%29_-_Winterlandschap_met_schaatsers_en_vogelknip%2C_1565.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Bruegel%2C_Pieter_%28I%29_-_Winterlandschap_met_schaatsers_en_vogelknip%2C_1565.jpg"
+ },
+ {
+  "key": "w6zuw9muxh",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Skating_-_1951.50_-_Fogg_Museum.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Skating_-_1951.50_-_Fogg_Museum.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Skating_-_1951.50_-_Fogg_Museum.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Skating_-_1951.50_-_Fogg_Museum.jpg"
+ },
+ {
+  "key": "mtjrdvnqy6",
+  "urls": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/GSskater.jpg?width=1280",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/GSskater.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/GSskater.jpg?width=1280"
+  ],
+  "page": "https://commons.wikimedia.org/wiki/File:GSskater.jpg"
  }
 ]
