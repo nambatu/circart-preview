@@ -3568,5 +3568,67 @@
             }
         ],
         "story": "waiting"
+    },
+    {
+        "date": "2026-12-24",
+        "cards": [
+            {
+                "id": "drjwrkt89z",
+                "year": 1566,
+                "title": "The Census at Bethlehem",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 0
+            },
+            {
+                "id": "c6qxbsvacz",
+                "year": 1912,
+                "title": "The Nativity",
+                "artist": "Stanley Spencer",
+                "position": 1
+            },
+            {
+                "id": "ker38se8au",
+                "year": 1305,
+                "title": "The Adoration of the Magi",
+                "artist": "Giotto",
+                "position": 2
+            },
+            {
+                "id": "z9yafw2cvc",
+                "year": 1646,
+                "title": "The Adoration of the Shepherds",
+                "artist": "Rembrandt",
+                "position": 3
+            },
+            {
+                "id": "8b3uzyt3na",
+                "year": 1500,
+                "title": "Mystic Nativity",
+                "artist": "Sandro Botticelli",
+                "position": 4
+            },
+            {
+                "id": "dudfkzre2b",
+                "year": 1890,
+                "title": "The Star of Bethlehem",
+                "artist": "Edward Burne-Jones",
+                "position": 5
+            },
+            {
+                "id": "8f8zv5uzph",
+                "year": 1476,
+                "title": "Portinari Altarpiece",
+                "artist": "Hugo van der Goes",
+                "position": 6
+            },
+            {
+                "id": "t4k4x4zuya",
+                "year": 1530,
+                "title": "The Holy Night (Adoration of the Shepherds)",
+                "artist": "Correggio",
+                "position": 7
+            }
+        ],
+        "story": "manger"
     }
 ]
