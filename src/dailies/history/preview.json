@@ -3630,5 +3630,67 @@
             }
         ],
         "story": "manger"
+    },
+    {
+        "date": "2026-12-25",
+        "cards": [
+            {
+                "id": "q4562qj44m",
+                "year": 1744,
+                "title": "The Banquet of Cleopatra",
+                "artist": "Giambattista Tiepolo",
+                "position": 0
+            },
+            {
+                "id": "qvnaamgxnw",
+                "year": 1573,
+                "title": "The Feast in the House of Levi",
+                "artist": "Paolo Veronese",
+                "position": 1
+            },
+            {
+                "id": "znkdn2d4s7",
+                "year": 1943,
+                "title": "Freedom from Want",
+                "artist": "Norman Rockwell",
+                "position": 2
+            },
+            {
+                "id": "pjsfk5qmg2",
+                "year": 1483,
+                "title": "The Story of Nastagio degli Onesti: The Banquet in the Pine Forest",
+                "artist": "Sandro Botticelli",
+                "position": 3
+            },
+            {
+                "id": "uc9m3sdx2z",
+                "year": 1881,
+                "title": "Luncheon of the Boating Party",
+                "artist": "Pierre-Auguste Renoir",
+                "position": 4
+            },
+            {
+                "id": "hexyq5rfnf",
+                "year": 1616,
+                "title": "Banquet of the Officers of the St George Civic Guard",
+                "artist": "Frans Hals",
+                "position": 5
+            },
+            {
+                "id": "ma4j26z2ks",
+                "year": 1979,
+                "title": "The Dinner Party",
+                "artist": "Judy Chicago",
+                "position": 6
+            },
+            {
+                "id": "xu5ghkkvru",
+                "year": 1070,
+                "title": "Bayeux Tapestry: The Feast",
+                "artist": "Unknown embroiderers",
+                "position": 7
+            }
+        ],
+        "story": "feast"
     }
 ]
