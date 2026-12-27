@@ -3692,5 +3692,60 @@
             }
         ],
         "story": "feast"
+    },
+    {
+        "date": "2026-12-26",
+        "cards": [
+            {
+                "id": "kvadj5qkjd",
+                "year": 1625,
+                "title": "The Stoning of Saint Stephen",
+                "artist": "Rembrandt",
+                "position": 0
+            },
+            {
+                "id": "njrjh3jwm2",
+                "year": 1476,
+                "title": "Saint Stephen (Demidoff Altarpiece)",
+                "artist": "Carlo Crivelli",
+                "position": 1
+            },
+            {
+                "id": "6mknsd9fem",
+                "year": 1862,
+                "title": "Saint Stephen Borne Away by His Disciples",
+                "artist": "Eugène Delacroix",
+                "position": 2
+            },
+            {
+                "id": "r6yrw6vb9x",
+                "year": 1330,
+                "title": "Saint Stephen",
+                "artist": "Giotto",
+                "position": 3
+            },
+            {
+                "id": "uzramag5f2",
+                "year": 1754,
+                "title": "The Stoning of Saint Stephen",
+                "artist": "Giovanni Domenico Tiepolo",
+                "position": 4
+            },
+            {
+                "id": "fjnqztcjxx",
+                "year": 1520,
+                "title": "The Stoning of Saint Stephen",
+                "artist": "Vittore Carpaccio",
+                "position": 5
+            },
+            {
+                "id": "c6u9xx579x",
+                "year": 1651,
+                "title": "The Stoning of Saint Stephen",
+                "artist": "Charles Le Brun",
+                "position": 6
+            }
+        ],
+        "story": "stephen"
     }
 ]
