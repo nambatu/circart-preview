@@ -138,17 +138,17 @@
    "artist_died": 1679,
    "trivia": "The National Gallery in London bought the painting in 1977.",
    "trivia_de": "Die National Gallery in London hat das Bild 1977 gekauft.",
-   "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Jan_steen%2C_effetti_dell%27intemperanza%2C_1663-65%2C_01.jpg/1280px-Jan_steen%2C_effetti_dell%27intemperanza%2C_1663-65%2C_01.jpg",
+   "image_source": "https://www.nationalgallery.org.uk/server.iip?IIIF=/fronts/N-6442-00-000026-web-PYR.tif/full/1600,/0/default.jpg",
    "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_steen,_effetti_dell%27intemperanza,_1663-65,_01.jpg",
-   "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_steen,_effetti_dell%27intemperanza,_1663-65,_01.jpg?width=1280",
-   "commons_page": "https://commons.wikimedia.org/wiki/File:Jan_steen,_effetti_dell%27intemperanza,_1663-65,_01.jpg",
-   "license": "Painting public domain; photo CC BY 3.0 (Sailko)",
+   "image_source_fallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Jan_steen%2C_effetti_dell%27intemperanza%2C_1663-65%2C_01.jpg/1280px-Jan_steen%2C_effetti_dell%27intemperanza%2C_1663-65%2C_01.jpg",
+   "commons_page": "https://www.nationalgallery.org.uk/paintings/jan-steen-the-effects-of-intemperance",
+   "license": "Public domain; photo from the National Gallery, London",
    "wiki": "https://en.wikipedia.org/wiki/The_Effects_of_Intemperance",
    "sources": [
     "https://en.wikipedia.org/wiki/The_Effects_of_Intemperance",
     "https://www.nationalgallery.org.uk/paintings/jan-steen-the-effects-of-intemperance"
    ],
-   "credit": "Jan Steen, The Effects of Intemperance, National Gallery, London (photo: Sailko, CC BY 3.0, Wikimedia Commons)",
+   "credit": "Jan Steen, The Effects of Intemperance, National Gallery, London (photo: National Gallery)",
    "chapter": "The mother of the house has dozed off after too much wine. Nobody is in charge now. Look around her: a little boy reaches into her purse, someone tries to give the parrot a drink of wine, and the pig is being fed roses. Out in the garden the father is busy with a young woman. Steen paints the whole mess as a joke, but every guest at the time knew whose job it was to stay awake.",
    "chapter_de": "Die Hausherrin ist nach zu viel Wein eingenickt. Jetzt hat niemand mehr das Sagen. Schau dich um: Ein kleiner Junge greift in ihre Geldbörse, jemand will dem Papagei Wein einflößen, und das Schwein wird mit Rosen gefüttert. Draußen im Garten ist der Vater mit einer jungen Frau beschäftigt. Steen malt das ganze Durcheinander als Witz, aber damals wusste jeder Betrachter, wer hier eigentlich hätte wach bleiben sollen."
   },
