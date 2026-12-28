@@ -3747,5 +3747,60 @@
             }
         ],
         "story": "stephen"
+    },
+    {
+        "date": "2026-12-27",
+        "cards": [
+            {
+                "id": "vh9f8cxws7",
+                "year": 1788,
+                "title": "Manuel Osorio Manrique de Zúñiga",
+                "artist": "Francisco de Goya",
+                "position": 0
+            },
+            {
+                "id": "hhty73kad4",
+                "year": 1857,
+                "title": "Asakusa Ricefields and Torinomachi Festival",
+                "artist": "Utagawa Hiroshige",
+                "position": 1
+            },
+            {
+                "id": "mgvsk98ssy",
+                "year": 1486,
+                "title": "The Last Supper (San Marco)",
+                "artist": "Domenico Ghirlandaio",
+                "position": 2
+            },
+            {
+                "id": "nx2sxzj39y",
+                "year": 1912,
+                "title": "Two Cats, Blue and Yellow",
+                "artist": "Franz Marc",
+                "position": 3
+            },
+            {
+                "id": "texsfmse5g",
+                "year": 1728,
+                "title": "The Ray",
+                "artist": "Jean-Siméon Chardin",
+                "position": 4
+            },
+            {
+                "id": "bm62zwp485",
+                "year": 1939,
+                "title": "Cat Catching a Bird",
+                "artist": "Pablo Picasso",
+                "position": 5
+            },
+            {
+                "id": "4cjjc5yvh4",
+                "year": 1887,
+                "title": "Julie Manet with Cat",
+                "artist": "Pierre-Auguste Renoir",
+                "position": 6
+            }
+        ],
+        "story": "cats"
     }
 ]
