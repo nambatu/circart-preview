@@ -139,7 +139,7 @@
    "date_note": null,
    "medium": "oil on panel",
    "location": "National Gallery Prague",
-   "tier": 3,
+   "tier": 2,
    "tier_label": "known",
    "visual_type": "painting",
    "wiki": "https://en.wikipedia.org/wiki/Feast_of_the_Rosary",
@@ -175,7 +175,7 @@
    "date_note": null,
    "medium": "oil on parchment, later transferred to canvas",
    "location": "Louvre, Paris",
-   "tier": 3,
+   "tier": 2,
    "tier_label": "known",
    "visual_type": "object",
    "wiki": "https://en.wikipedia.org/wiki/Portrait_of_the_Artist_Holding_a_Thistle",
@@ -232,10 +232,10 @@
    "artist": "Albrecht Dürer",
    "artist_died": 1528,
    "movement": "Northern Renaissance",
-   "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Albrecht_D%C3%BCrer_-_Feldhase_%281502%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Feldhase_%281502%29.jpg",
-   "image_source_original": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Feldhase_%281502%29.jpg",
-   "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Feldhase_%281502%29.jpg?width=1280",
-   "commons_page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Feldhase_%281502%29.jpg",
+   "image_source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+   "image_source_original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+   "image_source_fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg?width=1280",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
    "license": "Public domain",
    "id": "1502-albrecht-durer-young-hare",
    "title": "Young Hare",
@@ -252,7 +252,7 @@
     "https://www.visitingvienna.com/sights/museums/durer-hare/",
     "https://artincontext.org/young-hare-by-albrecht-durer/"
    ],
-   "credit": "Albrecht Dürer, Young Hare, Albertina, Vienna (public domain, Wikimedia Commons)",
+   "credit": "Albrecht Dürer, Young Hare, Albertina, Vienna (public domain, Google Art Project via Wikimedia Commons)",
    "trivia": "The sheet has been in the Albertina's collection since the 17th century. Most visitors see a copy, because the original stays in the dark.",
    "trivia_de": "Das Blatt gehört seit dem 17. Jahrhundert zur Sammlung der Albertina. Die meisten Besucher sehen eine Kopie, weil das Original im Dunkeln bleibt.",
    "chapter": "Look into its eye: you can see a window reflected there. Every hair is laid down on its own, in watercolour with touches of white. Nobody knows for sure whether a live hare sat in his workshop or a stuffed one. The sheet is so sensitive to light that the museum shows it only every few years.",
@@ -278,7 +278,7 @@
    "date_note": null,
    "medium": "charcoal on paper",
    "location": "Kupferstichkabinett, Berlin",
-   "tier": 4,
+   "tier": 3,
    "tier_label": "obscure",
    "visual_type": "object",
    "wiki": "https://en.wikipedia.org/wiki/Portrait_of_the_Artist%27s_Mother_at_the_Age_of_63",
@@ -290,8 +290,8 @@
    "credit": "Albrecht Dürer, Barbara Dürer, the Artist's Mother, Kupferstichkabinett, Staatliche Museen zu Berlin (public domain, Wikimedia Commons)",
    "trivia": "By then she had lived in her son's house for ten years, and after a long illness she was mostly bedridden.",
    "trivia_de": "Zu dieser Zeit lebte sie schon zehn Jahre im Haus ihres Sohnes, und nach einer langen Krankheit war sie meist bettlägerig.",
-   "chapter": "An old woman, thin, seen from very close. Follow the deep lines of her face down to her throat, and see how one eye looks upward. She is Barbara, the painter's mother, and she has given birth to eighteen children, only three of whom grow up. He draws her in charcoal about two months before she dies, and later he writes the day of her death on the same sheet.",
-   "chapter_de": "Eine alte Frau, mager, von ganz nah gesehen. Folge den tiefen Falten ihres Gesichts bis hinunter zum Hals, und schau, wie ein Auge nach oben blickt. Das ist Barbara, die Mutter des Malers, und sie hat achtzehn Kinder zur Welt gebracht, von denen nur drei erwachsen werden. Er zeichnet sie mit Kohle etwa zwei Monate vor ihrem Tod, und später schreibt er den Tag, an dem sie stirbt, auf dasselbe Blatt."
+   "chapter": "An old woman, thin, seen from very close. Follow the deep lines of her face down to her throat. She is Barbara, the painter's mother, and she has given birth to eighteen children, only three of whom grow up. He draws her in charcoal about two months before she dies, and later he writes the day of her death on the same sheet.",
+   "chapter_de": "Eine alte Frau, mager, von ganz nah gesehen. Folge den tiefen Falten ihres Gesichts bis hinunter zum Hals. Das ist Barbara, die Mutter des Malers, und sie hat achtzehn Kinder zur Welt gebracht, von denen nur drei erwachsen werden. Er zeichnet sie mit Kohle etwa zwei Monate vor ihrem Tod, und später schreibt er den Tag, an dem sie stirbt, auf dasselbe Blatt."
   }
  ]
 }
