@@ -3802,5 +3802,60 @@
             }
         ],
         "story": "cats"
+    },
+    {
+        "date": "2026-12-28",
+        "cards": [
+            {
+                "id": "ks7nvmjc36",
+                "year": 1609,
+                "title": "The Flight into Egypt",
+                "artist": "Adam Elsheimer",
+                "position": 0
+            },
+            {
+                "id": "nacjvq9kjp",
+                "year": 1305,
+                "title": "The Flight into Egypt",
+                "artist": "Giotto",
+                "position": 1
+            },
+            {
+                "id": "78bd7bnwpf",
+                "year": 1923,
+                "title": "Flight into Egypt",
+                "artist": "Henry Ossawa Tanner",
+                "position": 2
+            },
+            {
+                "id": "9j7xwg828h",
+                "year": 1423,
+                "title": "The Flight into Egypt (predella of the Adoration of the Magi)",
+                "artist": "Gentile da Fabriano",
+                "position": 3
+            },
+            {
+                "id": "vsrhyph2jp",
+                "year": 1806,
+                "title": "Rest on the Flight into Egypt",
+                "artist": "Philipp Otto Runge",
+                "position": 4
+            },
+            {
+                "id": "95bmvtbcys",
+                "year": 1563,
+                "title": "Landscape with the Flight into Egypt",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 5
+            },
+            {
+                "id": "tgsg958hge",
+                "year": 1753,
+                "title": "The Episode of the Falling Idol, from \"The Flight into Egypt\"",
+                "artist": "Giovanni Domenico Tiepolo",
+                "position": 6
+            }
+        ],
+        "story": "flight"
     }
 ]
