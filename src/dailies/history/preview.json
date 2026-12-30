@@ -3857,5 +3857,60 @@
             }
         ],
         "story": "flight"
+    },
+    {
+        "date": "2026-12-29",
+        "cards": [
+            {
+                "id": "nd7g77z9pz",
+                "year": 1608,
+                "title": "Winter Landscape with Ice Skaters",
+                "artist": "Hendrick Avercamp",
+                "position": 0
+            },
+            {
+                "id": "h6ab9ftbv4",
+                "year": 1934,
+                "title": "Skating in Central Park",
+                "artist": "Agnes Tait",
+                "position": 1
+            },
+            {
+                "id": "7qeq6wu3m9",
+                "year": 1498,
+                "title": "Lidwina's Fall on the Ice",
+                "artist": "Unknown woodcutter",
+                "position": 2
+            },
+            {
+                "id": "zkb4g45g6w",
+                "year": 1795,
+                "title": "The Skating Minister (Reverend Robert Walker Skating on Duddingston Loch)",
+                "artist": "Henry Raeburn (attributed; some say Henri-Pierre Danloux)",
+                "position": 3
+            },
+            {
+                "id": "r8ebm6fhhp",
+                "year": 1565,
+                "title": "Winter Landscape with Skaters and a Bird Trap",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 4
+            },
+            {
+                "id": "w6zuw9muxh",
+                "year": 1877,
+                "title": "Skating (Au Skating)",
+                "artist": "Édouard Manet",
+                "position": 5
+            },
+            {
+                "id": "mtjrdvnqy6",
+                "year": 1782,
+                "title": "The Skater (Portrait of William Grant)",
+                "artist": "Gilbert Stuart",
+                "position": 6
+            }
+        ],
+        "story": "ice"
     }
 ]
