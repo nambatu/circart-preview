@@ -13,7 +13,7 @@ Everything lives in the GitHub repo **nambatu/circart-preview** (public): storie
 1. `git pull --rebase`, then read `src/dailies/ideas.md` (drafts and Admin's answers) and the `D…` items in `notes/roadmap.md`.
 2. **Next 2–3 days first.** If a draft (approved, or waiting with no objection from Admin) is due within the next three days and is not live yet → build, verify and publish it (steps 1–6). It must be live **before midnight two days before its date**, so Admin can play it one day early. This always beats writing new drafts.
 3. With time left: write ONE new draft (step 7) for a date in the next few days (not weeks ahead). Not every day needs a story. **Exception 22 Dec 2026 – 6 Jan 2027:** build every approved story due in the next days and write up to 3–4 drafts per run from the holiday calendar in `ideas.md` (see the spacing rule in step 3).
-4. Report to Admin (step 8), short. If Admin answers in this session ("change …", "drop"), do it right away; a change to a story that is already live is rebuilt and republished at once.
+4. **No report, no notification (step 8).** If Admin answers in this session ("change …", "drop"), do it right away; a change to a story that is already live is rebuilt and republished at once.
 
 ## 1. Set up
 - Work in a clone of nambatu/circart-preview with push access (in a scheduled run: `add_repo` with access "push", then clone with the returned command). Never push to nambatu/circart.
@@ -74,13 +74,11 @@ Pick from the idea bank below or in ideas.md (or a better idea). Save the full d
 | **Intro, all chapters, outro** | EN + DE, so Admin can judge the whole story (WRITING.md) |
 | **Open questions** | anything Admin must decide |
 
-## 8. Report to Admin (one message, plain English)
-- Budget: Admin is on Claude Pro and this run shares that limit. Keep each run to one story built or one draft written, plus the report.
-- What went live (date, title, number of cards) and that the checks passed — or what is missing.
-- **Don't present new drafts or upcoming ideas (Admin, 30 Dec 2026).** Save them in `drafts/` and ideas.md as usual; Admin reads them there or plays them a day early. Mention a draft only if it needs a real decision from Admin.
-- Send nothing at all on a run where nothing went live and nothing needs Admin.
-- **Links must work (Admin, 14 Dec, standing rule).** Several links in a report led to 404s. Only list a link you opened yourself in this run with WebFetch and that showed the right work. Copy the URL exactly as it appears in the search result or page, never rebuilt from memory, and fix odd spellings from search results (`Www.Wikipedia.org`, `wikipedia.com` → `en.wikipedia.org`). If WebFetch says "stored copy", the page may have moved since: prefer Wikipedia, Wikimedia Commons and the museum's own collection page, and mark any link you couldn't confirm live as "(not checked)". Fewer correct links beat many broken ones.
-- Anything Admin must decide. Update ideas.md ("Drafts reviewed so far") with Admin's answers.
+## 8. No reports (Admin, 30 Dec 2026, standing rule)
+- **Never send Admin anything:** no notification, no push, no message, no summary, not even when a story went live or something broke. Admin plays every story one day early and writes only when he wants a change.
+- Record everything in the repo instead: ideas.md (drafts, build notes) and one Run log line in `notes/roadmap.md`. If something broke or a story could not be built, say so in that Run log line and in ideas.md.
+- When Admin writes (feedback on a story, "change …", "drop", a mistake he found), act on it right away and log his answer in ideas.md ("Drafts reviewed so far").
+- Links in the repo must work (Admin, 14 Dec): only write a link you opened yourself in this run.
 
 ## Idea bank (Admin liked these; pick from here, add new ones to `src/dailies/ideas.md`)
 1. **The story of a place or building** — a walk through one church, castle or palace across its centuries. Done: Würzburg Cathedral (7 Nov). Next: Cologne, Aachen, Bamberg, Naumburg, Strasbourg cathedrals, the Residenz Würzburg. Idea: ask the museum or diocese for a partnership.
