@@ -3912,5 +3912,60 @@
             }
         ],
         "story": "ice"
+    },
+    {
+        "date": "2026-12-30",
+        "cards": [
+            {
+                "id": "mg7x8fnqym",
+                "year": 1738,
+                "title": "Boy with a Spinning-Top",
+                "artist": "Jean-Siméon Chardin",
+                "position": 0
+            },
+            {
+                "id": "bjp843fdxg",
+                "year": 1560,
+                "title": "Children's Games",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 1
+            },
+            {
+                "id": "z5rmejrpk8",
+                "year": 1872,
+                "title": "Snap the Whip",
+                "artist": "Winslow Homer",
+                "position": 2
+            },
+            {
+                "id": "vuudspsshy",
+                "year": 1675,
+                "title": "Boys Playing Dice",
+                "artist": "Bartolomé Esteban Murillo",
+                "position": 3
+            },
+            {
+                "id": "s84gcxg94e",
+                "year": 1909,
+                "title": "Boys on the Beach",
+                "artist": "Joaquín Sorolla",
+                "position": 4
+            },
+            {
+                "id": "mmkewdnsxw",
+                "year": 1538,
+                "title": "Edward VI as a Child",
+                "artist": "Hans Holbein the Younger",
+                "position": 5
+            },
+            {
+                "id": "d3hvmwz4pe",
+                "year": 1789,
+                "title": "Blind Man's Buff",
+                "artist": "Francisco de Goya",
+                "position": 6
+            }
+        ],
+        "story": "play"
     }
 ]
