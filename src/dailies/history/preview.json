@@ -3967,5 +3967,67 @@
             }
         ],
         "story": "play"
+    },
+    {
+        "date": "2026-12-31",
+        "cards": [
+            {
+                "id": "y6en4dkrpb",
+                "year": 1857,
+                "title": "New Year's Eve Foxfires at the Changing Tree, Ōji",
+                "artist": "Utagawa Hiroshige",
+                "position": 0
+            },
+            {
+                "id": "caqhe2emq3",
+                "year": 1990,
+                "title": "New Year's Eve",
+                "artist": "Alex Katz",
+                "position": 1
+            },
+            {
+                "id": "c966d7bgqn",
+                "year": 1416,
+                "title": "Très Riches Heures du Duc de Berry: January",
+                "artist": "Limbourg brothers",
+                "position": 2
+            },
+            {
+                "id": "pag5p8ff2b",
+                "year": 1899,
+                "title": "Moët & Chandon: Crémant Impérial",
+                "artist": "Alphonse Mucha",
+                "position": 3
+            },
+            {
+                "id": "r5336mvf6h",
+                "year": 1733,
+                "title": "A Midnight Modern Conversation",
+                "artist": "William Hogarth",
+                "position": 4
+            },
+            {
+                "id": "xbrtmgttmn",
+                "year": 1928,
+                "title": "Metropolis (middle panel of the triptych)",
+                "artist": "Otto Dix",
+                "position": 5
+            },
+            {
+                "id": "sgssmjqnmv",
+                "year": 1636,
+                "title": "A Dance to the Music of Time",
+                "artist": "Nicolas Poussin",
+                "position": 6
+            },
+            {
+                "id": "cauxtzqshe",
+                "year": 1888,
+                "title": "Hip, Hip, Hurrah! Artists' Party at Skagen",
+                "artist": "Peder Severin Krøyer",
+                "position": 7
+            }
+        ],
+        "story": "midnight"
     }
 ]
