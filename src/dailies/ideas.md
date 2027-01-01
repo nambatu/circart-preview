@@ -118,7 +118,7 @@ Themes below are Claude's proposal of 17 Dec (status "proposed" until Admin appr
 | Sat 2 Jan | Letters / Briefe (people reading and writing letters) | approved 26 Dec (D37) · **built and live 30 Dec** |
 | Sun 3 Jan | Dürer's life / Dürers Leben (one artist, a hard Sunday) | approved 26 Dec (D36) · **built and live 29 Dec** |
 | Mon 4 Jan | Rough seas / Raue See (one subject through time) | approved 30 Dec (silence means yes) (D39) · **built and live 31 Dec** |
-| Tue 5 Jan | The bean king / Der Bohnenkönig (Twelfth Night feasts: Teniers, Steen, Greuze) | approved 28 Dec (D38) |
+| Tue 5 Jan | The bean king / Der Bohnenkönig (Twelfth Night feasts: Teniers, Steen, Greuze) | approved 28 Dec (D38) · **built and live 1 Jan** (Landaluze swapped for Henri Meyer's 1898 "cake of kings and emperors" cartoon) |
 | Wed 6 Jan | Three kings / Die Heiligen Drei Könige (Adoration of the Magi through time, Epiphany) | approved 30 Dec (silence means yes) (`drafts/draft-2026-12-28-three-kings.md`) |
 Order of drafting: 22 + 23 + 25 first (22 must be live before midnight Mon 21), then 27–30, then 1–6 Jan.
 
