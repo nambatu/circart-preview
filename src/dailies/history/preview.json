@@ -4029,5 +4029,60 @@
             }
         ],
         "story": "midnight"
+    },
+    {
+        "date": "2027-01-01",
+        "cards": [
+            {
+                "id": "uvmtxxutgk",
+                "year": 1781,
+                "title": "The Nightmare",
+                "artist": "Henry Fuseli",
+                "position": 0
+            },
+            {
+                "id": "9g2u4ty7sj",
+                "year": 1567,
+                "title": "The Land of Cockaigne",
+                "artist": "Pieter Bruegel the Elder",
+                "position": 1
+            },
+            {
+                "id": "hhp7ves5ds",
+                "year": 1897,
+                "title": "The Sleeping Gypsy",
+                "artist": "Henri Rousseau",
+                "position": 2
+            },
+            {
+                "id": "99cbc99qp3",
+                "year": 1665,
+                "title": "The Effects of Intemperance",
+                "artist": "Jan Steen",
+                "position": 3
+            },
+            {
+                "id": "asmwsfxjkc",
+                "year": 1866,
+                "title": "The Sleepers",
+                "artist": "Gustave Courbet",
+                "position": 4
+            },
+            {
+                "id": "m5m5ahg534",
+                "year": 1510,
+                "title": "Sleeping Venus",
+                "artist": "Giorgione",
+                "position": 5
+            },
+            {
+                "id": "deyv7j6jyn",
+                "year": 1944,
+                "title": "Dream Caused by the Flight of a Bee around a Pomegranate a Second Before Awakening",
+                "artist": "Salvador Dalí",
+                "position": 6
+            }
+        ],
+        "story": "morning-after"
     }
 ]
